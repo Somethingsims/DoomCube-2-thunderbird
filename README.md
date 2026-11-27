@@ -1,5 +1,7 @@
 # Project Thunderbird
 
+![Project Thunderbird, door side, from the Fusion model](images/project-thunderbird.png)
+
 Project Thunderbird is my Voron 2.4 R2 350 printer. It's built on a [DoomCube-2](https://github.com/FrankenVoron/DoomCube-2) frame lengthened 100 mm in Y for the [Vorlong +100y](https://github.com/DraftShift/StealthChanger/tree/main/UserMods/TheSin-/Vorlong_%2B100y) extension, with an LDO Monolith CNC gantry and a Stealthburner toolhead. The extra depth leaves room for a front-docked StealthChanger later without giving up any of the 350 x 350 x 350 mm print volume.
 
 Status: printing frame parts. The printer isn't assembled yet, so nothing here has been proven on a finished machine. Check fit before printing a full set.
