@@ -38,9 +38,12 @@ Status: printing frame parts. The printer isn't assembled yet, so nothing here h
 | Current status and next steps | `CONTEXT.md` |
 | Open questions | `00-brief/questions.md` |
 
+## Fusion model
+
+The full Fusion model, `Project Thunderbird.f3d`, is too big to keep in git. Download it from the [Releases](https://github.com/Somethingsims/DoomCube-2-thunderbird/releases) page and open it in Fusion with File > Open > Open from my computer.
+
 ## Not in this repo
 
-- The Fusion model (`Project Thunderbird.f3z`) is over GitHub's 100 MB limit.
 - Third-party manuals and CAD (Voron 2.4 manual and assembly, Stealthburner STLs). Get them from [VoronDesign](https://github.com/VoronDesign/Voron-2).
 
 ## Known issues
