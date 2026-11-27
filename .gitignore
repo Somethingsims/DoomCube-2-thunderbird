@@ -5,7 +5,8 @@ bambuddy/
 01-reference/V2 2.4 R2 Documentation/
 
 # Over 100 MB
-Project Thunderbird.f3z
+# Fusion model exports: published as GitHub release assets, not in git
+Project Thunderbird.f3?
 
 # Machine-local settings
 .claude/
