@@ -1,0 +1,1675 @@
+Project Thunderbird
+OVERALL ENVELOPE (X x Y x Z): 1522.0 x 1114.3 x 1656.1 mm
+Dimensions are world-space bounding boxes (mm). mat=physical material, app=appearance.
+
+    Skirts:1  [hidden]  550.3x706.7x1656.1mm
+        Bruag Skirts 350:1  [hidden]  550.3x550.3x674.1mm
+            Bruag350Skirts:1  473.2x40.2x67.1mm
+                BruagCenterSkirt:1  [hidden]  146.0x40.1x67.0mm
+                    CenterSkirt (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  146.0x40.1x63.1mm
+                    CenterSkirtAccent (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  146.0x15.6x6.5mm
+                    CenterSkirtPanel:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  142.6x12.6x53.7mm
+                350SideSkirtBlank:1  163.6x40.1x67.0mm
+                    SideSkirt:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+                350SideSkirtBlank(Mirror):1  163.6x40.1x67.0mm
+                    SideSkirt(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+            Bruag350Skirts:23  40.2x473.2x67.1mm
+                BruagCenterSkirt:1  40.1x146.0x67.0mm
+                    CenterSkirt (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x146.0x63.1mm
+                    CenterSkirtAccent (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x146.0x6.5mm
+                    CenterSkirtPanel:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x142.6x53.7mm
+                350SideSkirtBlank:1  40.1x163.6x67.0mm
+                    SideSkirt:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+                350SideSkirtBlank(Mirror):1  40.1x163.6x67.0mm
+                    SideSkirt(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+            Bruag350Skirts:25  40.2x473.2x67.1mm
+                BruagCenterSkirt:1  40.1x146.0x67.0mm
+                    CenterSkirt (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x146.0x63.1mm
+                    CenterSkirtAccent (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x146.0x6.5mm
+                    CenterSkirtPanel:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x142.6x53.7mm
+                350SideSkirtBlank:1  40.1x163.6x67.0mm
+                    SideSkirt:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+                350SideSkirtBlank(Mirror):1  40.1x163.6x67.0mm
+                    SideSkirt(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+            Bruag350Skirts:24  473.2x40.2x67.1mm
+                BruagCenterSkirt:1  146.0x40.1x67.0mm
+                    CenterSkirt (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  146.0x40.1x63.1mm
+                    CenterSkirtAccent (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  146.0x15.6x6.5mm
+                    CenterSkirtPanel:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  142.6x12.6x53.7mm
+                350SideSkirtBlank:1  163.6x40.1x67.0mm
+                    SideSkirt:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+                350SideSkirtBlank(Mirror):1  163.6x40.1x67.0mm
+                    SideSkirt(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+            Bruag350Skirts:26  473.2x40.2x67.1mm
+                BruagCenterSkirt:1  146.0x40.1x67.0mm
+                    CenterSkirt (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  146.0x40.1x63.1mm
+                    CenterSkirtAccent (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  146.0x15.6x6.5mm
+                    CenterSkirtPanel:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  142.6x12.6x53.7mm
+                350SideSkirtBlank:1  [hidden]  163.6x40.1x67.0mm
+                    SideSkirt:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+                350SideSkirtBlank(Mirror):1  163.6x40.1x67.0mm
+                    SideSkirt(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+            Bruag350Skirts:27  40.2x473.2x67.1mm
+                BruagCenterSkirt:1  40.1x146.0x67.0mm
+                    CenterSkirt (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x146.0x63.1mm
+                    CenterSkirtAccent (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x146.0x6.5mm
+                    CenterSkirtPanel:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x142.6x53.7mm
+                350SideSkirtBlank:1  40.1x163.6x67.0mm
+                    SideSkirt:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+                350SideSkirtBlank(Mirror):1  40.1x163.6x67.0mm
+                    SideSkirt(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+            Bruag350Skirts:28  473.2x40.2x67.1mm
+                BruagCenterSkirt:1  [hidden]  146.0x40.1x67.0mm
+                    CenterSkirt (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  146.0x40.1x63.1mm
+                    CenterSkirtAccent (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  146.0x15.6x6.5mm
+                    CenterSkirtPanel:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  142.6x12.6x53.7mm
+                350SideSkirtBlank:1  163.6x40.1x67.0mm
+                    SideSkirt:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+                350SideSkirtBlank(Mirror):1  163.6x40.1x67.0mm
+                    SideSkirt(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+            Bruag350Skirts:29  40.2x473.2x67.1mm
+                BruagCenterSkirt:1  40.1x146.0x67.0mm
+                    CenterSkirt (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x146.0x63.1mm
+                    CenterSkirtAccent (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x146.0x6.5mm
+                    CenterSkirtPanel:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x142.6x53.7mm
+                350SideSkirtBlank:1  40.1x163.6x67.0mm
+                    SideSkirt:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+                350SideSkirtBlank(Mirror):1  40.1x163.6x67.0mm
+                    SideSkirt(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent(Mirror) (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+        Hexagon Skirts 350:1  550.3x550.3x1655.8mm
+            Bottom Rear Section:26  319.6x64.9x822.8mm
+                350SideSkirt:1  163.6x40.1x67.0mm
+                    350SideSkirtMain:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    350SideSkirtAccent:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+                CenterSkirt:1  [hidden]  146.0x40.2x67.0mm
+                    CenterSkirtPanel:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  144.6x12.6x53.7mm
+                    CenteSkirtMain:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  146.0x40.1x63.1mm
+                    CenterSkirtAccent:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  146.0x15.6x6.5mm
+                350SideSkirt(Mirror):1  163.6x40.1x631.2mm
+                    350SideSkirtMain (8):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    350SideSkirtAccent (8):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (8):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+            Top Front Section (1):1  319.6x64.9x822.8mm
+                350SideSkirt (1):1  163.6x40.1x67.0mm
+                    350SideSkirtMain (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    350SideSkirtAccent (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+                CenterSkirt (1):1  [hidden]  146.0x40.2x67.0mm
+                    CenterSkirtPanel (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  144.6x12.6x53.7mm
+                    CenteSkirtMain (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  146.0x40.1x63.1mm
+                    CenterSkirtAccent (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  146.0x15.6x6.5mm
+                350SideSkirt (1)(Mirror):1  163.6x40.1x631.2mm
+                    350SideSkirtMain (1) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    350SideSkirtAccent (1) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (1) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+            Top Right Section (2):1  64.9x319.6x822.8mm
+                350SideSkirt (2):1  40.1x163.6x67.0mm
+                    350SideSkirtMain (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    350SideSkirtAccent (2):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (2):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+                CenterSkirt (2):1  40.2x146.0x67.0mm
+                    CenterSkirtPanel (2):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x144.6x53.7mm
+                    CenteSkirtMain (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x146.0x63.1mm
+                    CenterSkirtAccent (2):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x146.0x6.5mm
+                350SideSkirt (2)(Mirror):1  40.1x163.6x631.2mm
+                    350SideSkirtMain (2) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    350SideSkirtAccent (2) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (2) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+            Bottom Left Section (3):1  64.9x319.6x822.8mm
+                350SideSkirt (3):1  40.1x163.6x67.0mm
+                    350SideSkirtMain (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    350SideSkirtAccent (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+                CenterSkirt (3):1  40.2x146.0x67.0mm
+                    CenterSkirtPanel (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x144.6x53.7mm
+                    CenteSkirtMain (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x146.0x63.1mm
+                    CenterSkirtAccent (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x146.0x6.5mm
+                350SideSkirt (3)(Mirror):1  40.1x163.6x631.2mm
+                    350SideSkirtMain (3) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    350SideSkirtAccent (3) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (3) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+            Bottom Right Section (4):1  64.9x319.6x822.8mm
+                350SideSkirt (4):1  40.1x163.6x67.0mm
+                    350SideSkirtMain (4):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    350SideSkirtAccent (4):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (4):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+                CenterSkirt (4):1  40.2x146.0x67.0mm
+                    CenterSkirtPanel (4):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x144.6x53.7mm
+                    CenteSkirtMain (4):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x146.0x63.1mm
+                    CenterSkirtAccent (4):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x146.0x6.5mm
+                350SideSkirt (4)(Mirror):1  40.1x163.6x631.2mm
+                    350SideSkirtMain (4) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    350SideSkirtAccent (4) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (4) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+            Bottom Front Section (5):1  319.6x64.9x822.8mm
+                350SideSkirt (5):1  [hidden]  163.6x40.1x67.0mm
+                    350SideSkirtMain (5):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    350SideSkirtAccent (5):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (5):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+                CenterSkirt (5):1  146.0x40.2x67.0mm
+                    CenterSkirtPanel (5):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  144.6x12.6x53.7mm
+                    CenteSkirtMain (5):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  146.0x40.1x63.1mm
+                    CenterSkirtAccent (5):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  146.0x15.6x6.5mm
+                350SideSkirt (5)(Mirror):1  163.6x40.1x631.2mm
+                    350SideSkirtMain (5) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    350SideSkirtAccent (5) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (5) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+            Top Rear Section (6):1  319.6x64.9x822.8mm
+                350SideSkirt (6):1  163.6x40.1x67.0mm
+                    350SideSkirtMain (6):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    350SideSkirtAccent (6):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (6):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+                CenterSkirt (6):1  146.0x40.2x67.0mm
+                    CenterSkirtPanel (6):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  144.6x12.6x53.7mm
+                    CenteSkirtMain (6):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  146.0x40.1x63.1mm
+                    CenterSkirtAccent (6):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  146.0x15.6x6.5mm
+                350SideSkirt (6)(Mirror):1  163.6x40.1x631.2mm
+                    350SideSkirtMain (6) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    350SideSkirtAccent (6) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    350SideSkirtPanel (6) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  157.6x12.6x53.7mm
+            Top Right Section (7):1  64.9x319.6x822.8mm
+                350SideSkirt (7):1  40.1x163.6x67.0mm
+                    350SideSkirtMain (7):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    350SideSkirtAccent (7):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (7):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+                CenterSkirt (7):1  40.2x146.0x67.0mm
+                    CenterSkirtPanel (7):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x144.6x53.7mm
+                    CenteSkirtMain (7):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x146.0x63.1mm
+                    CenterSkirtAccent (7):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x146.0x6.5mm
+                350SideSkirt (7)(Mirror):1  40.1x163.6x631.2mm
+                    350SideSkirtMain (7) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    350SideSkirtAccent (7) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    350SideSkirtPanel (7) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  12.6x157.6x53.7mm
+        Slotted Skirts 350:1  [hidden]  550.3x550.3x1656.1mm
+            Bottom LeftSection:27  65.0x483.3x631.3mm
+                SlottedCenterSkirt:1  [2 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  40.1x146.0x67.0mm
+                350SlottedSideSkirt:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  40.2x163.7x67.1mm
+                    SideSkirt:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                350SlottedSideSkirt(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  40.2x163.7x631.3mm
+                    SideSkirt (9):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+            Top Front Section (1) (1):1  483.3x65.0x631.3mm
+                SlottedCenterSkirt (1):1  [2 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2), hidden]  146.0x40.1x67.0mm
+                350SlottedSideSkirt (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.7x40.2x67.1mm
+                    SideSkirt (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                350SlottedSideSkirt (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.7x40.2x631.3mm
+                    SideSkirt (2) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+            Bottom Rear Section (2):1  483.3x65.0x631.3mm
+                SlottedCenterSkirt (2):1  [2 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2), hidden]  146.0x40.1x67.0mm
+                350SlottedSideSkirt (2):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.7x40.2x67.1mm
+                    SideSkirt (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                350SlottedSideSkirt (2)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.7x40.2x631.3mm
+                    SideSkirt (3) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+            Top Right Section (3):1  65.0x483.3x631.3mm
+                SlottedCenterSkirt (3):1  [2 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  40.1x146.0x67.0mm
+                350SlottedSideSkirt (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  40.2x163.7x67.1mm
+                    SideSkirt (4):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                350SlottedSideSkirt (3)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  40.2x163.7x631.3mm
+                    SideSkirt (4) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+            Top Left Section (4):1  65.0x483.3x631.3mm
+                SlottedCenterSkirt (4):1  [2 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  40.1x146.0x67.0mm
+                350SlottedSideSkirt (4):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  40.2x163.7x67.1mm
+                    SideSkirt (5):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                350SlottedSideSkirt (4)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  40.2x163.7x631.3mm
+                    SideSkirt (5) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+            Bottom Right Section (5):1  65.0x483.3x631.3mm
+                SlottedCenterSkirt (5):1  [2 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  40.1x146.0x67.0mm
+                350SlottedSideSkirt (5):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  40.2x163.7x67.1mm
+                    SideSkirt (6):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                350SlottedSideSkirt (5)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  40.2x163.7x631.3mm
+                    SideSkirt (6) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+            Bottom Front Section (6):1  483.3x65.0x631.3mm
+                SlottedCenterSkirt (6):1  [2 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  146.0x40.1x67.0mm
+                350SlottedSideSkirt (6):1  [1 bodies, mat=Steel, app=Opaque(214,0,0), hidden]  163.7x40.2x67.1mm
+                    SideSkirt (7):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                350SlottedSideSkirt (6)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.7x40.2x631.3mm
+                    SideSkirt (7) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+            Top Rear Section (7):1  483.3x65.0x631.3mm
+                SlottedCenterSkirt (7):1  [2 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  146.0x40.1x67.0mm
+                350SlottedSideSkirt (7):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.7x40.2x67.1mm
+                    SideSkirt (8):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                350SlottedSideSkirt (7)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.7x40.2x631.3mm
+                    SideSkirt (8) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+        Blank Skirts:1  [hidden]  550.3x550.3x674.1mm
+            Top Front Section:1  473.2x40.2x67.1mm
+                350SideSkirtBlank:1  473.2x40.2x67.1mm
+                    SideSkirt (10):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    CenterSkirtBlank:1  [hidden]  146.0x40.1x67.0mm
+                        CenterSkirt (8):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  146.0x40.1x63.1mm
+                        CenterSkirtAccent (8):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  146.0x15.6x6.5mm
+                    SideSkirt(Mirror) (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent(Mirror) (2):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+            Top Side Section:1  40.2x473.2x67.1mm
+                350SideSkirtBlank (1):1  40.2x473.2x67.1mm
+                    SideSkirt (11):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    CenterSkirtBlank (1):1  40.1x146.0x67.0mm
+                        CenterSkirt (9):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x146.0x63.1mm
+                        CenterSkirtAccent (9):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x146.0x6.5mm
+                    SideSkirt(Mirror) (2) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent(Mirror) (2) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+            Top Right Section:1  40.2x473.2x67.1mm
+                350SideSkirtBlank (5):1  40.2x473.2x67.1mm
+                    SideSkirt (15):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent (5):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    CenterSkirtBlank (5):1  40.1x146.0x67.0mm
+                        CenterSkirt (13):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x146.0x63.1mm
+                        CenterSkirtAccent (13):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x146.0x6.5mm
+                    SideSkirt(Mirror) (2) (5):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent(Mirror) (2) (5):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+            Top Rear Section:1  473.2x40.2x67.1mm
+                350SideSkirtBlank (2):1  473.2x40.2x67.1mm
+                    SideSkirt (12):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent (2):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    CenterSkirtBlank (2):1  146.0x40.1x67.0mm
+                        CenterSkirt (10):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  146.0x40.1x63.1mm
+                        CenterSkirtAccent (10):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  146.0x15.6x6.5mm
+                    SideSkirt(Mirror) (2) (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent(Mirror) (2) (2):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+            Bottom Front Section:1  473.2x40.2x67.1mm
+                350SideSkirtBlank (3):1  473.2x40.2x67.1mm
+                    SideSkirt (13):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2), hidden]  163.6x40.1x63.1mm
+                    SideSkirtAccent (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0), hidden]  163.4x15.6x6.5mm
+                    CenterSkirtBlank (3):1  146.0x40.1x67.0mm
+                        CenterSkirt (11):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  146.0x40.1x63.1mm
+                        CenterSkirtAccent (11):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  146.0x15.6x6.5mm
+                    SideSkirt(Mirror) (2) (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent(Mirror) (2) (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+            Bottom Left Section:1  40.2x473.2x67.1mm
+                350SideSkirtBlank (6):1  40.2x473.2x67.1mm
+                    SideSkirt (16):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent (6):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    CenterSkirtBlank (6):1  40.1x146.0x67.0mm
+                        CenterSkirt (14):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x146.0x63.1mm
+                        CenterSkirtAccent (14):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x146.0x6.5mm
+                    SideSkirt(Mirror) (2) (6):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent(Mirror) (2) (6):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+            Bottom Right Section:1  40.2x473.2x67.1mm
+                350SideSkirtBlank (7):1  40.2x473.2x67.1mm
+                    SideSkirt (17):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent (7):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+                    CenterSkirtBlank (7):1  40.1x146.0x67.0mm
+                        CenterSkirt (15):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x146.0x63.1mm
+                        CenterSkirtAccent (15):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x146.0x6.5mm
+                    SideSkirt(Mirror) (2) (7):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.1x163.6x63.1mm
+                    SideSkirtAccent(Mirror) (2) (7):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  15.6x163.4x6.5mm
+            Bottom Rear Section (1):1  473.2x40.2x67.1mm
+                350SideSkirtBlank (4):1  473.2x40.2x67.1mm
+                    SideSkirt (14):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent (4):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+                    CenterSkirtBlank (4):1  [hidden]  146.0x40.1x67.0mm
+                        CenterSkirt (12):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  146.0x40.1x63.1mm
+                        CenterSkirtAccent (12):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  146.0x15.6x6.5mm
+                    SideSkirt(Mirror) (2) (4):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  163.6x40.1x63.1mm
+                    SideSkirtAccent(Mirror) (2) (4):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+        Unique Skirt Sections:1  314.2x706.7x741.6mm
+            HourMeter350 v4:1  232.1x220.9x450.2mm
+                SideSkirt (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  186.0x60.5x126.2mm
+                trimpiece:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  163.4x15.6x6.5mm
+            Power Inlet Section:1  146.0x40.1x67.0mm
+                (FINAL EDIT) TOP SKIRT BASE PART (SKIRT ELECTRON INSERTION):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  146.0x40.1x67.0mm
+                plug_panel_filtered_mains_keystone:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  145.0x16.0x51.5mm
+            12864 Display Section:1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  146.0x53.9x67.0mm
+                VORON2 v2.4 Assembly - Final_Mini12864 Screen v1 v9 (1):1  [6 bodies, mat=Steel, app=Opaque(179,179,179)]  107.8x46.4x47.2mm
+                    Kill Button (1):1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  6.0x10.0x6.0mm
+                    Jog (1):1  [2 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  30.0x38.8x40.2mm
+    Frames:1  [hidden]  640.1x675.1x570.1mm
+        Frame - Square Corners:1  [hidden]  640.1x640.1x530.0mm
+            HFSB5-4040-530 v2:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x40.0x530.0mm
+            HFSB5-4040-530 v2 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x40.0x530.0mm
+            HFSB5-4040-530 v2 (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x40.0x530.0mm
+            HFSB5-4040-530 v2 (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x40.0x530.0mm
+            HFSB5-2020-470 v2 (7):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  470.0x20.0x20.0mm
+            HFSB5-2020-470 v2 (5):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x470.0x20.0mm
+            HFSB5-2020-470 v2:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x470.0x20.0mm
+            HFSB5-2020-470 v2 (6):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  470.0x20.0x20.0mm
+            HFSB5-2020-470 v2 (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x470.0x20.0mm
+            HFSB5-2020-470 v2 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  470.0x20.0x20.0mm
+            HFSB5-2020-470 v2 (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x470.0x20.0mm
+            HFSB5-2020-470 v2 (4):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  470.0x20.0x20.0mm
+            Square Corners:1  640.1x640.1x92.1mm
+                SquareCorners v2:1  112.2x42.2x92.1mm
+                    UpperCorner (1) (4):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.0x77.0mm
+                    LowerCorner (4):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.1x92.0mm
+                        MISUMI C-30-RK-3215 Foot v1 (4):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  32.0x32.0x15.0mm
+                SquareCorners v2 (2):1  42.2x112.2x92.1mm
+                    UpperCorner (1) (6):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.0x77.0mm
+                    LowerCorner (6):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.1x42.0x92.0mm
+                        MISUMI C-30-RK-3215 Foot v1 (6):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  32.0x32.0x15.0mm
+                SquareCorners v2 (1):1  112.2x42.2x92.1mm
+                    UpperCorner (1) (5):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.0x77.0mm
+                    LowerCorner (5):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.1x92.0mm
+                        MISUMI C-30-RK-3215 Foot v1 (5):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  32.0x32.0x15.0mm
+                SquareCorners v2 (3):1  42.2x112.2x92.1mm
+                    UpperCorner (1) (7):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.0x77.0mm
+                    LowerCorner (7):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.1x42.0x92.0mm
+                        MISUMI C-30-RK-3215 Foot v1 (7):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  32.0x32.0x15.0mm
+        Frame - Round Corners:1  640.1x655.1x530.0mm
+            HFSR5-404020-530 v2 (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x40.0x530.0mm
+            HFSR5-404020-530 v2 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x40.0x530.0mm
+            HFSR5-404020-530 v2 (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x40.0x530.0mm
+            HFSR5-404020-530 v2:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x40.0x530.0mm
+            HFSB5-2020-470 v1:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  470.0x20.0x20.0mm
+            HFSB5-2020-470 v1 (7):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  470.0x20.0x20.0mm
+            HFSB5-2020-470 v1 (6):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x570.0x20.0mm
+            HFSB5-2020-470 v1 (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  470.0x20.0x20.0mm
+            HFSB5-2020-470 v1 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x570.0x20.0mm
+            HFSB5-2020-470 v1 (5):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  470.0x20.0x20.0mm
+            HFSB5-2020-470 v1 (4):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x570.0x20.0mm
+            HFSB5-2020-470 v1 (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x570.0x20.0mm
+            HFSB5-2020-530 v2:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x20.0x530.0mm
+            HFSB5-2020-530 v2 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x20.0x530.0mm
+            HFSB5-2020-530 v2 (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x20.0x530.0mm
+            HFSB5-2020-530 v2 (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x20.0x530.0mm
+            Rounded Corners:1  640.1x640.1x87.1mm
+                RoundedCorners v2:1  42.2x112.2x87.1mm
+                    UpperCorner (1):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.0x72.0mm
+                    LowerCorner:1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.1x42.0x87.0mm
+                        MISUMI C-30-RK-3215 Foot v1:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  32.0x32.0x15.0mm
+                        Hardware:1  10.1x10.1x32.8mm
+                            M5-Nut:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.1x10.1x5.0mm
+                            M5x30 BHCS v2:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.5x9.5x32.8mm
+                RoundedCorners v2 (2):1  112.2x42.2x87.1mm
+                    UpperCorner (1) (2):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.0x72.0mm
+                    LowerCorner (2):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.1x87.0mm
+                        MISUMI C-30-RK-3215 Foot v1 (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  32.0x32.0x15.0mm
+                        Hardware (2):1  10.1x10.1x32.8mm
+                            M5-Nut (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.1x10.1x5.0mm
+                            M5x30 BHCS v2 (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.5x9.5x32.8mm
+                RoundedCorners v2 (3):1  42.2x112.2x87.1mm
+                    UpperCorner (1) (3):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.0x72.0mm
+                    LowerCorner (3):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.1x42.0x87.0mm
+                        MISUMI C-30-RK-3215 Foot v1 (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  32.0x32.0x15.0mm
+                        Hardware (3):1  10.1x10.1x32.8mm
+                            M5-Nut (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.1x10.1x5.0mm
+                            M5x30 BHCS v2 (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.5x9.5x32.8mm
+                RoundedCorners v2 (1):1  112.2x42.2x87.1mm
+                    UpperCorner (1) (1):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.0x72.0mm
+                    LowerCorner (1):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.1x87.0mm
+                        MISUMI C-30-RK-3215 Foot v1 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  32.0x32.0x15.0mm
+                        Hardware (1):1  10.1x10.1x32.8mm
+                            M5-Nut (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.1x10.1x5.0mm
+                            M5x30 BHCS v2 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.5x9.5x32.8mm
+        NOT READY IGNORE:1  [hidden]  640.1x675.1x570.0mm
+            Frame - Full 4040:1  640.1x675.1x570.0mm
+                HFSB5-4040-570 v2:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x40.0x570.0mm
+                HFSB5-4040-570 v2 (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x40.0x570.0mm
+                HFSB5-4040-570 v2 (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x40.0x570.0mm
+                HFSB5-4040-570 v2 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x40.0x570.0mm
+                HFSB5-4040-470 v2 (4):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x470.0x40.0mm
+                HFSB5-4040-470 v2 (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x470.0x40.0mm
+                HFSB5-4040-470 v2 (5):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  470.0x40.0x40.0mm
+                HFSB5-4040-470 v2 (6):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  470.0x40.0x40.0mm
+                HFSB5-4040-470 v2:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x470.0x40.0mm
+                HFSB5-4040-470 v2 (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  40.0x470.0x40.0mm
+                HFSB5-4040-470 v2 (7):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  470.0x40.0x40.0mm
+                HFSB5-4040-470 v2 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  470.0x40.0x40.0mm
+                HFSB5-2020-510 v1:6  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x610.0x20.0mm
+                Square Corners (1):1  640.1x640.1x92.1mm
+                    SquareCorners:5  112.2x42.2x92.1mm
+                        UpperCorner (1):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.0x77.0mm
+                        LowerCorner:1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.1x92.0mm
+                            MISUMI C-30-RK-3215 Foot v1:1  [1 bodies, mat=Steel, app=Opaque(39,39,39)]  32.0x32.0x15.0mm
+                    SquareCorners:18  42.2x112.2x92.1mm
+                        UpperCorner (1):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.0x77.0mm
+                        LowerCorner:1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.1x42.0x92.0mm
+                            MISUMI C-30-RK-3215 Foot v1:1  [1 bodies, mat=Steel, app=Opaque(39,39,39)]  32.0x32.0x15.0mm
+                    SquareCorners:19  112.2x42.2x92.1mm
+                        UpperCorner (1):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.0x77.0mm
+                        LowerCorner:1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.1x92.0mm
+                            MISUMI C-30-RK-3215 Foot v1:1  [1 bodies, mat=Steel, app=Opaque(39,39,39)]  32.0x32.0x15.0mm
+                    SquareCorners:20  42.2x112.2x92.1mm
+                        UpperCorner (1):1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.0x42.0x77.0mm
+                        LowerCorner:1  [3 bodies, mat=Steel, app=Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  42.1x42.0x92.0mm
+                            MISUMI C-30-RK-3215 Foot v1:1  [1 bodies, mat=Steel, app=Opaque(39,39,39)]  32.0x32.0x15.0mm
+                HFSB5-2020-510 v1:5  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x610.0x20.0mm
+    Panels and Door:1  604.1x806.0x540.1mm
+        350Door:1  [hidden]  486.7x87.0x540.1mm
+            Handle:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x51.0x196.6mm
+            DoorPanelFrame:1  [12 bodies, mat=Steel, app=Opaque(179,179,179)]  428.0x20.0x489.8mm
+            Panels:1  [2 bodies, mat=Glass, Cast, Gray, app=Glass (Grey)]  418.0x15.8x477.8mm
+            Hinges:1  36.1x15.4x353.4mm
+                Hinge HHPSN-SET(Mirror):1  36.0x15.3x53.4mm
+                    _HNTT5-5(Mirror):1  [1 bodies, mat=Steel, app=Plate]  10.0x4.1x10.0mm
+                    _FB5-8(Mirror):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  10.0x8.0x10.0mm
+                    _HHPSN5-SET_r(Mirror):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  23.0x10.0x50.4mm
+                    _HHPSN5-SET_l(Mirror):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  23.0x10.0x47.0mm
+                    _HHPSN5-SET_p(Mirror):1  [1 bodies, mat=Steel, app=Plate]  4.0x4.0x53.4mm
+                    _HNTT5-5(Mirror):2  [1 bodies, mat=Steel, app=Plate]  10.0x4.1x10.0mm
+                    _HNTT5-5(Mirror):3  [1 bodies, mat=Steel, app=Plate]  10.0x4.1x10.0mm
+                    _HNTT5-5(Mirror):4  [1 bodies, mat=Steel, app=Plate]  10.0x4.1x10.0mm
+                    _FB5-8(Mirror):2  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  10.0x8.0x10.0mm
+                    _FB5-8(Mirror):3  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  10.0x8.0x10.0mm
+                    _FB5-8(Mirror):4  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  10.0x8.0x10.0mm
+                Hinge HHPSN-SET:1  36.0x15.3x53.4mm
+                    _HNTT5-5:1  [1 bodies, mat=Steel, app=Plate]  10.0x4.1x10.0mm
+                    _FB5-8:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  10.0x8.0x10.0mm
+                    _HHPSN5-SET_r:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  23.0x10.0x50.4mm
+                    _HHPSN5-SET_l:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  23.0x10.0x47.0mm
+                    _HHPSN5-SET_p:1  [1 bodies, mat=Steel, app=Plate]  4.0x4.0x53.4mm
+                    _HNTT5-5:2  [1 bodies, mat=Steel, app=Plate]  10.0x4.1x10.0mm
+                    _FB5-8:2  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  10.0x8.0x10.0mm
+                    _HNTT5-5:3  [1 bodies, mat=Steel, app=Plate]  10.0x4.1x10.0mm
+                    _HNTT5-5:4  [1 bodies, mat=Steel, app=Plate]  10.0x4.1x10.0mm
+                    _FB5-8:3  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  10.0x8.0x10.0mm
+                    _FB5-8:4  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  10.0x8.0x10.0mm
+            SkirtFlanges:1  [6 bodies, mat=Steel, app=Opaque(179,179,179)]  465.2x36.0x540.0mm
+            Extrusions:1  468.0x20.0x530.0mm
+                HFSB5-2020-480-LCP-RCP v4 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x20.0x530.0mm
+                HFSB5-2020-380 (300) v1 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  428.0x20.0x20.0mm
+                HFSB5-2020-480-LCP-RCP v4 (1):2  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x20.0x530.0mm
+                HFSB5-2020-380 (300) v1 (1):2  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  428.0x20.0x20.0mm
+        350DeckPanelTop:1  [hidden]  470.1x564.0x19.5mm
+            Panels (1) (1):1  [2 bodies, mat=Glass, Cast, Gray, app=Glass (Grey)]  458.0x558.0x15.8mm
+            PanelFrame (1):1  [12 bodies, mat=Steel, app=Opaque(214,0,0)]  470.0x470.0x19.5mm
+        350DeckPanelBottom:1  [hidden]  470.1x564.0x19.5mm
+            Panels (1) (1) (1):1  [2 bodies, mat=Glass, Cast, Gray, app=Glass (Grey)]  458.0x558.0x15.8mm
+            PanelFrame (1) (1):1  [12 bodies, mat=Steel, app=Opaque(214,0,0)]  470.0x470.0x19.5mm
+        350SidePanel:2  [hidden]  470.0x36.1x539.8mm
+            SidePanelSkirtFlanges:1  [6 bodies, mat=Steel, app=Opaque(179,179,179)]  465.2x36.0x539.8mm
+            SidePanelInnerFrame:1  [6 bodies, mat=Steel, app=Opaque(179,179,179)]  469.9x19.5x528.8mm
+            Panels (1):1  [2 bodies, mat=Glass, Cast, Gray, app=Glass (Grey)]  457.9x15.7x527.8mm
+        350SidePanel (1):1  36.1x564.0x539.8mm
+            SidePanelSkirtFlanges (1):1  [6 bodies, mat=Steel, app=Opaque(179,179,179)]  36.0x465.2x539.8mm
+            SidePanelInnerFrame (1):1  [6 bodies, mat=Steel, app=Opaque(179,179,179), hidden]  19.5x469.9x528.8mm
+            Panels (1) (2):1  [2 bodies, mat=Glass, Cast, Gray, app=Glass (Grey), hidden]  15.7x557.9x527.8mm
+        350SidePanel (2):1  [hidden]  36.1x563.9x539.8mm
+            SidePanelSkirtFlanges (2):1  [6 bodies, mat=Steel, app=Opaque(179,179,179)]  36.0x465.2x539.8mm
+            SidePanelInnerFrame (2):1  [6 bodies, mat=Steel, app=Opaque(179,179,179)]  19.5x469.9x528.8mm
+            Panels (1) (3):1  [2 bodies, mat=Glass, Cast, Gray, app=Glass (Grey)]  15.7x557.9x527.8mm
+    Z Axis:1  [hidden]  511.5x510.1x601.1mm
+        Z Linear Rails:1  510.0x470.1x400.1mm
+            MGN09H1R400Z0HM_FILE_3 v1:1  20.0x10.0x400.0mm
+                MGN09H1R400Z0HM_FILE_1:1  [1 bodies, mat=Steel, app=Opaque(179,179,179), hidden]  20.0x8.0x41.3mm
+                MGN09H1R400Z0HM_FILE:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.0x6.5x400.0mm
+            MGN09H1R400Z0HM_FILE_3 v1(Mirror)(Mirror):1  20.0x10.0x400.0mm
+                MGN09H1R400Z0HM_FILE_1(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179), hidden]  20.0x8.0x41.3mm
+                MGN09H1R400Z0HM_FILE(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.0x6.5x400.0mm
+            MGN09H1R400Z0HM_FILE_3 v1(Mirror) (1):1  20.0x10.0x400.0mm
+                MGN09H1R400Z0HM_FILE_1(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179), hidden]  20.0x8.0x41.3mm
+                MGN09H1R400Z0HM_FILE(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.0x6.5x400.0mm
+            MGN09H1R400Z0HM_FILE_3 v1(Mirror):1  20.0x10.0x400.0mm
+                MGN09H1R400Z0HM_FILE_1(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179), hidden]  20.0x8.0x41.3mm
+                MGN09H1R400Z0HM_FILE(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.0x6.5x400.0mm
+        Z Drives:1  511.5x510.1x71.1mm
+            Z Belt Drive v1:1  [2 bodies, mat=Steel, app=Opaque(214,0,0)]  90.1x77.8x71.1mm
+                Belt Drive Shaft Assembly(Mirror) (1):1  60.4x61.0x60.4mm
+                    625 2RS (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x5.0x17.5mm
+                    5x50 Shaft - With Flat (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.2x60.0x4.6mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                    GT2 20T 9mm (2)(Mirror) (1):1  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x20.0x17.5mm
+                    GT2 80T Pulley Powge(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  55.0x18.0x55.0mm
+                    625 2RS (1)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x5.0x17.5mm
+                    625 2RS (1)(Mirror) (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x5.0x17.5mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                GT2 188mm Belt Loop(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  73.0x6.0x52.7mm
+                Belt Tensioner(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  35.7x20.0x8.8mm
+                M3 Threaded Insert (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x5.3x3.9mm
+                M3x40 SHCS (2)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                Base Plate(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179), hidden]  42.8x33.9x11.0mm
+                    M3x8 SHCS (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x11.0mm
+                    M5 Hex Nut(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  11.6x12.0x4.4mm
+                    M3x8 SHCS (1)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x11.0mm
+                    M3x8 SHCS (1)(Mirror) (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x11.0mm
+                M5x10 BHCS(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.4x10.4x12.8mm
+                M5x40 SHCS (2)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  8.5x8.5x45.0mm
+                Z Motor Unit (M) v2(Mirror) (1):1  42.6x77.7x51.1mm
+                    GT2 16T v2 (1) (1) (1)(Mirror) (1):1  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  13.9x15.5x13.9mm
+                    Z Motor Mount (1) (1) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  42.0x30.7x51.0mm
+                    NEMA17 Stepper (1) (1) (1)(Mirror) (1):1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  42.6x70.9x42.2mm
+                    M3x8 SHCS (1) (2) (1) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x11.0x5.5mm
+                    M3x8 SHCS (1) (2) (1) (1)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x11.0x5.5mm
+                    M3x8 SHCS (1) (2) (1) (1)(Mirror) (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x11.0x5.5mm
+                M3 Threaded Insert (1)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1):5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1):6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1):7  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x5.3x3.9mm
+                M3 Threaded Insert (1)(Mirror) (1):8  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1):9  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x5.3x3.9mm
+                M3x40 SHCS (2)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1):5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1):6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M5x10 BHCS(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.4x10.4x12.8mm
+                M5x40 SHCS (2)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  8.5x8.5x45.0mm
+            Z Belt Drive v1(Mirror):1  [2 bodies, mat=Steel, app=Opaque(214,0,0)]  90.1x77.8x71.1mm
+                Belt Drive Shaft Assembly(Mirror) (1)(Mirror):1  60.4x61.0x60.4mm
+                    625 2RS (1)(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x5.0x17.5mm
+                    5x50 Shaft - With Flat (1)(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.2x60.0x4.6mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                    GT2 20T 9mm (2)(Mirror) (1)(Mirror):1  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x20.0x17.5mm
+                    GT2 80T Pulley Powge(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  55.0x18.0x55.0mm
+                    625 2RS (1)(Mirror) (1)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x5.0x17.5mm
+                    625 2RS (1)(Mirror) (1)(Mirror):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x5.0x17.5mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1)(Mirror):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1)(Mirror):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                GT2 188mm Belt Loop(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  73.0x6.0x52.7mm
+                Belt Tensioner(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  35.7x20.0x8.8mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x5.3x3.9mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                Base Plate(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179), hidden]  42.8x33.9x11.0mm
+                    M3x8 SHCS (1)(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x11.0mm
+                    M5 Hex Nut(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  11.6x12.0x4.4mm
+                    M3x8 SHCS (1)(Mirror) (1)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x11.0mm
+                    M3x8 SHCS (1)(Mirror) (1)(Mirror):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x11.0mm
+                M5x10 BHCS(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.4x10.4x12.8mm
+                M5x40 SHCS (2)(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  8.5x8.5x45.0mm
+                Z Motor Unit (M) v2(Mirror) (1)(Mirror):1  42.6x77.7x51.1mm
+                    GT2 16T v2 (1) (1) (1)(Mirror) (1)(Mirror):1  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  13.9x15.5x13.9mm
+                    Z Motor Mount (1) (1) (1)(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  42.0x30.7x51.0mm
+                    NEMA17 Stepper (1) (1) (1)(Mirror) (1)(Mirror):1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  42.6x70.9x42.2mm
+                    M3x8 SHCS (1) (2) (1) (1)(Mirror) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x11.0x5.5mm
+                    M3x8 SHCS (1) (2) (1) (1)(Mirror) (1)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x11.0x5.5mm
+                    M3x8 SHCS (1) (2) (1) (1)(Mirror) (1)(Mirror):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x11.0x5.5mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror):5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror):6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror):7  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x5.3x3.9mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror):8  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror):9  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x5.3x3.9mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror):5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror):6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M5x10 BHCS(Mirror) (1)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.4x10.4x12.8mm
+                M5x40 SHCS (2)(Mirror) (1)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  8.5x8.5x45.0mm
+            Z Belt Drive v1(Mirror) (1):1  [2 bodies, mat=Steel, app=Opaque(214,0,0)]  90.1x77.8x71.1mm
+                Belt Drive Shaft Assembly(Mirror) (1)(Mirror) (1):1  60.4x61.0x60.4mm
+                    625 2RS (1)(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x5.0x17.5mm
+                    5x50 Shaft - With Flat (1)(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.2x60.0x4.6mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                    GT2 20T 9mm (2)(Mirror) (1)(Mirror) (1):1  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x20.0x17.5mm
+                    GT2 80T Pulley Powge(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  55.0x18.0x55.0mm
+                    625 2RS (1)(Mirror) (1)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x5.0x17.5mm
+                    625 2RS (1)(Mirror) (1)(Mirror) (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x5.0x17.5mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1)(Mirror) (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1)(Mirror) (1):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                GT2 188mm Belt Loop(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  73.0x6.0x52.7mm
+                Belt Tensioner(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  35.7x20.0x8.8mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x5.3x3.9mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                Base Plate(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179), hidden]  42.8x33.9x11.0mm
+                    M3x8 SHCS (1)(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x11.0mm
+                    M5 Hex Nut(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  11.6x12.0x4.4mm
+                    M3x8 SHCS (1)(Mirror) (1)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x11.0mm
+                    M3x8 SHCS (1)(Mirror) (1)(Mirror) (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x11.0mm
+                M5x10 BHCS(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.4x10.4x12.8mm
+                M5x40 SHCS (2)(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  8.5x8.5x45.0mm
+                Z Motor Unit (M) v2(Mirror) (1)(Mirror) (1):1  42.6x77.7x51.1mm
+                    GT2 16T v2 (1) (1) (1)(Mirror) (1)(Mirror) (1):1  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  13.9x15.5x13.9mm
+                    Z Motor Mount (1) (1) (1)(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  42.0x30.7x51.0mm
+                    NEMA17 Stepper (1) (1) (1)(Mirror) (1)(Mirror) (1):1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  42.6x70.9x42.2mm
+                    M3x8 SHCS (1) (2) (1) (1)(Mirror) (1)(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x11.0x5.5mm
+                    M3x8 SHCS (1) (2) (1) (1)(Mirror) (1)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x11.0x5.5mm
+                    M3x8 SHCS (1) (2) (1) (1)(Mirror) (1)(Mirror) (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x11.0x5.5mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror) (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror) (1):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror) (1):5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror) (1):6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror) (1):7  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x5.3x3.9mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror) (1):8  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror) (1):9  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x5.3x3.9mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror) (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror) (1):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror) (1):5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror) (1):6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M5x10 BHCS(Mirror) (1)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.4x10.4x12.8mm
+                M5x40 SHCS (2)(Mirror) (1)(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  8.5x8.5x45.0mm
+            Z Belt Drive v1(Mirror)(Mirror):1  [2 bodies, mat=Steel, app=Opaque(214,0,0)]  90.1x77.8x71.1mm
+                Belt Drive Shaft Assembly(Mirror) (1)(Mirror)(Mirror):1  60.4x61.0x60.4mm
+                    625 2RS (1)(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x5.0x17.5mm
+                    5x50 Shaft - With Flat (1)(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.2x60.0x4.6mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                    GT2 20T 9mm (2)(Mirror) (1)(Mirror)(Mirror):1  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x20.0x17.5mm
+                    GT2 80T Pulley Powge(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  55.0x18.0x55.0mm
+                    625 2RS (1)(Mirror) (1)(Mirror)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x5.0x17.5mm
+                    625 2RS (1)(Mirror) (1)(Mirror)(Mirror):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  17.5x5.0x17.5mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1)(Mirror)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1)(Mirror)(Mirror):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                    M5 1mm Spacer (1) (1)(Mirror) (1)(Mirror)(Mirror):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.6x1.0x13.6mm
+                GT2 188mm Belt Loop(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  73.0x6.0x52.7mm
+                Belt Tensioner(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  35.7x20.0x8.8mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x5.3x3.9mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                Base Plate(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179), hidden]  42.8x33.9x11.0mm
+                    M3x8 SHCS (1)(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x11.0mm
+                    M5 Hex Nut(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  11.6x12.0x4.4mm
+                    M3x8 SHCS (1)(Mirror) (1)(Mirror)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x11.0mm
+                    M3x8 SHCS (1)(Mirror) (1)(Mirror)(Mirror):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x11.0mm
+                M5x10 BHCS(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.4x10.4x12.8mm
+                M5x40 SHCS (2)(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  8.5x8.5x45.0mm
+                Z Motor Unit (M) v2(Mirror) (1)(Mirror)(Mirror):1  42.6x77.7x51.1mm
+                    GT2 16T v2 (1) (1) (1)(Mirror) (1)(Mirror)(Mirror):1  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  13.9x15.5x13.9mm
+                    Z Motor Mount (1) (1) (1)(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  42.0x30.7x51.0mm
+                    NEMA17 Stepper (1) (1) (1)(Mirror) (1)(Mirror)(Mirror):1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  42.6x70.9x42.2mm
+                    M3x8 SHCS (1) (2) (1) (1)(Mirror) (1)(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x11.0x5.5mm
+                    M3x8 SHCS (1) (2) (1) (1)(Mirror) (1)(Mirror)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x11.0x5.5mm
+                    M3x8 SHCS (1) (2) (1) (1)(Mirror) (1)(Mirror)(Mirror):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x11.0x5.5mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror)(Mirror):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror)(Mirror):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror)(Mirror):5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror)(Mirror):6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror)(Mirror):7  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x5.3x3.9mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror)(Mirror):8  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                M3 Threaded Insert (1)(Mirror) (1)(Mirror)(Mirror):9  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x5.3x3.9mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror)(Mirror):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror)(Mirror):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror)(Mirror):5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M3x40 SHCS (2)(Mirror) (1)(Mirror)(Mirror):6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                M5x10 BHCS(Mirror) (1)(Mirror)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.4x10.4x12.8mm
+                M5x40 SHCS (2)(Mirror) (1)(Mirror)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  8.5x8.5x45.0mm
+        Z Idlers:1  480.1x480.1x48.9mm
+            Doom Smildler v3(Mirror) (1):1  30.3x52.7x48.9mm
+                Component2(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  18.0x30.0x36.0mm
+                Component1(Mirror) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  30.2x52.7x21.0mm
+            Doom Smildler v3(Mirror)(Mirror):1  30.3x52.7x48.9mm
+                Component2(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  18.0x30.0x36.0mm
+                Component1(Mirror)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  30.2x52.7x21.0mm
+            Doom Smildler v3(Mirror):1  30.3x52.7x48.9mm
+                Component2(Mirror):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  18.0x30.0x36.0mm
+                Component1(Mirror):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  30.2x52.7x21.0mm
+            Doom Smildler:1  30.3x52.7x48.9mm
+                Component2:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  18.0x30.0x36.0mm
+                Component1:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  30.2x52.7x21.0mm
+        EndstopHousingPissedOff:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  25.2x29.4x39.7mm
+            PCB:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.4x29.4x9.2mm
+                Omron_D2F_F:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  12.8x5.8x9.1mm
+                JST 2 pin:1  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  7.5x7.4x7.6mm
+            Hardware (4):1  24.4x27.8x39.6mm
+                M3x20 SHCS (4):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  23.0x5.5x5.5mm
+                5x7x8 Sleeve Bearing:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  7.0x7.0x8.0mm
+                5x20 sex-bolt:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.3x9.3x20.0mm
+                M4x6 SHCS:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  6.8x6.8x10.3mm
+                M2x10 self tapping:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.8x3.8x9.6mm
+                M3x20 SHCS (4):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  23.0x5.5x5.5mm
+                5x7x8 Sleeve Bearing:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  7.0x7.0x8.0mm
+                M2x10 self tapping:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.8x3.8x9.6mm
+                M2x10 self tapping:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.8x3.8x9.6mm
+                M2x10 self tapping:4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.8x3.8x9.6mm
+    Gantries:1  [hidden]  1522.0x1114.3x896.3mm
+        Stock Doom Gantry:1  [hidden]  1522.0x1114.3x896.3mm
+            A/B Idlers Pinned:1  1041.4x829.5x526.2mm
+                Front Idler A Pinned:1  354.1x755.0x360.1mm
+                    M5x16 BHCS (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  11.9x11.9x18.8mm
+                    Z Belt Clamp Upper (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x28.0x5.2mm
+                    Tensioner A:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  66.9x389.5x316.8mm
+                        Idler Assembly (1):1  66.5x386.0x293.0mm
+                            M5 1mm Spacer (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                            F695 ZZ (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                            M5 1mm Spacer (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                            F695 ZZ (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M3 Threaded Insert (1) (1):1  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        [a]_tensioner_right_pinned.f3d :1  [1 bodies, mat=Steel, app=Opaque(196,53,39)]  25.0x18.0x45.0mm
+                    M3x40 SHCS:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x43.0x5.5mm
+                    M3 Washer (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  7.0x0.6x7.0mm
+                    Front Idler A Bottom (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  46.0x49.5x18.9mm
+                    Front Idler A Top:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  46.0x52.5x19.3mm
+                    M5x16 BHCS (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.7x10.7x18.8mm
+                Front Idler B Pinned:1  565.3x460.4x317.2mm
+                    M3x40 SHCS (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x43.0x5.5mm
+                    Tensioner B:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  389.5x402.7x293.0mm
+                        Idler Assembly:1  66.5x386.0x293.0mm
+                            M5 1mm Spacer:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                            F695 ZZ:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                            M5 1mm Spacer:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                            F695 ZZ:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M3 Threaded Insert (1):1  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        [a]_tensioner_left_pinned.f3d :1  [1 bodies, mat=Steel, app=Opaque(196,53,39)]  25.0x18.0x45.0mm
+                    M3 Washer:1  [1 bodies, mat=Steel, app=Steel - Satin]  7.0x0.6x7.0mm
+                    Z Belt Clamp Upper:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x28.0x5.2mm
+                    M5x16 BHCS:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  11.9x11.9x18.8mm
+                    Front Idler B Top:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  46.0x52.5x19.7mm
+                    Front Idler B Bottom:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  46.0x49.5x19.3mm
+                    M5x16 BHCS:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.7x10.7x18.8mm
+            A/B Drives:1  822.8x653.0x578.1mm
+                A Drive:1  523.5x479.9x380.5mm
+                    M5x10 BHCS (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.4x10.4x12.8mm
+                    M5x16 BHCS (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.5x13.5x18.8mm
+                    Z Belt Clamp Upper (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x28.0x5.2mm
+                    NEMA17 Black (1):1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  42.6x42.2x70.9mm
+                    A Drive Frame:1  [2 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  411.9x256.0x69.3mm
+                        chain_retainer_bracket:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  396.4x225.6x62.1mm
+                            M3 Hext Nut:1  [1 bodies, mat=Steel, app=Steel - Satin]  2.4x5.5x6.4mm
+                            M3 Hext Nut:2  [1 bodies, mat=Steel, app=Steel - Satin]  2.4x5.5x6.4mm
+                    M5x30 BHCS (5):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.5x9.5x32.8mm
+                    M3x30 SHCS (5):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    GT2 20T 6mm (1):1  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  16.0x16.0x16.0mm
+                    Idler Assembly (3):1  66.5x386.0x293.0mm
+                        M5 1mm Spacer (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    cable cover:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  81.6x43.5x35.5mm
+                    M3 Threaded Insert (1) (2):1  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                    M3x12 SHCS (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x15.0mm
+                    M5x10 BHCS (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.2x10.2x12.8mm
+                    M5x10 BHCS (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  12.6x12.6x12.8mm
+                    M5x10 BHCS (1):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.2x13.2x12.8mm
+                    M5x16 BHCS (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.2x13.2x18.8mm
+                    M3x30 SHCS (5):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    M3x30 SHCS (5):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    Idler Assembly (3):3  66.5x386.0x293.0mm
+                        M5 1mm Spacer (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    Idler Assembly (3):2  66.5x386.0x293.0mm
+                        M5 1mm Spacer (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    M5x30 BHCS (5):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.5x9.5x32.8mm
+                    M3 Threaded Insert (1) (2):2  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                    M3x12 SHCS (1):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x15.0mm
+                B Drive:1  153.7x559.1x455.8mm
+                    M5x10 BHCS:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.4x10.4x12.8mm
+                    M5x16 BHCS (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.5x13.5x18.8mm
+                    Z Belt Clamp Upper (2):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x28.0x5.2mm
+                    NEMA17 Black:1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  42.6x42.2x70.9mm
+                    M5x30 BHCS (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.5x9.5x32.8mm
+                    M3x30 SHCS (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    GT2 20T 6mm:1  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  16.0x16.0x16.0mm
+                    Idler Assembly (2):1  66.5x386.0x293.0mm
+                        M5 1mm Spacer (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    B Drive Frame (1):1  [2 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  116.0x56.1x32.9mm
+                    M5x10 BHCS:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  12.6x12.6x12.8mm
+                    M5x10 BHCS:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.2x13.2x12.8mm
+                    M5x16 BHCS (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.2x13.2x18.8mm
+                    M5x10 BHCS:4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.2x10.2x12.8mm
+                    M3x30 SHCS (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    M3x30 SHCS (2):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    Idler Assembly (2):2  66.5x386.0x293.0mm
+                        M5 1mm Spacer (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    Idler Assembly (2):3  66.5x386.0x293.0mm
+                        M5 1mm Spacer (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    M5x30 BHCS (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.5x9.5x32.8mm
+            X Gantry (2):1  1306.4x697.6x845.9mm
+                Toolhead:1  555.2x562.8x320.3mm
+                    Toolhead Cartridge E3D V6:1  [2 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2), hidden]  161.3x172.0x111.0mm
+                        E3D All Metal Hotend V7 v1:1  63.3x26.7x22.3mm
+                            E3D v6 HotEnd - Heatbreak (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  7.0x7.0x21.9mm
+                            E3D v6 HotEnd - Nozzle (1):1  [1 bodies, mat=Steel, app=Brass - Matte]  10.1x10.5x12.5mm
+                            E3D v6 HotEnd - Heat Block (1):1  [1 bodies, mat=Steel, app=Aluminum - Satin]  16.0x23.0x11.5mm
+                            Ceramic Cartridge Heater:1  [1 bodies, mat=Steel, app=Steel - Satin]  20.0x6.0x6.0mm
+                            E3D v6 HotEnd - Heatsink (1) (1):1  [1 bodies, mat=Steel, app=Aluminum - Satin]  22.3x22.3x43.7mm
+                        PTFE (1):1  [1 bodies, mat=Steel, app=Plastic - Glossy (White)]  4.0x4.0x40.0mm
+                        M3x40 SHCS (2):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x43.0x5.5mm
+                        M3x16 SHCS (2):3  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x19.0x5.5mm
+                        M3 Threaded Insert (1) (4):1  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M3x16 SHCS (2):4  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x19.0x5.5mm
+                        M3x40 SHCS (2):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x43.0x5.5mm
+                        M3 Threaded Insert (1) (4):3  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M3 Threaded Insert (1) (4):2  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M3 Threaded Insert (1) (4):4  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                    Toolhead Cartridge - Slice Mosquito v1:1  [2 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  93.7x294.7x165.6mm
+                        M3x16 SHCS (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x19.0x5.5mm
+                        PTFE (1) (1):1  [1 bodies, mat=Steel, app=Plastic - Glossy (White)]  4.0x4.0x24.0mm
+                        mosquito+model+to+publish v1:1  [24 bodies, mat=Steel, app=Steel - Satin]  27.0x18.9x47.0mm
+                        M3x40 SHCS (3):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x43.0x5.5mm
+                        M3 Threaded Insert v4:1  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M2.5x10 SHCS:1  [1 bodies, mat=Steel, app=Steel - Satin]  4.5x4.5x12.5mm
+                        M3x16 SHCS (1):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x19.0x5.5mm
+                        M3x40 SHCS (3):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x43.0x5.5mm
+                        M3 Threaded Insert v4:2  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M3 Threaded Insert v4:4  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M3 Threaded Insert v4:3  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M2.5x10 SHCS:2  [1 bodies, mat=Steel, app=Steel - Satin]  4.5x4.5x12.5mm
+                    Bowden Adapter:1  [hidden]  199.8x366.4x254.5mm
+                        BSP 1/8 Adapter v3:1  [1 bodies, 1 sketches, mat=Steel, app=Opaque(214,0,0)]  277.3x130.8x136.2mm
+                            Bowden Connector v1:1  [1 bodies, mat=Steel, app=Plastic - Glossy (Black)]  17.0x19.1x27.3mm
+                        M3x20 SHCS (1) (1) (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x23.0x5.5mm
+                        Bowden Adapter Rear - IGUS:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  44.2x46.7x59.9mm
+                        TL Collet Adapter:1  [1 bodies, 1 sketches, mat=Steel, app=Opaque(214,0,0)]  24.0x23.3x13.4mm
+                        M3x30 SHCS (6):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        Bowden Adapter Front:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  55.2x54.7x190.5mm
+                            M3 Threaded Insert:2  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                            M3 Threaded Insert:1  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                            M3 Threaded Insert:4  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                            M3 Threaded Insert:3  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        Bowden Adapter Rear - Generic:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  44.2x46.7x59.9mm
+                        M3x20 SHCS (1) (1) (1):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x23.0x5.5mm
+                        M3x30 SHCS (6):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        M3 Threaded Insert (1) (4):5  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M3 Threaded Insert (1) (4):6  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M3 Threaded Insert (1) (4):7  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                        M3 Threaded Insert (1) (4):8  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                    Fan Assembly (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  153.1x449.3x166.3mm
+                        Front Cover (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  60.6x13.6x66.2mm
+                            40x40x10 DC Fan v2 (1):1  [1 bodies, mat=Steel, app=Plastic - Glossy (Black)]  40.7x10.5x40.4mm
+                        M3x12 SHCS (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x15.0x5.5mm
+                        M3x30 SHCS (2) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        4020 Blower Fan v5:1  [2 bodies, mat=Steel, app=Plastic - Matte (Black)]  41.8x17.2x41.2mm
+                        1.75mm Filament Hinge:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  50.0x1.8x1.8mm
+                        M3x30 SHCS (2) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        M3x12 SHCS (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x15.0x5.5mm
+                        M3x16 SHCS (2):5  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x19.0x5.5mm
+                        M3x16 SHCS (2):6  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x19.0x5.5mm
+                        BlowerHousing (1):1  55.1x19.3x59.9mm
+                            BlowerHousing:1  55.1x19.3x59.9mm
+                                Component3:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  55.1x19.3x59.9mm
+                                Component8:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  4.6x0.4x6.6mm
+                                Component4:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  3.4x0.4x6.9mm
+                                Component7:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  3.4x0.4x6.9mm
+                                Component5:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  3.4x0.4x6.9mm
+                                Component10:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  3.6x0.4x8.7mm
+                                Component11:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  3.5x0.4x8.7mm
+                                Component6:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  3.4x0.4x6.9mm
+                                Component9:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  3.4x0.4x6.9mm
+                    M3x6 BHCS (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.7x5.7x7.7mm
+                    VORON Clockwork:1  256.4x224.5x276.9mm
+                        Guidler^VORON Clockwork_X Carriage:1  20.5x40.6x253.5mm
+                            Direct_Drivegear_without_setscrew (1)^Guidler_VORON Clockwork_X Carriage:1  20.0x12.8x12.8mm
+                                stift 3 x 20 (1)^Direct_Drivegear_without_setscrew (1)_Guidler_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.0x20.0x3.0mm
+                                K3x5x7 Needlebearing (1)^Direct_Drivegear_without_setscrew (1)_Guidler_VORON Clockwork_X Carriage:1  [6 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x7.0x5.5mm
+                                Direct_Drivegear_without_setscrew (1)-39^Direct_Drivegear_without_setscrew (1)_Guidler_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  12.8x14.0x12.8mm
+                                K3x5x7 Needlebearing (1)^Direct_Drivegear_without_setscrew (1)_Guidler_VORON Clockwork_X Carriage:2  [6 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x7.0x5.4mm
+                            Spring Assembly (1)^Guidler_VORON Clockwork_X Carriage:1  12.0x22.5x12.0mm
+                                M3 Thumb Screw (1)^Spring Assembly (1)_Guidler_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  22.5x12.0x12.0mm
+                                Spring Assembly (1)-40^Spring Assembly (1)_Guidler_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  11.1x6.8x6.8mm
+                            latch shuttle (1)^Guidler_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.9x10.6x11.5mm
+                            Guidler-41^Guidler_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  14.6x19.6x46.4mm
+                        BMG Drive Mechanism^VORON Clockwork_X Carriage:1  28.0x26.3x26.3mm
+                            Driveshaft Assembly^BMG Drive Mechanism_VORON Clockwork_X Carriage:1  28.0x30.3x30.3mm
+                                Shaft-assembly^Driveshaft Assembly_BMG Drive Mechanism_VORON Clockwork_X Carriage:1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  26.3x28.0x26.3mm
+                                MR85 Ballbearing 5x8x2^Driveshaft Assembly_BMG Drive Mechanism_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.1x2.5x10.1mm
+                                Direct_Drivegear^Driveshaft Assembly_BMG Drive Mechanism_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.5x13.8x9.6mm
+                                MR85 Ballbearing 5x8x2^Driveshaft Assembly_BMG Drive Mechanism_VORON Clockwork_X Carriage:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.6x2.5x9.6mm
+                        NEMA17 Short^VORON Clockwork_X Carriage:1  40.3x43.7x42.0mm
+                            Motorgear_17T_without_setscrew^NEMA17 Short_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.5x13.0x10.5mm
+                            NEMA17 Short-43^NEMA17 Short_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.0x7.1x5.0mm
+                            NEMA17 Short-44^NEMA17 Short_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.0x39.0x5.0mm
+                            NEMA17 Short-45^NEMA17 Short_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  42.0x10.1x42.0mm
+                            NEMA17 Short-46^NEMA17 Short_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  40.8x6.0x40.8mm
+                            NEMA17 Short-47^NEMA17 Short_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x9.8x42.0mm
+                            NEMA17 Short-48^NEMA17 Short_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  4.5x4.9x21.3mm
+                        Motor Plate^VORON Clockwork_X Carriage:1  42.0x132.1x59.9mm
+                            M3x8 SHCS (1)^Motor Plate_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x11.0x5.5mm
+                            Motor Plate-49^Motor Plate_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  44.2x13.7x59.9mm
+                            M3 Threaded Insert (1)^VORON Clockwork_X Carriage:10  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                            M3 Threaded Insert (1)^VORON Clockwork_X Carriage (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x3.9x5.3mm
+                        Chain Anchor  - Generic^VORON Clockwork_X Carriage:1  20.8x23.4x41.5mm
+                            M3 Threaded Insert (1)^Chain Anchor  - Generic_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x5.4x3.9mm
+                            Chain Anchor  - Generic-50^Chain Anchor  - Generic_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  23.4x20.8x41.5mm
+                            M3 Threaded Insert (1)^Chain Anchor  - Generic_VORON Clockwork_X Carriage:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x5.4x3.9mm
+                            M3 Threaded Insert (1)^Chain Anchor  - Generic_VORON Clockwork_X Carriage:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x5.4x3.9mm
+                        Latch^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  34.4x11.0x24.1mm
+                        M3x30 SHCS^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        Connector cover^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  30.3x53.7x51.8mm
+                        Chain Anchor - IGUS^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  23.4x20.8x41.5mm
+                        M3x20 SHCS (1) (1)^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                        Main Body^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  55.0x24.6x60.0mm
+                        M3x8 SHCS (1)^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  11.0x5.5x5.5mm
+                        M3x20 SHCS (1) (1)^VORON Clockwork_X Carriage (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        M3x30 SHCS^VORON Clockwork_X Carriage:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        M3x30 SHCS^VORON Clockwork_X Carriage:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        M3x20 SHCS (1) (1)^VORON Clockwork_X Carriage:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                        M3x20 SHCS (1) (1)^VORON Clockwork_X Carriage:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:7  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        M3x30 SHCS^VORON Clockwork_X Carriage:4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:8  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x5.4x3.9mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:9  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x5.4x3.9mm
+                    Klicky AB mount (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  27.1x18.8x29.7mm
+                    X Carriage Frame (1):1  47.2x41.7x68.8mm
+                        x_carriage_frame_left:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  21.6x32.4x68.8mm
+                        x_carriage_frame_right:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2), hidden]  21.6x32.4x68.8mm
+                        x_carriage_frame_right_endstop:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  25.6x37.6x68.8mm
+                            KW10 Microswitch:1  13.0x5.8x13.2mm
+                                Component3_1^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  4.4x3.8x13.1mm
+                                    Component6^Component3_1_Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  4.4x3.8x13.1mm
+                                Component7^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.0x1.2x1.2mm
+                                Component8^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.2x5.8x12.8mm
+                        M3 Hex Nut:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  2.4x5.5x6.4mm
+                        M3 Threaded Insert (1) (2) (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        M3x40 SHCS (2) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                        probe_bracket (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  18.7x4.0x8.2mm
+                            M3 Threaded Insert (1) (2) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                            M3 Threaded Insert (1) (2) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        probe_bracket_9mm:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  18.7x4.0x8.2mm
+                            M3 Threaded Insert (1) (2) (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                            M3 Threaded Insert (1) (2) (1) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        3x6mm Magnet (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179), hidden]  3.0x6.0x6.0mm
+                        M3x30 SHCS (1) (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  33.0x5.5x5.5mm
+                        M3x8 BHCS:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.7x9.7x5.7mm
+                        M3x12 SHCS:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x15.0x5.5mm
+                        M3 Hex Nut:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  2.4x6.4x5.5mm
+                        M3 Threaded Insert (1) (2) (1):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        M3x8 BHCS:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.7x9.7x5.7mm
+                        M3x8 BHCS:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.7x9.7x5.7mm
+                        M3x8 BHCS:4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.7x9.7x5.7mm
+                        M3x12 SHCS:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x15.0x5.5mm
+                    MGN12H1R400Z0HM_FILE_1:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  46.4x10.0x27.0mm
+                    M3x6 BHCS (1):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.7x5.7x7.7mm
+                X Backer:3  [1 bodies, mat=Steel, app=Steel - Satin]  360.0x1.9x18.0mm
+                X/Y Joints:1  655.3x1187.6x845.9mm
+                    XY Joint - Right:1  [2 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  749.4x655.3x845.9mm
+                        XY Cable Chain Bridge - IGUS:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  262.3x484.9x164.5mm
+                            0 (1):1  [1 bodies, mat=Steel, app=Plastic - Glossy (Black)]  17.4x31.5x15.0mm
+                            M3 Threaded Insert (1) (3):1  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                            M3x6 BHCS:1  [1 bodies, mat=Steel, app=Plastic - Matte (Black)]  5.7x5.7x7.7mm
+                            M3 Threaded Insert (1) (3):2  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                            M3x6 BHCS:2  [1 bodies, mat=Steel, app=Plastic - Matte (Black)]  5.7x5.7x7.7mm
+                        GT2 20T Idler Gates v2 (1):1  [3 bodies, mat=Steel, app=Aluminum - Satin|Steel - Satin]  15.0x15.0x10.0mm
+                        GT2 20T Idler v3 (2) (1):1  [3 bodies, mat=Steel, app=Aluminum - Satin|Steel - Satin]  18.0x18.0x8.6mm
+                        M5 Hex Nut (5):3  [1 bodies, mat=Steel, app=Steel - Satin]  8.0x9.3x4.4mm
+                        M5x16 BHCS (2) (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  9.5x9.5x18.8mm
+                        M5x30 BHCS (1) (2):1  [1 bodies, mat=Steel, app=Steel - Satin]  9.5x9.5x32.8mm
+                        M5x40 SHCS (2) (2):1  [1 bodies, mat=Steel, app=Steel - Satin]  8.5x8.5x45.0mm
+                        M3x16 SHCS (2) (1) (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x19.0mm
+                        Idler Assembly (1) (2):1  66.5x386.0x293.0mm
+                            M5 1mm Spacer (1) (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.0x10.0x1.0mm
+                            F695 ZZ (1) (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                            M5 1mm Spacer (1) (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.0x10.0x1.0mm
+                            F695 ZZ (1) (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M3x30 SHCS (1) (1):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x33.0mm
+                        Microswitch Endstop Pod:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  376.1x228.5x343.1mm
+                            Microswitch v4:1  [4 bodies, mat=Steel, app=Steel - Satin]  12.2x13.0x6.0mm
+                            M2x8 Self-tapping Screw:2  [1 bodies, mat=Steel, app=Steel - Satin]  3.5x3.5x9.3mm
+                            Microswitch v4:2  [4 bodies, mat=Steel, app=Steel - Satin]  13.0x12.2x6.0mm
+                            M2x8 Self-tapping Screw:4  [1 bodies, mat=Steel, app=Steel - Satin]  3.5x3.5x9.3mm
+                            M2x8 Self-tapping Screw:3  [1 bodies, mat=Steel, app=Steel - Satin]  3.5x3.5x9.3mm
+                            M2x8 Self-tapping Screw:1  [1 bodies, mat=Steel, app=Steel - Satin]  3.5x3.5x9.3mm
+                        Hall Effect Endstop Pod:1  [1 bodies, mat=Steel, app=Opaque(214,0,0), hidden]  375.8x219.6x424.1mm
+                            VORONDESIGN_XY-Endstop:1  [24 bodies, mat=Steel, app=Opaque(179,179,179)]  56.0x18.0x13.6mm
+                            M3x8 SHCS (1) (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x11.0mm
+                            M3x8 SHCS (1) (1):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x11.0mm
+                        MGN9H (1) (1) (1):1  [hidden]  20.0x40.7x8.0mm
+                            MGN9H - Carriage (9) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x29.9x8.0mm
+                            MGN9H - Carriage (1) (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x4.1x7.7mm
+                            MGN9H - Carriage (2) (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  2.6x1.3x2.6mm
+                            MGN9H - Carriage (3) (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  2.6x1.3x2.6mm
+                            MGN9H - Carriage (4) (1) (1):1  [1 bodies, mat=Steel, app=Plastic - Glossy (Black)]  20.0x0.9x7.7mm
+                            MGN9H - Carriage (5) (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x4.1x7.7mm
+                            MGN9H - Carriage (6) (1) (1):1  [1 bodies, mat=Steel, app=Plastic - Glossy (Black)]  20.0x0.9x7.7mm
+                            MGN9H - Carriage (7) (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  2.6x1.3x2.6mm
+                            MGN9H - Carriage (8) (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  2.6x1.3x2.6mm
+                        XY Cable Chain Bridge - Generic:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  66.2x198.1x44.2mm
+                            M3 Threaded Insert (1) (3):3  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                            M3 Threaded Insert (1) (3):4  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                            M3 Threaded Insert (1) (3):5  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                        M5x16 BHCS (2) (1):2  [1 bodies, mat=Steel, app=Steel - Satin]  11.2x11.2x18.8mm
+                        M5 Hex Nut (5):1  [1 bodies, mat=Steel, app=Steel - Satin]  12.0x11.6x4.4mm
+                        M5x40 SHCS (2) (2):2  [1 bodies, mat=Steel, app=Steel - Satin]  8.5x8.5x45.0mm
+                        M5x40 SHCS (2) (2):3  [1 bodies, mat=Steel, app=Steel - Satin]  8.5x8.5x45.0mm
+                        M3x16 SHCS (2) (1) (1):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x19.0mm
+                        M5 Hex Nut (5):2  [1 bodies, mat=Steel, app=Steel - Satin]  8.0x9.3x4.4mm
+                        M3x30 SHCS (1) (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x33.0mm
+                        M5x40 SHCS (2) (2):4  [1 bodies, mat=Steel, app=Steel - Satin]  8.5x8.5x45.0mm
+                    XY Joint - Left:1  [2 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  195.1x469.1x347.8mm
+                        MGN9H (1) (1):1  [hidden]  20.0x40.7x8.0mm
+                            MGN9H - Carriage (9):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x29.9x8.0mm
+                            MGN9H - Carriage (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x4.1x7.7mm
+                            MGN9H - Carriage (2) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  2.6x1.3x2.6mm
+                            MGN9H - Carriage (3) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  2.6x1.3x2.6mm
+                            MGN9H - Carriage (4) (1):1  [1 bodies, mat=Steel, app=Plastic - Glossy (Black)]  20.0x0.9x7.7mm
+                            MGN9H - Carriage (5) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x4.1x7.7mm
+                            MGN9H - Carriage (6) (1):1  [1 bodies, mat=Steel, app=Plastic - Glossy (Black)]  20.0x0.9x7.7mm
+                            MGN9H - Carriage (7) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  2.6x1.3x2.6mm
+                            MGN9H - Carriage (8) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  2.6x1.3x2.6mm
+                        GT2 20T Idler Gates v2:1  [3 bodies, mat=Steel, app=Aluminum - Satin|Steel - Satin]  15.0x15.0x10.0mm
+                        M3x16 SHCS (2) (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x19.0mm
+                        M5x40 SHCS (2) (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  8.5x8.5x45.0mm
+                        M5x30 BHCS (1) (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  9.5x9.5x32.8mm
+                        Idler Assembly (1) (1):1  66.5x386.0x293.0mm
+                            M5 1mm Spacer (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.0x10.0x1.0mm
+                            F695 ZZ (1) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                            M5 1mm Spacer (1) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.0x10.0x1.0mm
+                            F695 ZZ (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        GT2 20T Idler v3 (2):1  [3 bodies, mat=Steel, app=Aluminum - Satin|Steel - Satin]  18.0x18.0x8.6mm
+                        M5 Hex Nut (4):3  [1 bodies, mat=Steel, app=Steel - Satin]  12.0x11.6x4.4mm
+                        M5x10 BHCS (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.2x10.2x12.8mm
+                        M5x40 SHCS (2) (1):3  [1 bodies, mat=Steel, app=Steel - Satin]  8.5x8.5x45.0mm
+                        M5x40 SHCS (2) (1):2  [1 bodies, mat=Steel, app=Steel - Satin]  8.5x8.5x45.0mm
+                        M3x16 SHCS (2) (1):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x19.0mm
+                        M5x40 SHCS (2) (1):4  [1 bodies, mat=Steel, app=Steel - Satin]  8.5x8.5x45.0mm
+                        M5 Hex Nut (4):2  [1 bodies, mat=Steel, app=Steel - Satin]  8.0x9.3x4.4mm
+                        M5 Hex Nut (4):1  [1 bodies, mat=Steel, app=Steel - Satin]  8.0x9.3x4.4mm
+                        M5x10 BHCS (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  12.6x12.6x12.8mm
+                        M3x16 SHCS (2) (1):3  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x19.0mm
+                        M3x16 SHCS (2) (1):4  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x19.0mm
+                Y Carriages (1):1  20.0x41.3x8.0mm
+                    MGN09H1R400Z0HM_FILE_1 (5):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x41.3x8.0mm
+                    MGN09H1R400Z0HM_FILE_1 (6):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x41.3x8.0mm
+                X Rails:1  400.1x30.0x30.0mm
+                    MGN09H1R400Z0HM_FILE_3.f3d :4  400.0x10.0x20.0mm
+                        MGN09H1R400Z0HM_FILE_1:1  [1 bodies, mat=Steel, app=Opaque(64,226,1)]  41.3x8.0x20.0mm
+                        MGN09H1R400Z0HM_FILE:1  [1 bodies, mat=Steel, app=Opaque(64,226,1)]  400.0x6.5x9.0mm
+                    MGN09H1R400Z0HM_FILE_3.f3d :3  400.0x20.0x10.0mm
+                        MGN09H1R400Z0HM_FILE_1:1  [1 bodies, mat=Steel, app=Opaque(64,226,1)]  41.3x20.0x8.0mm
+                        MGN09H1R400Z0HM_FILE:1  [1 bodies, mat=Steel, app=Opaque(64,226,1)]  400.0x9.0x6.5mm
+                HFSB5-2020-430 v2:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  430.0x20.0x20.0mm
+            Y Rails and Backers:1  508.0x400.1x28.4mm
+                MGN09H1R400Z0HM_FILE_3 v1 (5):1  9.0x400.0x6.5mm
+                    MGN09H1R400Z0HM_FILE (5):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.0x400.0x6.5mm
+                MGN09H1R400Z0HM_FILE_3 v1 (6):1  9.0x400.0x6.5mm
+                    MGN09H1R400Z0HM_FILE (6):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.0x400.0x6.5mm
+                Y Backer:6  [1 bodies, mat=Steel ASTM A36, app=Steel - Rough]  18.0x390.0x1.9mm
+                Y Backer:5  [1 bodies, mat=Steel ASTM A36, app=Steel - Rough]  18.0x390.0x1.9mm
+            Z Carriages:3  510.0x466.0x41.3mm
+                MGN09H1R400Z0HM_FILE_1(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x8.0x41.3mm
+                MGN09H1R400Z0HM_FILE_1(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x8.0x41.3mm
+                MGN09H1R400Z0HM_FILE_1:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x8.0x41.3mm
+                MGN09H1R400Z0HM_FILE_1(Mirror)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x8.0x41.3mm
+            Z Joints:1  1179.1x990.6x122.3mm
+                Z Joint:1  427.3x620.3x89.7mm
+                    Z Bearing Block Bottom:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x24.0x30.4mm
+                    M5x40 SHCS:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.6x9.6x45.0mm
+                    M3x20 SHCS:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                    Z Bearing Block Top:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x25.0x20.3mm
+                    Z Belt Clamp Lower:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x25.0x5.6mm
+                    MGN9H:1  [9 bodies, mat=Steel, app=Opaque(179,179,179)|Plastic - Glossy (Black), hidden]  20.0x8.0x40.7mm
+                    M3x30 SHCS:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    M5x30 BHCS:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.5x9.5x32.8mm
+                    M5 Hex Nut:1  [1 bodies, mat=Steel, app=Steel - Satin]  9.3x8.0x4.4mm
+                    M3x20 SHCS:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  6.5x23.0x6.5mm
+                    M3x20 SHCS:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                    M3x20 SHCS:4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  6.5x23.0x6.5mm
+                Z Joint (2):1  427.3x620.3x89.7mm
+                    Z Bearing Block Bottom (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x24.0x30.4mm
+                    M5x40 SHCS (4):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.6x9.6x45.0mm
+                    M3x20 SHCS (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                    Z Bearing Block Top (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x25.0x20.3mm
+                    Z Belt Clamp Lower (2):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x25.0x5.6mm
+                    MGN9H (2):1  [9 bodies, mat=Steel, app=Opaque(179,179,179)|Plastic - Glossy (Black), hidden]  20.0x8.0x40.7mm
+                    M3x30 SHCS (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    M5x30 BHCS (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.5x9.5x32.8mm
+                    M5 Hex Nut (2):1  [1 bodies, mat=Steel, app=Steel - Satin]  9.3x8.0x4.4mm
+                    M3x20 SHCS (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  6.5x23.0x6.5mm
+                    M3x20 SHCS (2):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                    M3x20 SHCS (2):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  6.5x23.0x6.5mm
+                Z Joint (1):1  427.3x620.3x89.7mm
+                    Z Bearing Block Bottom (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x24.0x30.4mm
+                    M5x40 SHCS (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.6x9.6x45.0mm
+                    M3x20 SHCS (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                    Z Bearing Block Top (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x25.0x20.3mm
+                    Z Belt Clamp Lower (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x25.0x5.6mm
+                    MGN9H (1):1  [9 bodies, mat=Steel, app=Opaque(179,179,179)|Plastic - Glossy (Black), hidden]  20.0x8.0x40.7mm
+                    M3x30 SHCS (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    M5x30 BHCS (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.5x9.5x32.8mm
+                    M5 Hex Nut (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  9.3x8.0x4.4mm
+                    M3x20 SHCS (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  6.5x23.0x6.5mm
+                    M3x20 SHCS (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                    M3x20 SHCS (1):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  6.5x23.0x6.5mm
+                Z Joint Hall Effect:1  333.0x362.0x122.3mm
+                    Z Bearing Block Top HallEffect:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x25.0x20.3mm
+                    M3x20 SHCS (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                    M5x30 BHCS (4):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.5x9.5x32.8mm
+                    Z Bearing Block Bottom (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x24.0x30.4mm
+                    M5x40 SHCS (5):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.6x9.6x45.0mm
+                    M3x30 SHCS (4):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    Z Belt Clamp Lower (3):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x25.0x5.6mm
+                    MGN9H (3):1  [9 bodies, mat=Steel, app=Opaque(179,179,179)|Plastic - Glossy (Black), hidden]  20.0x8.0x40.7mm
+                    M5 Hex Nut (3):1  [1 bodies, mat=Steel, app=Steel - Satin]  9.3x8.0x4.4mm
+                    M3x20 SHCS (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  6.5x23.0x6.5mm
+                    M3x20 SHCS (3):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                    M3x20 SHCS (3):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  6.5x23.0x6.5mm
+            Gantry Outer Extrusions (2):1  509.9x476.1x20.0mm
+                HFSB5-2020-450 v2:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x450.0x20.0mm
+                HFSB5-2020-340 v2:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  340.0x20.0x20.0mm
+                HFSB5-2020-450 v2 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x450.0x20.0mm
+            Klicky Probe Dock:1  36.3x71.5x66.8mm
+                Dock Mount fixed (1):1  [1 bodies, mat=ABS Plastic, app=Opaque(255,0,0) (1) (2)]  36.3x48.3x66.7mm
+                Probe v0.2 (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  27.1x17.3x10.7mm
+                Probe Dock v0.2 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  36.3x19.0x10.5mm
+        MGN12 Gantry Afterburner:1  [hidden]  1041.4x951.0x588.3mm
+            A/B Drives Pinned(1):1  510.1x386.0x588.1mm
+                B Drive Pinned:1  124.8x386.0x356.0mm
+                    b_drive_frame_upper_pinned v1:1  [1 bodies, mat=Plastic, Opaque White, app=Opaque(179,179,179)]  116.0x56.0x16.0mm
+                    b_drive_frame_lower_pinned v1:1  [1 bodies, mat=Plastic, Opaque White, app=Opaque(179,179,179)]  116.0x53.0x18.0mm
+                    Idler Assembly (2):4  66.5x386.0x293.0mm
+                        M5 1mm Spacer (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    M5x16 BHCS (2):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.5x13.5x18.8mm
+                    Z Belt Clamp Upper (2):2  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x28.0x5.2mm
+                    M3x30 SHCS (2):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    GT2 20T 6mm:2  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  16.0x16.0x16.0mm
+                    Idler Assembly (2):5  66.5x386.0x293.0mm
+                        M5 1mm Spacer (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    M3x30 SHCS (2):5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    NEMA17 Black:2  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  42.6x42.2x70.9mm
+                    M5x10 BHCS:5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.4x10.4x12.8mm
+                    M5x10 BHCS:6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  12.6x12.6x12.8mm
+                    M5x10 BHCS:7  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.2x13.2x12.8mm
+                    M5x10 BHCS:8  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.2x10.2x12.8mm
+                    M5x16 BHCS (2):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.2x13.2x18.8mm
+                    M3x30 SHCS (2):6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    Idler Assembly (2):6  66.5x386.0x293.0mm
+                        M5 1mm Spacer (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                A Drive Pinned with Y Endstop:1  124.8x386.0x321.0mm
+                    a_drive_frame_upper_with_endstop_pinned v1:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  116.0x56.0x16.0mm
+                        JST-XH 2Pin v1:1  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  10.0x6.0x8.0mm
+                    a_drive_frame_lower_pinned v1:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  116.0x53.0x18.0mm
+                    NEMA17 Black (1):2  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  42.6x42.2x70.9mm
+                    Z Belt Clamp Upper (3):2  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x28.0x5.2mm
+                    GT2 20T 6mm (1):2  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  16.0x16.0x16.0mm
+                    M3x30 SHCS (5):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    M3x30 SHCS (5):5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    Idler Assembly (3):4  66.5x386.0x293.0mm
+                        M5 1mm Spacer (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    Idler Assembly (3):5  66.5x386.0x293.0mm
+                        M5 1mm Spacer (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    M3x30 SHCS (5):6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    Idler Assembly (3):6  66.5x386.0x293.0mm
+                        M5 1mm Spacer (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    M3 Threaded Insert (1) (2):3  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                    M3 Threaded Insert (1) (2):4  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                    M3x12 SHCS (1):3  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x15.0mm
+                    M3x12 SHCS (1):4  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x15.0mm
+                    KW10 Microswitch:3  13.2x13.0x5.8mm
+                        Component3_1^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  13.1x4.4x3.8mm
+                            Component6^Component3_1_Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.1x4.4x3.8mm
+                        Component7^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  1.2x3.0x1.2mm
+                        Component8^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  12.8x10.2x5.8mm
+                    KW10 Microswitch:2  13.2x13.0x5.8mm
+                        Component3_1^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  13.1x4.4x3.8mm
+                            Component6^Component3_1_Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.1x4.4x3.8mm
+                        Component7^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  1.2x3.0x1.2mm
+                        Component8^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  12.8x10.2x5.8mm
+            A/B Idlers Pinned (1):1  1041.4x829.5x526.2mm
+                Front Idler A Pinned:2  354.1x755.0x360.1mm
+                    M5x16 BHCS (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  11.9x11.9x18.8mm
+                    Z Belt Clamp Upper (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x28.0x5.2mm
+                    Tensioner A:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  66.9x389.5x316.8mm
+                        Idler Assembly (1):1  66.5x386.0x293.0mm
+                            M5 1mm Spacer (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                            F695 ZZ (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                            M5 1mm Spacer (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                            F695 ZZ (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M3 Threaded Insert (1) (1):1  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        [a]_tensioner_right_pinned.f3d :1  [1 bodies, mat=Steel, app=Opaque(196,53,39)]  25.0x18.0x45.0mm
+                    M3x40 SHCS:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x43.0x5.5mm
+                    M3 Washer (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  7.0x0.6x7.0mm
+                    Front Idler A Bottom (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  46.0x49.5x18.9mm
+                    Front Idler A Top:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  46.0x52.5x19.3mm
+                    M5x16 BHCS (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.7x10.7x18.8mm
+                Front Idler B Pinned:2  565.3x460.4x317.2mm
+                    M3x40 SHCS (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x43.0x5.5mm
+                    Tensioner B:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  389.5x402.7x293.0mm
+                        Idler Assembly:1  66.5x386.0x293.0mm
+                            M5 1mm Spacer:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                            F695 ZZ:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                            M5 1mm Spacer:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                            F695 ZZ:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M3 Threaded Insert (1):1  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        [a]_tensioner_left_pinned.f3d :1  [1 bodies, mat=Steel, app=Opaque(196,53,39)]  25.0x18.0x45.0mm
+                    M3 Washer:1  [1 bodies, mat=Steel, app=Steel - Satin]  7.0x0.6x7.0mm
+                    Z Belt Clamp Upper:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x28.0x5.2mm
+                    M5x16 BHCS:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  11.9x11.9x18.8mm
+                    Front Idler B Top:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  46.0x52.5x19.7mm
+                    Front Idler B Bottom:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  46.0x49.5x19.3mm
+                    M5x16 BHCS:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.7x10.7x18.8mm
+            X Gantry (1):1  629.0x562.8x320.3mm
+                X/Y Joints MGN12H Pinned:1  509.9x48.6x50.8mm
+                    MGN12XY Joint Pinned Left:1  [4 bodies, mat=Plastic, Opaque White, app=Opaque(179,179,179)|Opaque(255,0,0) (1) (2)]  72.0x48.6x50.0mm
+                    MGN12XY Joint Pinned - Right (1):1  [4 bodies, mat=Steel, app=Opaque(179,179,179)|Opaque(255,0,0) (1) (2)]  72.0x48.6x50.7mm
+                Y Carriages (2):1  509.9x41.3x8.0mm
+                    MGN09H1R400Z0HM_FILE_1 (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x41.3x8.0mm
+                    MGN09H1R400Z0HM_FILE_1 (4):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x41.3x8.0mm
+                MGN12H1R400Z0HM_FILE_2 v1:2  400.0x8.0x12.0mm
+                    MGN12H1R400Z0HM_FILE:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  400.0x8.0x12.0mm
+                HFSB5-2020-430 v2 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  430.0x20.0x20.0mm
+                Toolhead:2  555.2x562.8x320.3mm
+                    Toolhead Cartridge E3D V6:1  [2 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2), hidden]  161.3x172.0x111.0mm
+                        E3D All Metal Hotend V7 v1:1  63.3x26.7x22.3mm
+                            E3D v6 HotEnd - Heatbreak (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  7.0x7.0x21.9mm
+                            E3D v6 HotEnd - Nozzle (1):1  [1 bodies, mat=Steel, app=Brass - Matte]  10.1x10.5x12.5mm
+                            E3D v6 HotEnd - Heat Block (1):1  [1 bodies, mat=Steel, app=Aluminum - Satin]  16.0x23.0x11.5mm
+                            Ceramic Cartridge Heater:1  [1 bodies, mat=Steel, app=Steel - Satin]  20.0x6.0x6.0mm
+                            E3D v6 HotEnd - Heatsink (1) (1):1  [1 bodies, mat=Steel, app=Aluminum - Satin]  22.3x22.3x43.7mm
+                        PTFE (1):1  [1 bodies, mat=Steel, app=Plastic - Glossy (White)]  4.0x4.0x40.0mm
+                        M3x40 SHCS (2):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x43.0x5.5mm
+                        M3x16 SHCS (2):3  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x19.0x5.5mm
+                        M3 Threaded Insert (1) (4):1  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M3x16 SHCS (2):4  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x19.0x5.5mm
+                        M3x40 SHCS (2):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x43.0x5.5mm
+                        M3 Threaded Insert (1) (4):3  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M3 Threaded Insert (1) (4):2  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M3 Threaded Insert (1) (4):4  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                    Toolhead Cartridge - Slice Mosquito v1:1  [2 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  93.7x294.7x165.6mm
+                        M3x16 SHCS (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x19.0x5.5mm
+                        PTFE (1) (1):1  [1 bodies, mat=Steel, app=Plastic - Glossy (White)]  4.0x4.0x24.0mm
+                        mosquito+model+to+publish v1:1  [24 bodies, mat=Steel, app=Steel - Satin]  27.0x18.9x47.0mm
+                        M3x40 SHCS (3):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x43.0x5.5mm
+                        M3 Threaded Insert v4:1  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M2.5x10 SHCS:1  [1 bodies, mat=Steel, app=Steel - Satin]  4.5x4.5x12.5mm
+                        M3x16 SHCS (1):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x19.0x5.5mm
+                        M3x40 SHCS (3):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x43.0x5.5mm
+                        M3 Threaded Insert v4:2  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M3 Threaded Insert v4:4  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M3 Threaded Insert v4:3  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M2.5x10 SHCS:2  [1 bodies, mat=Steel, app=Steel - Satin]  4.5x4.5x12.5mm
+                    Bowden Adapter:1  [hidden]  199.8x366.4x254.5mm
+                        BSP 1/8 Adapter v3:1  [1 bodies, 1 sketches, mat=Steel, app=Opaque(214,0,0)]  277.3x130.8x136.2mm
+                            Bowden Connector v1:1  [1 bodies, mat=Steel, app=Plastic - Glossy (Black)]  17.0x19.1x27.3mm
+                        M3x20 SHCS (1) (1) (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x23.0x5.5mm
+                        Bowden Adapter Rear - IGUS:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  44.2x46.7x59.9mm
+                        TL Collet Adapter:1  [1 bodies, 1 sketches, mat=Steel, app=Opaque(214,0,0)]  24.0x23.3x13.4mm
+                        M3x30 SHCS (6):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        Bowden Adapter Front:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  55.2x54.7x190.5mm
+                            M3 Threaded Insert:2  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                            M3 Threaded Insert:1  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                            M3 Threaded Insert:4  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                            M3 Threaded Insert:3  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        Bowden Adapter Rear - Generic:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  44.2x46.7x59.9mm
+                        M3x20 SHCS (1) (1) (1):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x23.0x5.5mm
+                        M3x30 SHCS (6):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        M3 Threaded Insert (1) (4):5  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M3 Threaded Insert (1) (4):6  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                        M3 Threaded Insert (1) (4):7  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                        M3 Threaded Insert (1) (4):8  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                    Fan Assembly (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  153.1x449.3x166.3mm
+                        Front Cover (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  60.6x13.6x66.2mm
+                            40x40x10 DC Fan v2 (1):1  [1 bodies, mat=Steel, app=Plastic - Glossy (Black)]  40.7x10.5x40.4mm
+                        M3x12 SHCS (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x15.0x5.5mm
+                        M3x30 SHCS (2) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        4020 Blower Fan v5:1  [2 bodies, mat=Steel, app=Plastic - Matte (Black)]  41.8x17.2x41.2mm
+                        1.75mm Filament Hinge:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  50.0x1.8x1.8mm
+                        M3x30 SHCS (2) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        M3x12 SHCS (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x15.0x5.5mm
+                        M3x16 SHCS (2):5  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x19.0x5.5mm
+                        M3x16 SHCS (2):6  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x19.0x5.5mm
+                        BlowerHousing (1):1  55.1x19.3x59.9mm
+                            BlowerHousing:1  55.1x19.3x59.9mm
+                                Component3:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  55.1x19.3x59.9mm
+                                Component8:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  4.6x0.4x6.6mm
+                                Component4:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  3.4x0.4x6.9mm
+                                Component7:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  3.4x0.4x6.9mm
+                                Component5:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  3.4x0.4x6.9mm
+                                Component10:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  3.6x0.4x8.7mm
+                                Component11:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  3.5x0.4x8.7mm
+                                Component6:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  3.4x0.4x6.9mm
+                                Component9:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  3.4x0.4x6.9mm
+                    M3x6 BHCS (1):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.7x5.7x7.7mm
+                    VORON Clockwork:1  256.4x224.5x276.9mm
+                        Guidler^VORON Clockwork_X Carriage:1  20.5x40.6x253.5mm
+                            Direct_Drivegear_without_setscrew (1)^Guidler_VORON Clockwork_X Carriage:1  20.0x12.8x12.8mm
+                                stift 3 x 20 (1)^Direct_Drivegear_without_setscrew (1)_Guidler_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.0x20.0x3.0mm
+                                K3x5x7 Needlebearing (1)^Direct_Drivegear_without_setscrew (1)_Guidler_VORON Clockwork_X Carriage:1  [6 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x7.0x5.5mm
+                                Direct_Drivegear_without_setscrew (1)-39^Direct_Drivegear_without_setscrew (1)_Guidler_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  12.8x14.0x12.8mm
+                                K3x5x7 Needlebearing (1)^Direct_Drivegear_without_setscrew (1)_Guidler_VORON Clockwork_X Carriage:2  [6 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x7.0x5.4mm
+                            Spring Assembly (1)^Guidler_VORON Clockwork_X Carriage:1  12.0x22.5x12.0mm
+                                M3 Thumb Screw (1)^Spring Assembly (1)_Guidler_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  22.5x12.0x12.0mm
+                                Spring Assembly (1)-40^Spring Assembly (1)_Guidler_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  11.1x6.8x6.8mm
+                            latch shuttle (1)^Guidler_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.9x10.6x11.5mm
+                            Guidler-41^Guidler_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  14.6x19.6x46.4mm
+                        BMG Drive Mechanism^VORON Clockwork_X Carriage:1  28.0x26.3x26.3mm
+                            Driveshaft Assembly^BMG Drive Mechanism_VORON Clockwork_X Carriage:1  28.0x30.3x30.3mm
+                                Shaft-assembly^Driveshaft Assembly_BMG Drive Mechanism_VORON Clockwork_X Carriage:1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  26.3x28.0x26.3mm
+                                MR85 Ballbearing 5x8x2^Driveshaft Assembly_BMG Drive Mechanism_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.1x2.5x10.1mm
+                                Direct_Drivegear^Driveshaft Assembly_BMG Drive Mechanism_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.5x13.8x9.6mm
+                                MR85 Ballbearing 5x8x2^Driveshaft Assembly_BMG Drive Mechanism_VORON Clockwork_X Carriage:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.6x2.5x9.6mm
+                        NEMA17 Short^VORON Clockwork_X Carriage:1  40.3x43.7x42.0mm
+                            Motorgear_17T_without_setscrew^NEMA17 Short_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.5x13.0x10.5mm
+                            NEMA17 Short-43^NEMA17 Short_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.0x7.1x5.0mm
+                            NEMA17 Short-44^NEMA17 Short_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.0x39.0x5.0mm
+                            NEMA17 Short-45^NEMA17 Short_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  42.0x10.1x42.0mm
+                            NEMA17 Short-46^NEMA17 Short_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  40.8x6.0x40.8mm
+                            NEMA17 Short-47^NEMA17 Short_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x9.8x42.0mm
+                            NEMA17 Short-48^NEMA17 Short_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  4.5x4.9x21.3mm
+                        Motor Plate^VORON Clockwork_X Carriage:1  42.0x132.1x59.9mm
+                            M3x8 SHCS (1)^Motor Plate_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x11.0x5.5mm
+                            Motor Plate-49^Motor Plate_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  44.2x13.7x59.9mm
+                            M3 Threaded Insert (1)^VORON Clockwork_X Carriage:10  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                            M3 Threaded Insert (1)^VORON Clockwork_X Carriage (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.4x3.9x5.3mm
+                        Chain Anchor  - Generic^VORON Clockwork_X Carriage:1  20.8x23.4x41.5mm
+                            M3 Threaded Insert (1)^Chain Anchor  - Generic_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x5.4x3.9mm
+                            Chain Anchor  - Generic-50^Chain Anchor  - Generic_VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  23.4x20.8x41.5mm
+                            M3 Threaded Insert (1)^Chain Anchor  - Generic_VORON Clockwork_X Carriage:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x5.4x3.9mm
+                            M3 Threaded Insert (1)^Chain Anchor  - Generic_VORON Clockwork_X Carriage:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x5.4x3.9mm
+                        Latch^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  34.4x11.0x24.1mm
+                        M3x30 SHCS^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        Connector cover^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  30.3x53.7x51.8mm
+                        Chain Anchor - IGUS^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  23.4x20.8x41.5mm
+                        M3x20 SHCS (1) (1)^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                        Main Body^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  55.0x24.6x60.0mm
+                        M3x8 SHCS (1)^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  11.0x5.5x5.5mm
+                        M3x20 SHCS (1) (1)^VORON Clockwork_X Carriage (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        M3x30 SHCS^VORON Clockwork_X Carriage:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        M3x30 SHCS^VORON Clockwork_X Carriage:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        M3x20 SHCS (1) (1)^VORON Clockwork_X Carriage:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                        M3x20 SHCS (1) (1)^VORON Clockwork_X Carriage:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x23.0x5.5mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.9x5.3x5.4mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:7  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        M3x30 SHCS^VORON Clockwork_X Carriage:4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x33.0x5.5mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:8  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x5.4x3.9mm
+                        M3 Threaded Insert (1)^VORON Clockwork_X Carriage:9  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x5.4x3.9mm
+                    Klicky AB mount (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  27.1x18.8x29.7mm
+                    X Carriage Frame (1):1  47.2x41.7x68.8mm
+                        x_carriage_frame_left:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  21.6x32.4x68.8mm
+                        x_carriage_frame_right:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2), hidden]  21.6x32.4x68.8mm
+                        x_carriage_frame_right_endstop:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  25.6x37.6x68.8mm
+                            KW10 Microswitch:1  13.0x5.8x13.2mm
+                                Component3_1^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  4.4x3.8x13.1mm
+                                    Component6^Component3_1_Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  4.4x3.8x13.1mm
+                                Component7^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  3.0x1.2x1.2mm
+                                Component8^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.2x5.8x12.8mm
+                        M3 Hex Nut:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  2.4x5.5x6.4mm
+                        M3 Threaded Insert (1) (2) (1):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        M3x40 SHCS (2) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  43.0x5.5x5.5mm
+                        probe_bracket (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  18.7x4.0x8.2mm
+                            M3 Threaded Insert (1) (2) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                            M3 Threaded Insert (1) (2) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        probe_bracket_9mm:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  18.7x4.0x8.2mm
+                            M3 Threaded Insert (1) (2) (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                            M3 Threaded Insert (1) (2) (1) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        3x6mm Magnet (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179), hidden]  3.0x6.0x6.0mm
+                        M3x30 SHCS (1) (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  33.0x5.5x5.5mm
+                        M3x8 BHCS:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.7x9.7x5.7mm
+                        M3x12 SHCS:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x15.0x5.5mm
+                        M3 Hex Nut:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  2.4x6.4x5.5mm
+                        M3 Threaded Insert (1) (2) (1):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.3x3.9x5.4mm
+                        M3x8 BHCS:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.7x9.7x5.7mm
+                        M3x8 BHCS:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.7x9.7x5.7mm
+                        M3x8 BHCS:4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.7x9.7x5.7mm
+                        M3x12 SHCS:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x15.0x5.5mm
+                    MGN12H1R400Z0HM_FILE_1:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  46.4x10.0x27.0mm
+                    M3x6 BHCS (1):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.7x5.7x7.7mm
+                X Backer:1  [1 bodies, mat=Steel, app=Steel - Satin]  360.0x1.9x18.0mm
+            Y Rails and Backers (1):1  508.0x400.1x28.4mm
+                MGN09H1R400Z0HM_FILE_3 v1 (3):1  9.0x400.0x6.5mm
+                    MGN09H1R400Z0HM_FILE (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.0x400.0x6.5mm
+                MGN09H1R400Z0HM_FILE_3 v1 (4):1  9.0x400.0x6.5mm
+                    MGN09H1R400Z0HM_FILE (4):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.0x400.0x6.5mm
+                Y Backer:1  [1 bodies, mat=Steel ASTM A36, app=Steel - Rough]  18.0x390.0x1.9mm
+                Y Backer:2  [1 bodies, mat=Steel ASTM A36, app=Steel - Rough]  18.0x390.0x1.9mm
+            Z Joints GE5C:2  510.1x450.8x46.3mm
+                GE5C No Endstops:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x16.4x40.7mm
+                    hardware (1):1  14.1x14.1x7.0mm
+                        M5 1mm Spacer v1 (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.0x10.0x1.0mm
+                        GE5C v1 (1):1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  14.0x14.0x6.0mm
+                Z Belt Clamp Lower:2  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x25.0x5.6mm
+                GE5C No Endstops:4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x16.4x40.7mm
+                    hardware (1):1  14.1x14.1x7.0mm
+                        M5 1mm Spacer v1 (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.0x10.0x1.0mm
+                        GE5C v1 (1):1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  14.0x14.0x6.0mm
+                GE5C No Endstops:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x16.4x40.7mm
+                    hardware (1):1  14.1x14.1x7.0mm
+                        M5 1mm Spacer v1 (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.0x10.0x1.0mm
+                        GE5C v1 (1):1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  14.0x14.0x6.0mm
+                GE5C No Endstops:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x16.4x40.7mm
+                    hardware (1):1  14.1x14.1x7.0mm
+                        M5 1mm Spacer v1 (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.0x10.0x1.0mm
+                        GE5C v1 (1):1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  14.0x14.0x6.0mm
+                Z Belt Clamp Lower (3):2  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x25.0x5.6mm
+                Z Belt Clamp Lower (2):2  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x25.0x5.6mm
+                Z Belt Clamp Lower (1):2  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x25.0x5.6mm
+            Gantry Outer Extrusions (1):1  509.9x476.1x20.0mm
+                HFSB5-2020-340 v2 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  340.0x20.0x20.0mm
+                HFSB5-2020-450 v2 (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x450.0x20.0mm
+                HFSB5-2020-450 v2 (3):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x450.0x20.0mm
+            Z Carriages:2  510.0x466.0x41.3mm
+                MGN09H1R400Z0HM_FILE_1(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x8.0x41.3mm
+                MGN09H1R400Z0HM_FILE_1(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x8.0x41.3mm
+                MGN09H1R400Z0HM_FILE_1:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x8.0x41.3mm
+                MGN09H1R400Z0HM_FILE_1(Mirror)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x8.0x41.3mm
+            Klicky Probe Dock:2  36.3x71.5x66.8mm
+                Dock Mount fixed (1):1  [1 bodies, mat=ABS Plastic, app=Opaque(255,0,0) (1) (2)]  36.3x48.3x66.7mm
+                Probe v0.2 (1):1  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  27.1x17.3x10.7mm
+                Probe Dock v0.2 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  36.3x19.0x10.5mm
+        MGN12 Gantry Mantis:1  985.0x752.3x588.1mm
+            A/B Drives Pinned:1  510.1x386.0x588.1mm
+                A Drive Pinned with Y Endstop:2  124.8x386.0x321.0mm
+                    a_drive_frame_upper_with_endstop_pinned v1:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  116.0x56.0x16.0mm
+                        JST-XH 2Pin v1:1  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  10.0x6.0x8.0mm
+                    a_drive_frame_lower_pinned v1:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  116.0x53.0x18.0mm
+                    NEMA17 Black (1):2  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  42.6x42.2x70.9mm
+                    Z Belt Clamp Upper (3):2  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x28.0x5.2mm
+                    GT2 20T 6mm (1):2  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  16.0x16.0x16.0mm
+                    M3x30 SHCS (5):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    M3x30 SHCS (5):5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    Idler Assembly (3):4  66.5x386.0x293.0mm
+                        M5 1mm Spacer (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    Idler Assembly (3):5  66.5x386.0x293.0mm
+                        M5 1mm Spacer (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    M3x30 SHCS (5):6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    Idler Assembly (3):6  66.5x386.0x293.0mm
+                        M5 1mm Spacer (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (3):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (3):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    M3 Threaded Insert (1) (2):3  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                    M3 Threaded Insert (1) (2):4  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x5.3x3.9mm
+                    M3x12 SHCS (1):3  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x15.0mm
+                    M3x12 SHCS (1):4  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x15.0mm
+                    KW10 Microswitch:3  13.2x13.0x5.8mm
+                        Component3_1^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  13.1x4.4x3.8mm
+                            Component6^Component3_1_Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.1x4.4x3.8mm
+                        Component7^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  1.2x3.0x1.2mm
+                        Component8^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  12.8x10.2x5.8mm
+                    KW10 Microswitch:2  13.2x13.0x5.8mm
+                        Component3_1^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  13.1x4.4x3.8mm
+                            Component6^Component3_1_Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.1x4.4x3.8mm
+                        Component7^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  1.2x3.0x1.2mm
+                        Component8^Component2_1_KW10 Microswitch v2_1_X Carriage Frame_V1.8_X Carriage_V1.8 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  12.8x10.2x5.8mm
+                B Drive Pinned:2  124.8x386.0x356.0mm
+                    b_drive_frame_upper_pinned v1:1  [1 bodies, mat=Plastic, Opaque White, app=Opaque(179,179,179)]  116.0x56.0x16.0mm
+                    b_drive_frame_lower_pinned v1:1  [1 bodies, mat=Plastic, Opaque White, app=Opaque(179,179,179)]  116.0x53.0x18.0mm
+                    Idler Assembly (2):4  66.5x386.0x293.0mm
+                        M5 1mm Spacer (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    M5x16 BHCS (2):3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.5x13.5x18.8mm
+                    Z Belt Clamp Upper (2):2  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x28.0x5.2mm
+                    M3x30 SHCS (2):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    GT2 20T 6mm:2  [3 bodies, mat=Steel, app=Opaque(179,179,179)]  16.0x16.0x16.0mm
+                    Idler Assembly (2):5  66.5x386.0x293.0mm
+                        M5 1mm Spacer (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                    M3x30 SHCS (2):5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    NEMA17 Black:2  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  42.6x42.2x70.9mm
+                    M5x10 BHCS:5  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.4x10.4x12.8mm
+                    M5x10 BHCS:6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  12.6x12.6x12.8mm
+                    M5x10 BHCS:7  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.2x13.2x12.8mm
+                    M5x10 BHCS:8  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.2x10.2x12.8mm
+                    M5x16 BHCS (2):4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  13.2x13.2x18.8mm
+                    M3x30 SHCS (2):6  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x5.5x33.0mm
+                    Idler Assembly (2):6  66.5x386.0x293.0mm
+                        M5 1mm Spacer (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        M5 1mm Spacer (2):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                        F695 ZZ (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+            A/B Idlers - Phalanx Pinned:1  984.9x752.3x413.0mm
+                Other A/B Idler:2  257.0x752.3x307.5mm
+                    Front Idler A Mk3:1  96.0x419.0x293.0mm
+                        Tensioner A (1) (1):1  66.5x386.0x293.0mm
+                            Idler Assembly (1) (1) (2):1  66.5x386.0x293.0mm
+                                M5 1mm Spacer (1) (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                                F695 ZZ (1) (1) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                                M5 1mm Spacer (1) (1) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                                F695 ZZ (1) (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        Front Idler A Bottom (1) (1) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  37.0x29.5x15.0mm
+                        Front Idler A Top (1) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  37.0x29.5x17.0mm
+                    5mmx45mm pin:1  [1 bodies, 1 sketches, mat=Steel, app=Steel - Satin]  4.9x4.9x45.0mm
+                    Idler_Carrier:1  [1 bodies, 6 sketches, mat=Steel, app=Opaque(214,0,0)]  17.8x38.5x47.0mm
+                    M3x40 SHCS (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x43.0x5.5mm
+                    M3 Threaded Insert (1) (1) (1):1  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+                Other A/B Idler:1  257.0x752.3x307.5mm
+                    Front Idler A Mk3:1  96.0x419.0x293.0mm
+                        Tensioner A (1) (1):1  66.5x386.0x293.0mm
+                            Idler Assembly (1) (1) (2):1  66.5x386.0x293.0mm
+                                M5 1mm Spacer (1) (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                                F695 ZZ (1) (1) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                                M5 1mm Spacer (1) (1) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.9x10.9x1.0mm
+                                F695 ZZ (1) (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  15.0x15.0x4.0mm
+                        Front Idler A Bottom (1) (1) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  37.0x29.5x15.0mm
+                        Front Idler A Top (1) (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  37.0x29.5x17.0mm
+                    5mmx45mm pin:1  [1 bodies, 1 sketches, mat=Steel, app=Steel - Satin]  4.9x4.9x45.0mm
+                    Idler_Carrier:1  [1 bodies, 6 sketches, mat=Steel, app=Opaque(214,0,0)]  17.8x38.5x47.0mm
+                    M3x40 SHCS (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.5x43.0x5.5mm
+                    M3 Threaded Insert (1) (1) (1):1  [1 bodies, mat=Steel, app=Brass - Matte]  5.3x3.9x5.3mm
+            X Gantry:1  509.9x98.0x212.6mm
+                Mantis Toolhead:1  [hidden]  204.2x89.2x191.7mm
+                    Dragon_Hotend v2:1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  22.3x27.7x46.0mm
+                    3010 Fan:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  30.7x10.4x30.2mm
+                    5015 Fans:1  104.0x52.8x51.1mm
+                        turbine (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  28.6x44.2x43.9mm
+                        bottom (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  35.8x52.7x51.1mm
+                        turbine (1) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  28.6x44.2x43.9mm
+                        bottom (1) (1)(Mirror):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  35.8x52.7x51.1mm
+                    Duct:1  [2 bodies, mat=Steel, app=Opaque(214,0,0)]  80.1x43.6x109.3mm
+                    Carriage:1  [4 bodies, mat=Steel, app=Opaque(179,179,179)|Opaque(214,0,0)|Opaque(255,0,0) (1) (2)]  52.7x69.9x84.2mm
+                    D2F_L:1  15.0x5.8x13.2mm
+                        D2F_L_ACTUATOR:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  5.0x3.8x12.1mm
+                        D2F_L_BASE:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.5x5.8x12.8mm
+                    MGN12H1R400Z0HM_FILE_1:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  46.4x10.0x27.0mm
+                X/Y Joints MGN12H Pinned (1):1  509.9x48.6x50.7mm
+                    MGN12XY Joint Pinned - Right (1):2  [4 bodies, mat=Steel, app=Opaque(179,179,179)|Opaque(255,0,0) (1) (2)]  72.0x48.6x50.7mm
+                    MGN12XY Joint Pinned Left:2  [4 bodies, mat=Plastic, Opaque White, app=Opaque(179,179,179)|Opaque(255,0,0) (1) (2)]  72.0x48.6x50.0mm
+                Y Carriages:1  509.9x41.3x8.0mm
+                    MGN09H1R400Z0HM_FILE_1 (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x41.3x8.0mm
+                    MGN09H1R400Z0HM_FILE_1 (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x41.3x8.0mm
+                HFSB5-2020-430 v2 (2):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  430.0x20.0x20.0mm
+                X Backer:2  [1 bodies, mat=Steel, app=Steel - Satin]  360.0x1.9x18.0mm
+                MGN12H1R400Z0HM_FILE_2 v1:1  400.0x8.0x12.0mm
+                    MGN12H1R400Z0HM_FILE:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  400.0x8.0x12.0mm
+            Y Rails and Backers (2):1  508.0x400.1x28.4mm
+                MGN09H1R400Z0HM_FILE_3 v1 (2):1  9.0x400.0x6.5mm
+                    MGN09H1R400Z0HM_FILE (2):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.0x400.0x6.5mm
+                MGN09H1R400Z0HM_FILE_3 v1 (1):1  9.0x400.0x6.5mm
+                    MGN09H1R400Z0HM_FILE (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  9.0x400.0x6.5mm
+                Y Backer:3  [1 bodies, mat=Steel ASTM A36, app=Steel - Rough]  18.0x390.0x1.9mm
+                Y Backer:4  [1 bodies, mat=Steel ASTM A36, app=Steel - Rough]  18.0x390.0x1.9mm
+            Gantry Outer Extrusions:1  509.9x576.1x20.0mm
+                HFSB5-2020-450:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x550.0x20.0mm
+                HFSB5-2020-450 (1):1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x550.0x20.0mm
+                HFSB5-2020-340:4  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  340.0x20.0x20.0mm
+            Z Carriages:1  510.0x466.0x41.3mm
+                MGN09H1R400Z0HM_FILE_1(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x8.0x41.3mm
+                MGN09H1R400Z0HM_FILE_1(Mirror) (1):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x8.0x41.3mm
+                MGN09H1R400Z0HM_FILE_1:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x8.0x41.3mm
+                MGN09H1R400Z0HM_FILE_1(Mirror)(Mirror):2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x8.0x41.3mm
+            Z Joints GE5C:1  510.1x450.8x46.3mm
+                GE5C No Endstops:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x16.4x40.7mm
+                    hardware (1):1  14.1x14.1x7.0mm
+                        M5 1mm Spacer v1 (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.0x10.0x1.0mm
+                        GE5C v1 (1):1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  14.0x14.0x6.0mm
+                Z Belt Clamp Lower:2  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x25.0x5.6mm
+                GE5C No Endstops:4  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x16.4x40.7mm
+                    hardware (1):1  14.1x14.1x7.0mm
+                        M5 1mm Spacer v1 (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.0x10.0x1.0mm
+                        GE5C v1 (1):1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  14.0x14.0x6.0mm
+                GE5C No Endstops:3  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x16.4x40.7mm
+                    hardware (1):1  14.1x14.1x7.0mm
+                        M5 1mm Spacer v1 (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.0x10.0x1.0mm
+                        GE5C v1 (1):1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  14.0x14.0x6.0mm
+                GE5C No Endstops:2  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  20.0x16.4x40.7mm
+                    hardware (1):1  14.1x14.1x7.0mm
+                        M5 1mm Spacer v1 (1) (1):1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  10.0x10.0x1.0mm
+                        GE5C v1 (1):1  [2 bodies, mat=Steel, app=Opaque(179,179,179)]  14.0x14.0x6.0mm
+                Z Belt Clamp Lower (3):2  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x25.0x5.6mm
+                Z Belt Clamp Lower (2):2  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x25.0x5.6mm
+                Z Belt Clamp Lower (1):2  [1 bodies, mat=Steel, app=Opaque(214,0,0)]  20.0x25.0x5.6mm
+    Heated Bed:1  [hidden]  355.0x610.0x245.0mm
+        Voron 350 Bed v5:1  355.0x366.0x20.3mm
+            10in MIC6 Plate:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  355.0x355.0x7.8mm
+            10in PEI:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  355.0x355.0x1.0mm
+            Bed heater:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  301.0x336.0x3.5mm
+            Thermal Fuse:1  [1 bodies, mat=Steel, app=Opaque(179,179,179)]  57.0x14.0x6.0mm
+            M4 Knurled Nut DIN 466-B:1  [1 bodies, mat=Steel, app=Steel - Satin]  12.0x12.0x8.0mm
+            M3x16 SHCS (2) (2):1  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x19.0mm
+            M4 Knurled Nut DIN 466-B:3  [1 bodies, mat=Steel, app=Steel - Satin]  12.0x12.0x8.0mm
+            M4 Knurled Nut DIN 466-B:4  [1 bodies, mat=Steel, app=Steel - Satin]  12.0x12.0x8.0mm
+            M4 Knurled Nut DIN 466-B:2  [1 bodies, mat=Steel, app=Steel - Satin]  12.0x12.0x8.0mm
+            M3x16 SHCS (2) (2):2  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x19.0mm
+            M3x16 SHCS (2) (2):4  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x19.0mm
+            M3x16 SHCS (2) (2):3  [1 bodies, mat=Steel, app=Steel - Satin]  5.5x5.5x19.0mm
+        HFSB5-2020-510 v1:2  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x610.0x20.0mm
+        HFSB5-2020-510 v1:1  [1 bodies, mat=Steel, app=Opaque(255,0,0) (1) (2)]  20.0x610.0x20.0mm
+
+=== DESIGN MODE ===
+designType = Parametric (timeline ON)
+
+=== USER PARAMETERS ===
+(none defined)

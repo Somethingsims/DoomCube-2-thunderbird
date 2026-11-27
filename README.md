@@ -1,176 +1,54 @@
-![DOOMCUBE](Images/Logos/DOOMCUBE-Logo_sm_wht.jpg)
-# Doom-Cube
-A mod for Voron 2.4; designed by the Voron community, for the Voron community! Please note that it is a work in progress, design iterations are expected. The files are hosted on github so we have a log of the past history for the parts.
+# Project Thunderbird
 
-[![](https://img.shields.io/discord/825469421346226226?color=darkred&label=DOOMCUBE&logo=discord&logoColor=fafafa)](https://discord.gg/MEfFxGACJw)
+Project Thunderbird is my Voron 2.4 R2 350 printer. It's built on a [DoomCube-2](https://github.com/FrankenVoron/DoomCube-2) frame lengthened 100 mm in Y for the [Vorlong +100y](https://github.com/DraftShift/StealthChanger/tree/main/UserMods/TheSin-/Vorlong_%2B100y) extension, with an LDO Monolith CNC gantry and a Stealthburner toolhead. The extra depth leaves room for a front-docked StealthChanger later without giving up any of the 350 x 350 x 350 mm print volume.
 
-#### Key features:
+Status: printing frame parts. The printer isn't assembled yet, so nothing here has been proven on a finished machine. Check fit before printing a full set.
 
-- 4040 vertical components to allow for insulation with air gap stock
+## The printer
 
-- Top mounted Z drives
+| Part | Choice |
+| --- | --- |
+| Frame | Vorlong +100y: 6x 570 mm 2020 (`HFSB5-2020-570-TPW`), 2x 550 mm 2020 gantry crossmembers (`HFSB5-2020-550`), 2x MGN9H 500 mm Y rails. DoomCube rounded verticals (`HFSR5-404020-530`). |
+| Gantry | LDO Monolith CNC gantry, 2WD for now, FT rear mounts, Carbonara carbon fiber X beam |
+| Toolhead | Stealthburner, Phaetus Rapido 2 Plus UHF PT1000, LDO Galileo 2, Beacon, Nitehawk SB over USB |
+| Electronics | LDO Leviathan v1.2 |
+| Planned | AWD on 48 V, then a 6-tool StealthChanger with ModularDock |
 
-- Top mounted low voltage components
+## What's different from a stock DoomCube 350
 
-- Bottom mounted high voltage components
+| Area | Change |
+| --- | --- |
+| Panels | Sides, top and deck panels are 100 mm deeper. Back and door are stock. |
+| Panel frame | Center pieces of the front-to-back rails are longer: side skirt flange centers 246 mm (x4), deck inner frame centers 262 mm (x4). Everything else is the DoomCube original. |
+| Door | Hinge-side frame edge has a recess for Misumi HHPSN5 metal hinges. |
+| Z drives | Modified Voron 2.4 R2 Z drive main and retainer (A and mirrored B) at the Vorlong Z positions. Motor mounts and tensioners are stock R2. |
+| Skirts | Leaf skirt set: a cut-through leaf lattice over a contrasting backing panel, side centers 246 mm. |
+| Belts | Each AB belt is about 200 mm longer than stock. |
 
-#### Optional
+## Where to find things
 
-- Replace X/Y cable chains with umbelical (Z chain retained for A/B motors and Y endstop)
+| You want | Look in |
+| --- | --- |
+| STLs to print, with quantities and settings | `03-workspace/stage-01-frame-gantry-build/output/print-staging/` (start with its README) |
+| Panel DXFs for the Vorlong depth (12 sheets, double-skinned) | `01-reference/mods/doomcube-2/DXFs-350/` |
+| Leaf skirt lattice scripts and previews | `03-workspace/stage-01-frame-gantry-build/output/cannabis-skirt/` |
+| Frame specs and extrusion BOM | `03-workspace/stage-01-frame-gantry-build/input/` |
+| Build log | `03-workspace/stage-01-frame-gantry-build/output/build-log.md` |
+| Why each part was chosen | `02-planning/decisions.md` |
+| Current status and next steps | `CONTEXT.md` |
+| Open questions | `00-brief/questions.md` |
 
+## Not in this repo
 
-#### Changes required:
+- The Fusion model (`Project Thunderbird.f3z`) is over GitHub's 100 MB limit.
+- Third-party manuals and CAD (Voron 2.4 manual and assembly, Stealthburner STLs). Get them from [VoronDesign](https://github.com/VoronDesign/Voron-2).
 
-- 4pcs 4040 extrusions (HFSB5-4040)   -or-   4pcs 404020 rounded extrusions (HFSR5-404020)
+## Known issues
 
-- New Z Idlers  (only printed parts required)
+- The Fusion model still shows 600 mm bed rails. The real part is 570 mm (V2.4 manual p.18-20).
+- STLs exported from the Fusion model open at odd angles. Lay them flat in the slicer.
+- Leaf skirt ribs are 2.2 mm with 0.7 mm serrations. Test-print one piece on your nozzle first.
 
-- Relocate X/Y endstops  (only printed parts required)
+## Credits and license
 
-- Cable Glands for Umbelical
-
-#### Tips for printing parts:
-
-For any Voron stock parts, or the Z idlers, please use standard Voron settings.
-
-For skirts, etc, you may use other settings to reduce filament usage. Currently I am using: 0.3mm layer height, 2 perimeters, 2 bottom, 3 top, 20% infill. 
-
-## BOM 
-
-All extrusions are listed using Misumi part numbers.
-
-Part numbers are listed for both square 4040, and rounded 404020 vertical extrusions.  Choose only one type.  The first set of part numbers is for plain cut extrusions.  The second part number is for square extrusions that are cut and drilled by misumi.  
-
-#### Note:
-If you choose to use rounded corners, you will need to reuse your frame's existing 2020 vertical extrusions, or purchase a set of them for a scratch build.  The rounded verticals do not require machining, but the 2020 verticals that nest into them will need to have holes drilled to enable securing the rounded piece with blind joints, as shown here.
-
-![Corner extrusion profile shown from above](Images/BuildPhotos/404020-2_sm.png)
-
-## Extrusions Based on Standard V2 Build Sizes
-
-## DOOM-350
-### Frame Extrusions
-#### DIY
-Misumi Part #  |Qty
-|:----:|:----:|
-Square Verticals: HFSB5-4040-530 |4 
-Rounded Verticals: HFSR5-404020-530 |4
-
-#### Pre-Drilled
-Misumi Part #  |Qty
-|:----:|:----:|
-Square Verticals: HFSB5-4040-530-LCP-RCP |4
-
-### Door Extrusions
-
-#### DIY
-Misumi Part #  |Qty
-|:----:|:----:|
-HFSB5-2020-530|2
-HFSB5-2020-428|2
-
-#### Pre-Drilled
-Misumi Part #  |Qty
-|:----:|:----:|
-HFSB5-2020-530-AH10-BH520|2
-HFSB5-2020-428-TPW|2
-
-## DOOM-300
-### Frame Extrusions
-#### DIY
-Misumi Part #  |Qty
-|:----:|:----:|
-Square Verticals: HFSB5-4040-480 |4
-Rounded Verticals: HFSR5-404020-480 |4
-
-#### Pre-Drilled
-Misumi Part #  |Qty
-|:----:|:----:|
-Verticals: HFSB5-4040-480-LCP-RCP |4
-
-### Door Extrusions
-#### DIY
-Misumi Part #  |Qty
-|:----:|:----:|
-HFSB5-2020-480|2
-HFSB5-2020-378|2
-
-#### Pre-Drilled
-Misumi Part #  |Qty|
-|:----:|:----:|
-HFSB5-2020-480-AH10-BH470|2
-HFSB5-2020-378-TPW|2
-
-## DOOM-250
-### Frame Extrusions
-#### DIY
-Misumi Part #  |Qty
-|:----:|:----:|
-Square Verticals: HFSB5-4040-430 |4
-Rounded Verticals: HFSR5-404020-430 |4
-
-#### Pre-Drilled
-Misumi Part #  |Qty|
-|:----:|:----:|
-Square Verticals: HFSB5-4040-430-LCP-RCP| 4
-
-### Door Extrusions
-
-#### DIY
-Misumi Part #  |Qty| 
-|:----:|:----:|
-HFSB5-2020-430|2
-HFSB5-2020-328|2
-
-#### Pre-Drilled
-
-Misumi Part #  |Qty| 
-|:----:|:----:|
-HFSB5-2020-430-AH10-BH420|2
-HFSB5-2020-328-TPW|2
-
-## Door Hinges
-Silver and Black are listed 
-
-|Misumi Part #  |Qty|Color
-|:------:|:---:|:---:|
-HHPSN5-SET|2| Silver
-HHPBSN5-SET|2| Black
-
-
-# Ongoing and Future Development
-While we all have many irons in the fire, Doomcube v2 is still being worked on.  Keep an eye out for changes coming to the panel printed parts, as well as some coming mods from the community.  In the interest of encouraging more Doom builds, as well as more mods, a complete DOOM CAD file is now available with all the Doom and Voron components together.  Find it in the CAD folder with all the individual component CAD files.  The individual components have been gone through and all hole sizes have been made consistent.  Missing chamfers were added, and some geometry cleaned up.  The frame and panel assemblies will stay as they are until new files are ready.
-### CAD Notes
-If you examine the complete CAD file you will see it is not limited to the basic DOOM and Voron components.  Included are two optional gantry variants, with a handful of popular community produced V2 mods installed.  The file is structured to be very easy to see what you want, and hide what you don't.  The step file has everything shown by default, so you'll need to hide the frame, skirts, and gantries you don't wish to see.  It should only take a few clicks.
-
-DoomCubing is a great way to improve your v2.  It's also a perfect time to install several mods, while you have things partially disassembled.  To give you some ideas about possible mod combos, the optional modded gantries in the complete cad file contain the following excellent mods:
-
-
-### Afterburner MGN12 Gantry
-Mod|Repository
-|:---:|:---:|
-Ark's MGN12|https://github.com/VoronDesign/VoronUsers/tree/master/printer_mods/arkeet/mgn12
-Hartk's GE5C Spherical Z Joint|[https://github.com/VoronDesign/VoronUsers/tree/main/printer_mods/hartk1213/Voron2.4_GE5C](https://mods.vorondesign.com/details/eB5T2RNQcYI4o6cilhpXEg)
-Hartk's Pinmod (X/Y Joints, ,A/B Drive Frames, A/B idlers, Z idlers)|[https://github.com/hartk1213/MISC/tree/main/Voron%20Mods/Voron%202/2.4/Voron2.4_Pins_Mod](https://mods.vorondesign.com/details/C8XJJ0fBGfBFKQZctjKeA)
-
-
-### Mantis MGN12 Gantry
-Mod|Repository
-|:---:|:---:|
-Long's Mantis Toolhead|https://github.com/VoronDesign/VoronUsers/tree/master/printer_mods/Long/Mantis_Dual_5015
-Hartk's GE5C Spherical Z Joint|[https://github.com/VoronDesign/VoronUsers/tree/main/printer_mods/hartk1213/Voron2.4_GE5C](https://mods.vorondesign.com/details/eB5T2RNQcYI4o6cilhpXEg)
-Hartk's Pinmod (X/Y Joints, ,A/B Drive Frames, A/B idlers, Z idlers)|[https://github.com/hartk1213/MISC/tree/main/Voron%20Mods/Voron%202/2.4/Voron2.4_Pins_Mod](https://mods.vorondesign.com/details/C8XJJ0fBGfBFKQZctjKeA)
-Phalanx's Other Idlers|https://github.com/selliott79/Other-V2-Idlers
-
-### Other Mods
-The following mods are present in all or most Doomcube variants in the complete CAD file.  Klicky is not on the Mantis toolhead, since it has a native magprobe that works identically to Klicky.
-
-Mod|Repository
-|:---:|:---:|
-L.e.o.p.a.r.d and Hartk's Sexbolt Z Endstop|[https://github.com/hartk1213/MISC/tree/main/Voron%20Mods/Voron%202/2.4/Voron2.4_SexBolt_ZEndstop](https://mods.vorondesign.com/details/t1DBVlcUBbdEK6habEsVzg)
-josar's Klicky Probe|https://github.com/jlas1/Klicky-Probe 
-whoppingpochard's Gantry Rail Backers|https://github.com/tanaes/whopping_Voron_mods/tree/main/extrusion_backers
-
-#### A big thanks to all original authors for permission to include their mods in the Doomcube CAD!  Always follow the links to their respective repos for the latest stl's, and info on how to best make use of their mods.
-
-##### A set of stl checklists to match these mod sets is in the works.  That can be one of the most confusing parts of building up a modded printer from scratch, or doing many mods at once with redundant components.  Hopefully a few checklists will simplify things a little bit.  A huge debt is owed to all the mod makers and their willingness to share their work!  Keep up the good work y'all!
+Designed and built by Somethingsims, on top of [DoomCube-2](https://github.com/FrankenVoron/DoomCube-2), [Vorlong +100y](https://github.com/DraftShift/StealthChanger/tree/main/UserMods/TheSin-/Vorlong_%2B100y), the [Monolith gantry](https://github.com/Monolith3D/Monolith_Gantry), [StealthChanger](https://github.com/DraftShift/StealthChanger) and the [Voron 2.4](https://github.com/VoronDesign/Voron-2). The DoomCube-2 history is still in this repo's git log. Licensed GPL-3.0 (see `LICENSE`).

@@ -1,0 +1,36 @@
+Part Name,Quantity,Category,Link 1
+2MGT 9mm belt,5,Motion
+695 bearing,6,Motion
+D5x40 smooth pin,6,Motion
+F695 flanged bearing,24,Motion
+GT2 20T 9mm pulley,4,Motion
+GT2 20T 9mm pulley de-hubbed,4,Motion,"=HYPERLINK(""https://github.com/VoronDesign/Voron-2/tree/Voron2.2/STLs/VORON2.2/Tools"", ""Voron pulley tool"")","=HYPERLINK(""https://www.youtube.com/watch?v=RKpxDKYOJYs&ab_channel=TimothyAbraham%28Timmit99%29"", ""De-hubbing tutorial"")"
+NEMA17 with 45mm long shaft,4,Motion
+Shim 0.2mm,2,Motion
+Shim 0.5mm,22,Motion
+Shim 1mm,14,Motion
+Di=5mm L0=5mm compression spring,4,Hardware,"=HYPERLINK(""https://www.aliexpress.com/item/1005005312536098.html"", ""AliExpress link (buy 6mm OD, 5mm length)"")"
+M3 hex nut,4,Hardware
+M3 washer,22,Hardware
+M3x16 SHCS,8,Hardware
+M3x30 BHCS,16,Hardware
+M3x4 BHCS,8,Hardware
+M3x40 BHCS,4,Hardware
+M3x45 BHCS,14,Hardware
+M3x6 BHCS,20,Hardware
+M3x6 FHCS,8,Hardware
+M3x8 BHCS,6,Hardware
+M3x8 FHCS,2,Hardware
+M3xD5x30 threaded round standoff,4,Hardware
+M3xD5x4 threaded insert,8,Hardware
+M3xD6x30 spacer,14,Hardware
+M4x2.5 set screw,8,Hardware
+M5 2020 drop-in T-nut,30,Hardware
+M5 washer,18,Hardware
+M5x12 BHCS,6,Hardware
+M5x16 BHCS,16,Hardware
+M5x30 BHCS,2,Hardware
+M5x40 SHCS,8,Hardware
+M5xD10x5 shaft collar,2,Hardware,"=HYPERLINK(""https://aliexpress.com/item/1005005863190173.html"", ""AliExpress link (buy the 10PCS 5.05mm)"")"
+M5xD8x25 spacer,8,Hardware
+M5xD8x5 spacer,18,Hardware

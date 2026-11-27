@@ -1,38 +1,26 @@
-### PyCharm ###
+# Private: home/office network details
+bambuddy/
 
-**/.idea/
+# Third-party manuals and CAD (and files over GitHub's 100 MB limit)
+01-reference/V2 2.4 R2 Documentation/
 
-### ### VisualStudioCode ###
-.history
-.ionide
-**/.vscode/
-**/.history/
+# Over 100 MB
+Project Thunderbird.f3z
 
-### macOS ###
-# General
-.DS_Store
-.AppleDouble
-.LSOverride
+# Machine-local settings
+.claude/
+.agents/
 
-# Icon must end with two \r
-Icon
+# Editor and OS clutter
+~$*
+*.FCBak
+__pycache__/
+desktop.ini
+Thumbs.db
 
-# Thumbnails
-._*
-
-# Files that might appear in the root of a volume
-.DocumentRevisions-V100
-.fseventsd
-.Spotlight-V100
-.TemporaryItems
-.Trashes
-.VolumeIcon.icns
-.com.apple.timemachine.donotpresent
-
-# Directories potentially created on remote AFP share
-.AppleDB
-.AppleDesktop
-Network Trash Folder
-Temporary Items
-.apdisk
-
+# Kept local, never published
+CLAUDE.md
+01-reference/purchases/*.pdf
+03-workspace/stage-01-frame-gantry-build/input/misumi-frame-extrusion-cart-*.pdf
+01-reference/mods/doomcube-2/DXFs-350/SendCutSend.pdf
+01-reference/Voron 2.4.xlsx

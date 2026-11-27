@@ -1,0 +1,65 @@
+# Stage 2: Toolhead T0 Install
+
+## What this stage does
+
+Install and validate the full T0 upgrade stack on the running 2WD Monolith gantry from Stage 1: Stealthburner body, Phaetus Rapido 2 Plus UHF PT1000 hotend, LDO Galileo 2 G2E extruder, Beacon probe, Undertaker TC nozzle, and Nitehawk SB toolhead board. The toolhead mounts on an X-carriage on the Carbonara X-beam (stock printed Stealthburner carriage or Vitalii3D CNC — open, see questions.md). AWD, 48V, and the Fysetc shuttle are deferred to Stage 4. First print at end of this stage.
+
+## Status
+
+[ ] Not started  [ ] In progress  [ ] Complete
+
+## Prerequisite
+
+Stage 1 complete — all 4 motors responding, QGL completing, 350mm travel confirmed.
+
+## Inputs
+
+- [ ] Read: `/00-brief/brief.md` — constraints and upgrade stack
+- [ ] Read: `/01-reference/components/` — component specs, datasheets, compatibility notes
+- [ ] Read: `/02-planning/decisions.md` — toolhead decisions (Stealthburner confirmed, Rapido 2 Plus UHF, Nitehawk SB USB)
+- [ ] Read: `/00-brief/questions.md` — any remaining open questions to resolve before purchasing
+- [ ] Confirm: Stage 1 output — frame + gantry complete and verified
+
+## Hardware to source before starting
+
+| Item | Source | Notes | Status |
+|------|--------|-------|--------|
+| Phaetus Rapido 2 Plus UHF PT1000 | Phaetus direct | UHF variant; V6 thread; PT1000 thermistor; 350°C ceiling; Plus variant requires Phaetus adapter nut for volcano thread | ✅ Received 2026-08-08 |
+| Undertaker TC nozzle | Magic Nozzle / Fabreeko | Tungsten carbide; V6 thread; compatible with Rapido 2 Plus UHF | To purchase |
+| Beacon probe (USB, current RevH) | Beacon3D.com | One standard probe; Contact/TrueZero is a firmware feature, not a separate variant (decisions.md 2026-07-05) | To purchase |
+
+Items already in kit (West3D): Stealthburner printed parts, Nitehawk SB, G2E, Titanium backers.
+
+## Printed parts to prepare
+
+| Part | Material | Notes |
+|------|----------|-------|
+| Beacon mount for Stealthburner | ABS/ASA | Source from Printables; must match the chosen carriage (stock printed or Vitalii3D, which has its own adapter, Printables 1227654) |
+| Any missing Stealthburner printed parts | ABS/ASA | Verify kit parts before printing replacements |
+
+## Process
+
+1. Verify Stealthburner printed parts from LDO kit (body, cowl, accent parts) — condition check before use
+2. Install Rapido 2 Plus UHF PT1000 via official Phaetus SB mount adapter (included with hotend); correct heatsink orientation if needed (rotate ±120° via grub screw)
+3. Install G2E extruder — native CW2-interface drop-in, no adapter needed
+4. Install Undertaker TC nozzle — hot-tighten at 250°C to Rapido 2 spec
+5. Install Beacon probe via community Stealthburner Beacon mount (from Printables)
+6. Install Nitehawk SB; wire toolhead (hotend, thermistor, fans, extruder motor, Beacon)
+7. Mount assembled toolhead on the chosen X-carriage on the Monolith gantry. Check the carriage's belt clamps against Monolith's flipped, offset belt path (Monolith manual p.3). The Fysetc CNC Shuttle is deferred to Stage 4
+8. Titanium backers: the Y backers should already be on the outside of the Y extrusions from Stage 1 (Monolith manual p.12). X backer: likely not applicable to the Carbonara CF X-beam; see questions.md
+9. Flash Katapult + Klipper to Nitehawk SB via USB; confirm USB device visible on Raspberry Pi
+10. Configure Beacon, G2E, Rapido 2 Plus UHF in printer.cfg; verify no firmware errors
+11. Home X and Y; run Beacon calibration; home Z
+12. Heat bed to 110°C; heat hotend to 280°C; run QGL; run first print
+
+## Output
+
+- Create: `/03-workspace/stage-02-toolhead-t0/output/compatibility-notes.md` — any issues, config deviations
+- Create: `/03-workspace/stage-02-toolhead-t0/output/upgrade-log.md` — install phases and verification results
+- Criteria: First print succeeds with T0 stack; bed and hotend heat to target temps; Beacon Z homing works
+
+## Do not
+
+- Do not start Stage 3 (firmware tuning) without a confirmed working first print from T0
+- Do not purchase components before resolving open questions in `/00-brief/questions.md`
+- Do not modify frame geometry during this stage (Stage 1 handles that)

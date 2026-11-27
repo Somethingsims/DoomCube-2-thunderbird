@@ -1,0 +1,8 @@
+material: sheet_metal
+gantry type: flying
+drive configuration: awd
+belt width: 9mm
+sensorless: all
+protrusion: all
+z joint: single
+z joint material: hybrid
