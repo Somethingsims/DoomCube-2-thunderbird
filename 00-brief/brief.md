@@ -7,7 +7,7 @@ A personal Voron 2.4 R2 350mm 3D printer build. This project keeps the different
 
 **Part 1:** A finished, working single-toolhead machine: T0 printing cleanly in Nylon and PA-CF with the full upgrade stack installed, frame built to Vorlong + DoomCube-2 spec from day one on the LDO Monolith CNC gantry (2WD), and Klipper tuned.
 
-**Part 2:** Convert the Monolith gantry to AWD on 48V, then add a reliable 6-tool StealthChanger system, with tools docking and calibrating repeatably. Part 2 only begins once Part 1 is stable.
+**Part 2:** Convert the Monolith gantry to AWD on 48V, then add a reliable toolchanger (system reopened 2026-12-21; the plan was a 6-tool StealthChanger), with tools docking and calibrating repeatably. Part 2 only begins once Part 1 is stable.
 
 ## Constraints (non-negotiables)
 - Full 350mm XYZ build volume must be preserved at all times
@@ -27,7 +27,7 @@ A personal Voron 2.4 R2 350mm 3D printer build. This project keeps the different
 
 Remaining open items live in `questions.md`.
 
-## Upgrade stack (current, 2026-09-26)
+## Upgrade stack (current, 2026-12-21)
 
 | Component | Selection |
 |-----------|-----------|
@@ -42,4 +42,5 @@ Remaining open items live in `questions.md`.
 | Frame | Vorlong +100mm Y + DoomCube-2 (404020 rounded verticals) |
 | Motion system (Part 1) | LDO Monolith CNC gantry, 2WD, 9mm belts, 24V, Carbonara CF X-beam |
 | Motion system (Part 2 upgrade) | Same Monolith gantry converted to AWD, 4-motor 48V (Stage 4) |
-| Tool system | StealthChanger + ModularDock, 6 tools (Stage 4) |
+| Tool system | Reopened 2026-12-21; was StealthChanger + ModularDock, 6 tools (Stage 4) |
+| Printed parts | Black ABS for the first build; accent colours at the post-test rebuild |

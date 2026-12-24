@@ -8,7 +8,7 @@ Assemble the Voron 2.4 R2 350mm on the Vorlong +100mm Y + DoomCube-2 frame using
 
 [ ] Not started  [x] In progress  [ ] Complete
 
-Printing: structural parts + build tools printed in ABS (fit-check round, 8W/8T/8B/45%) as of 2026-09-26; ASA-CF reprint and all cosmetic parts pending. See `stage-1-print-checklist.xlsx`. The current print set is `output/print-staging/README.md` (Thunderbird parts only, 2026-11-10); it overrides the table below where they differ.
+Printing: everything in black ABS (decisions.md 2026-12-21). Done: corner blocks, base accents, lower and upper caps, all Z drive parts, build tools. Next, before frame and gantry assembly: DoomCube Z idlers, Monolith FT spacers and X/Y endstop housings, the Monolith 9 mm pulley helper. The master parts list with status is `output/print-staging/README.md`.
 
 ## Prerequisite
 
@@ -23,7 +23,7 @@ None — this is Stage 1. All hardware must be sourced and printed parts ready b
 | Gates GT2 9mm belt | Bundled with gantry | Check length covers both AB belts (questions.md) | ✅ Ordered 2026-09-11 |
 | Carbonara CF X-beam 350mm | — | Replaces the stock X extrusion | ✅ Received 2026-08-08 |
 | Monolith CNC Z Joint Kit (LDO Motors) ×1 | West3D | Used instead of the printed Hybrid_V2_Z_joint a/b (decisions.md 2026-11-10) | ✅ On hand |
-| Monolith CNC Belt Clamp (LDO Motors) ×1 | West3D | Fit location to be confirmed | ✅ On hand |
+| Monolith CNC Belt Clamp (LDO Motors) ×1 | West3D | Clips onto the MGN12H X carriage, not the Z belts (questions.md) | ✅ On hand |
 
 > **Deferred to Stage 4:** 4× S45R long-shaft motors (AWD), LRS-100-48, Leviathan Expansion Board, Fysetc CNC Shuttle, dderg XY joints. LDO Monolith CNC Gantry kit (CNC-milled) purchased 2026-09-11 and used now, in 2WD, for Stage 1 — see decisions.md 2026-09-11.
 
@@ -31,23 +31,16 @@ Frame hardware (Vorlong + DoomCube-2) sourced per input specs — see `frame-spe
 
 ## Printed parts to prepare before starting
 
-Printer: **Bambu P2S**, hardened steel 0.4mm nozzle (structural CF parts) or 0.8mm HF nozzle (cosmetic/bulk).
+The list, quantities, sources and status are in `output/print-staging/README.md` (the one master list; decisions.md 2026-12-23). Retired parts and what replaced them: `output/retired/README.md`.
 
-**Structural spec (ASA-CF):** 8 walls, 8 top/bottom layers, 40% infill
-**Cosmetic spec (ASA):** 4 walls, 4 top/bottom layers, 15% infill
+Printer: **Bambu P2S**. All parts black ABS. Structural: 0.4 mm nozzle, 8 walls, 8 top/bottom, 45% infill. Cosmetic: 0.8 mm HF, 4 walls, 4 top/bottom, 15% infill.
 
-| Part | Material | Nozzle | Notes |
-|------|----------|--------|-------|
-| DoomCube-2 corner blocks upper/lower (×4 each) | **ASA-CF** | 0.4 HS | Structural — frame + Z drive junction; high sustained load |
-| Thunderbird Z drives (main + retainer A/B, ×4 sets; `print-staging/02-thunderbird-z-drives/`) | **ASA-CF** | 0.4 HS | Structural, motor mount under continuous belt tension. Replaces the DoomCube repo Z drive mounts (decisions.md 2026-11-10) |
-| ~~Monolith Z-joints (Hybrid_V2_Z_joint a/b, 2x each)~~ | — | — | Not printed: the milled Monolith Z joints are used (decisions.md 2026-11-10) |
-| X/Y endstop housings | **ASA** | 0.4 HS | Low load; plain ASA fine |
-| DoomCube-2 panel frame edges and clips (Vorlong lengths, `print-staging/03-doomcube-panel-frame/`) | **ASA** | 0.8 HF | Not structural; use 0.8 HF to print fast |
-| DoomCube-2 door hardware (hinges ×6, handles ×4, latches ×2) | **ASA** | 0.8 HF | Light duty; cosmetic — style TBD, see frame-spec-doomcube.md |
-| Thunderbird Leaf skirts (main, accent, backing panel; `print-staging/09-thunderbird-leaf-skirts/`) | **ASA** | test first | Cosmetic. Replaces the stock Vorlong skirts, which don't fit the DoomCube frame. Test-print one leaf main before choosing the nozzle (2.2 mm ribs, 0.7 mm serrations) |
-| Pulley alignment jig | **ASA** | 0.8 HF | Temporary assembly aid; not permanent. LDO_V2_FT_spacer and a printed Z-idler spacer are AWD-only — not needed for 2WD, do not print (see print-staging/README.md) |
+Layout reminders that change the print list from stock R2:
+- DoomCube mounts the Z drives on **top** of the frame, so the Z idlers sit at the bottom and are DoomCube's printed ones (`print-staging/04-z-idlers`), not the BZI metal idlers.
+- The Monolith FT rear mounts need 2 printed `LDO_V2_FT_spacer` in 2WD too (LDO BOM).
+- DoomCube's panel frame holds the deck panels; the stock deck supports aren't used.
 
-> **Deferred to Stage 4 — do not print yet:** dderg XY joints (ABS-CF or ASA-CF), Fysetc CNC Shuttle mounts, AWD front/rear motor mounts, LDO_V2_FT_spacer — these are AWD-specific parts. The Monolith gantry plates and 2WD XY joints are CNC-milled parts from the LDO kit, not printed.
+> **Stage 4, don't print yet:** dderg XY joints, Fysetc CNC shuttle mounts, AWD front motor mounts. The Monolith plates and 2WD XY joints are CNC-milled parts from the LDO kit.
 
 ## Inputs
 
@@ -63,7 +56,7 @@ Printer: **Bambu P2S**, hardened steel 0.4mm nozzle (structural CF parts) or 0.8
 
 1. Assemble Vorlong frame: 570mm Y extrusions (×6), 550mm gantry crossmembers (×2), per frame-spec-vorlong.md
 2. Install DoomCube-2 vertical extrusions (4× HFSR5-404020-530); fit DoomCube corner blocks and Z mounts
-3. Install Z drives (×4), Z idlers (BZI V2.4 — from kit), build plate, and bed assembly
+3. Install the Z drives on top of the top frame extrusions (×4, DoomCube layout), the DoomCube Z idlers at the bottom (×4), build plate, and bed assembly
 4. Install Monolith gantry (CNC-milled kit) and 2WD XY joints per the LDO Monolith manual. Y rails go on the **inside** of the Y extrusions; titanium backers, if used, go on the **outside**, never on top (manual p.12)
 5. Install stock LDO AB motors (from kit)
 6. Route 9mm belts per 2WD belt path (Gates GT2 EPDM 9mm, bundled with Monolith gantry order)
@@ -103,4 +96,4 @@ None blocking Stage 1.
 | DoomCube panel DXFs | Modified + validated 2026-06-14. Final set in `01-reference/mods/doomcube-2/DXFs-350/`. SendCutSend-validated. Confirm Body1 ≡ Body2 before submitting. |
 | 9mm belt length | Gates GT2 EPDM 9mm bundled with the Monolith gantry order, 2026-09-11 — used now for Stage 1's 2WD belt path. |
 | dderg XY-joint mod source | Deferred to Stage 4 (AWD-specific). Source: Monolith UserMods repo (UserMods/dderg). Joints mount upside-down; −2mm front Y travel. |
-| Fysetc CNC Shuttle | Deferred to Stage 4. In stock at Fabreeko and stealthchanger.com. |
+| Fysetc CNC Shuttle | Deferred to Stage 4. StealthChanger-specific: don't buy until the toolchanger is chosen (decisions.md 2026-12-21). |

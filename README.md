@@ -2,7 +2,7 @@
 
 ![Project Thunderbird, door side, from the Fusion model](images/project-thunderbird.png)
 
-Project Thunderbird is my Voron 2.4 R2 350 printer. It's built on a [DoomCube-2](https://github.com/FrankenVoron/DoomCube-2) frame lengthened 100 mm in Y for the [Vorlong +100y](https://github.com/DraftShift/StealthChanger/tree/main/UserMods/TheSin-/Vorlong_%2B100y) extension, with an LDO Monolith CNC gantry and a Stealthburner toolhead. The extra depth leaves room for a front-docked StealthChanger later without giving up any of the 350 x 350 x 350 mm print volume.
+Project Thunderbird is my Voron 2.4 R2 350 printer. It's built on a [DoomCube-2](https://github.com/FrankenVoron/DoomCube-2) frame lengthened 100 mm in Y for the [Vorlong +100y](https://github.com/DraftShift/StealthChanger/tree/main/UserMods/TheSin-/Vorlong_%2B100y) extension, with an LDO Monolith CNC gantry and a Stealthburner toolhead. The extra depth leaves room for a front-docked toolchanger later without giving up any of the 350 x 350 x 350 mm print volume.
 
 Status: printing frame parts. The printer isn't assembled yet, so nothing here has been proven on a finished machine. Check fit before printing a full set.
 
@@ -14,7 +14,8 @@ Status: printing frame parts. The printer isn't assembled yet, so nothing here h
 | Gantry | LDO Monolith CNC gantry, 2WD for now, FT rear mounts, Carbonara carbon fiber X beam |
 | Toolhead | Stealthburner, Phaetus Rapido 2 Plus UHF PT1000, LDO Galileo 2, Beacon, Nitehawk SB over USB |
 | Electronics | LDO Leviathan v1.2 |
-| Planned | AWD on 48 V, then a 6-tool StealthChanger with ModularDock |
+| Printed parts | Black ABS for the first build. Accent colours come later, at a rebuild after testing |
+| Planned | AWD on 48 V, then a toolchanger (system not chosen yet) |
 
 ## What's different from a stock DoomCube 350
 
@@ -23,7 +24,8 @@ Status: printing frame parts. The printer isn't assembled yet, so nothing here h
 | Panels | Sides, top and deck panels are 100 mm deeper. Back and door are stock. |
 | Panel frame | Center pieces of the front-to-back rails are longer: side skirt flange centers 246 mm (x4), deck inner frame centers 262 mm (x4). Everything else is the DoomCube original. |
 | Door | Hinge-side frame edge has a recess for Misumi HHPSN5 metal hinges. |
-| Z drives | Modified Voron 2.4 R2 Z drive main and retainer (A and mirrored B) at the Vorlong Z positions. Motor mounts and tensioners are stock R2. |
+| Z drives and idlers | Stock DoomCube layout (drives on top, DoomCube printed idlers at the bottom), with the front pair 100 mm further forward for Vorlong. Motor mounts and tensioners are stock R2. |
+| Gantry parts | LDO Monolith CNC kit replaces the stock A/B drives, idlers, XY joints and Z joints. Printed extras: 2 FT spacers for the rear mounts and Monolith X/Y endstop housings. |
 | Skirts | Leaf skirt set: a cut-through leaf lattice over a contrasting backing panel, side centers 246 mm. |
 | Belts | Each AB belt is about 200 mm longer than stock. |
 

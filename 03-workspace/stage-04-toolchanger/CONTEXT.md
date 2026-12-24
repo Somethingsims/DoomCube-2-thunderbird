@@ -1,5 +1,7 @@
 # Stage 4: Monolith AWD + StealthChanger Toolchanger Expansion
 
+> **Toolchanger reopened 2026-12-21 (decisions.md).** Phase B and the probe strategy below describe the StealthChanger plan and may be replaced. Don't buy shuttles, dock parts, dderg joints or extra Nitehawk SB boards until a system is chosen. Phase A (AWD) also needs a check then, since the dderg joints were picked for the Fysetc shuttle.
+
 ## What this stage does
 
 Two phases, in order:

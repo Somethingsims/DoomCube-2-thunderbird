@@ -19,7 +19,7 @@
 | Titanium backers | Received | In West3D |
 | Nitehawk SB | In kit | Confirm revision during assembly |
 | Leviathan v1.2 | In kit | Confirm revision during assembly |
-| BFI + BZI V2.4 idlers | In kit | Free add-on with order |
+| BFI + BZI V2.4 idlers | In kit, not used | Free add-on. Monolith has its own 2WD front idlers, and DoomCube's bottom Z idlers replace the Z idlers (decisions.md 2026-12-23) |
 
 ### Stage 1 Frame Hardware
 
@@ -38,7 +38,7 @@
 | Gates GT2 EPDM 9mm belt | Ordered 2026-09-11 | Bundled with gantry order |
 | Carbonara Carbon Fiber X-Beam (350mm, Purple) | Received 2026-08-08 | Installs on Monolith gantry now (previously open, resolved — questions.md #18) |
 | Monolith CNC Z Joint Kit by LDO Motors (×1) | On hand | West3D. Used instead of the printed Hybrid_V2_Z_joint a/b (decisions.md 2026-11-10) |
-| Monolith CNC Belt Clamp by LDO Motors (×1) | On hand | West3D. Where it fits (Z belts or the toolhead carriage) to be confirmed |
+| Monolith CNC Belt Clamp by LDO Motors (×1) | On hand | West3D. Goes on the X carriage (questions.md) |
 
 ### Deferred to Stage 4
 
@@ -60,21 +60,24 @@
 
 ### Printed parts for Stage 1
 
-> Progress is tracked line by line in `stage-1-print-checklist.xlsx` (project root). As of 2026-09-26, all structural parts and build tools have been printed in **ABS, 8W/8T/8B, 45% infill** as the fit-check round (see `_removed-from-staging-2026-11-10/first-plate-abs-round1.md`). The current print set is `print-staging/README.md` (Thunderbird parts only, 2026-11-10). The ASA-CF production reprint is pending the fit-check.
+> The master list with status is `print-staging/README.md`; retired parts are in `retired/README.md`. All black ABS (decisions.md 2026-12-21). Line-by-line progress: `stage-1-print-checklist.xlsx` (project root).
 
-- [~] DoomCube-2 corner blocks upper/lower (ABS fit-check printed; ASA-CF pending; accent caps/base accents not printed)
-- [~] Z drives: DoomCube repo mounts printed in ABS for the fit-check; the ASA-CF set is the Thunderbird Z drives (`print-staging/02-thunderbird-z-drives/`), pending
-- [ ] DoomCube-2 panel frame edges and clips (Vorlong-length centers exported from Thunderbird 2026-11-10, staged in `print-staging/03-doomcube-panel-frame/`)
-- [ ] DoomCube-2 door hardware if using printed hardware
-- [ ] Thunderbird Leaf skirts (`print-staging/09-thunderbird-leaf-skirts/`; test-print one leaf main first)
-- [ ] Deck supports, 4mm (x8)
-- [x] ~~Monolith Z-joints (Hybrid_V2_Z_joint a/b)~~ ABS fit-check printed; not reprinted: the milled Monolith Z joints are used (decisions.md 2026-11-10)
-- [x] Assembly jigs / build tools (squaring jig x4, Z-locks x3, tension meter, pulley jig), ABS
+- [x] DoomCube corners: blocks, base accents x8, lower caps x4, upper caps x4 (ABS; dry-fit pending)
+- [x] Z drives: DoomCube mains and retainers, stock R2 motor mounts x4 and belt tensioners x4 (ABS)
+- [x] Build tools: squaring jig x4, Z locks x3, tension meter, stock pulley jig (ABS)
+- [ ] DoomCube Z idlers (`print-staging/04-z-idlers`), before frame assembly
+- [ ] Monolith FT spacers x2 and X/Y endstop housings (`print-staging/07-monolith`), before gantry install
+- [ ] Monolith 9 mm pulley alignment helper (`print-staging/00-build-tools`)
+- [ ] Electronics bay: PSU brackets x2, deck spacers x4, WAGO DIN mount, power inlet panel, bottom cover posts x6 (`print-staging/08-electronics-bay`)
+- [ ] DoomCube Z belt covers (`print-staging/06-z-belt-covers`)
+- [ ] DoomCube panel frame (`print-staging/03-doomcube-panel-frame`)
+- [ ] Door handle (`print-staging/10-door`)
+- [ ] Thunderbird Leaf skirts (`print-staging/09-thunderbird-leaf-skirts`; test one leaf main first)
 
 ### Keep out of this stage
 
-- [ ] Do not print dderg XY joints yet — AWD/Fysetc shuttle specific, Stage 4
-- [ ] Do not print AWD front/rear motor mounts or LDO_V2_FT_spacer yet — Stage 4
+- [ ] Do not print dderg XY joints yet (AWD, Stage 4)
+- [ ] Do not print AWD front motor mounts yet (Stage 4)
 - [ ] Do not wire 48V yet
 - [ ] Do not install Leviathan Expansion Board yet
 
@@ -87,8 +90,8 @@
 - [ ] Assemble frame with Vorlong 570mm Y extrusions and 550mm gantry crossmembers
 - [ ] Install DoomCube-2 vertical extrusions with DoomCube corner blocks
 - [ ] Verify squareness
-- [ ] Install Z drive motors and pulleys
-- [ ] Install BZI V2.4 Z idlers
+- [ ] Install the Z drives on top of the top frame extrusions (DoomCube layout)
+- [ ] Install the DoomCube Z idlers at the bottom corners (stock R2 Z idler hardware)
 - [ ] Install MGN9H 500mm Y rails on the inside of the Y extrusions (Monolith layout, manual p.12); backers on the outside
 
 **Issues / deviations:** *(none yet)*

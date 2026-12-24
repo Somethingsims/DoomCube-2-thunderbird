@@ -1,5 +1,7 @@
 # First Plate — ABS Round 1 (fit-check, pre-ASA-CF)
 
+> **2026-12-21:** the ASA-CF reprint is dropped (decisions.md). The corner blocks printed here are the final parts if they pass the dry-fit. ASA-CF steps below are history.
+
 **Created:** 2026-09-13
 **Purpose:** first print round for the Phase 1 structural frame parts, in ABS, to validate fit against the extrusions and Z-drive hardware before committing ASA-CF. Once fit is confirmed, reprint this same set in the final material (ASA-CF) per `print-staging/README.md`.
 

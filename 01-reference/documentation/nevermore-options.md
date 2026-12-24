@@ -1,0 +1,29 @@
+# Nevermore options for Thunderbird
+
+Research 2026-12-23. Sources: the Nevermore GitHub repos (`nevermore3d/Nevermore_Micro`, `nevermore3d/StealthMax`), LDO's Voron 2.4 docs (docs.ldomotors.com: printed part guide Rev D, build FAQ, wiring guide Rev D) and the Thunderbird Fusion model.
+
+## What the LDO kit gives us
+
+- The kit builds a **Nevermore Micro V5 Duo** (printed part guide Rev D: "Print the version which uses 3x6 magnets"). The kit has the hardware but **no fan** for it, and no carbon.
+- The LDO build FAQ replaces manual pages 250-253 and 256 (the stock exhaust) with LDO's guide at `ldomotion.com/guides/nevermore-v5-duo---v24`. Not read yet: the fetch tool could not reach that domain. Read it before printing.
+- Wiring guide Rev D: the pre-wired "Filter Fan" goes to **FAN3 (PF9)** on the Octopus. Check whether that's the Nevermore fan or a separate one.
+- LDO also ships `exhaust_cover.stl` to blank the stock exhaust opening. DoomCube's rear panel has no exhaust cutout, so we don't need it.
+
+## Nevermore Micro V5 Duo (recommended for now)
+
+- Two 5015 blowers, intake on top, exhaust upward. Made for the Voron V2: it sits **under the bed, between the two bed extrusions**, fixed with one M3 into a 2020 T-nut on each side.
+- **Fits Thunderbird as is.** The V2 plenum (`V5_Duo/V2/V2_Duo_Plenum.stl`) is 130.0 mm wide, and Thunderbird's bed extrusions are 130 mm apart (x -65 to +65). The plenum is 20.6 mm tall. The space from the extrusion tops (z -225) to the bed heater (z -220.5) leaves room for the lid, but check the cartridge height against the heater before printing.
+- Cartridge: regular or XL (XL is 10 mm longer and holds more carbon, but needs a stronger fan and pellets). Vorlong's longer bed extrusions leave room for XL, or for a second Micro.
+- Fans: a 5015 rated over 200 Pa. Nevermore suggests the Delta BFB0524HH or a Sunon MF50152VX (24 V).
+- Print in ABS/ASA (the repo says "made for ABS/PC/PETG"). It sits under the heated bed, so print it like any chamber part.
+- Toolchanger: it's under the bed, clear of the docks, the tophat and the umbilicals, so it stays through Stage 4.
+
+## Nevermore StealthMax (possible Stage 4 upgrade)
+
+- 2 L carbon basket (20 times a Micro) plus HEPA, with an optional exhaust slider for slight negative pressure. 12 V Delta BFB0712HF fan; needs a 12 V source or a selectable fan port.
+- Mounts: the **Back Panel Mount** uses the stock V2 back panel cutout and the top rear 2020. DoomCube has no back panel cutout, and the top rear is where the gantry and the future umbilicals are. The **Direct On Panel Mount** goes on any panel: you drill two 40 mm holes. A user mod includes an "Umbilical Mount BPM".
+- Choose at Stage 4, once the tophat and umbilical layout are set. The DOPM on a side or rear panel, low in the chamber, is the likely fit.
+
+## Hot chamber note
+
+The target materials include Nylon and PA-CF in a heated chamber. Nevermore's notes say plain carbon works less well when hot. "Nevermore Scorch" (zeolite with KMnO4) works better hot, and "Boost" (50/50 carbon and Scorch) is their pick for chambers around 50 °C ±10. Use Boost or Scorch for the hot-chamber prints.

@@ -5,9 +5,10 @@ Items not in the West3D kit that must be sourced before Stage 2 assembly.
 | Item | Vendor | SKU / Notes | Status |
 | ------ | -------- | ------------- | -------- |
 | Phaetus Rapido 2 Plus UHF PT1000 | Phaetus direct | UHF variant; V6 nozzle thread; PT1000 thermistor; 350°C ceiling; Black | ✅ Received 2026-08-08 |
-| Undertaker Tungsten Carbide Nozzle | Fabreeko / West3D | V6 thread (Rapido 2 compatible); specify orifice size | To purchase |
-| Beacon probe (current RevH) | Beacon3D | One probe — Contact/TrueZero is a free firmware feature, not a variant. Verify current price at beacon3d.com | To purchase |
-| Vitalii3D CNC Carriage Mount | West3D | Stealthburner-compatible, 6061 aluminum, MGN12 | Future upgrade — TBD; stock printed carriage used for initial build |
+| Undertaker Tungsten Carbide Nozzle | Fabreeko / West3D | West3D also lists it (checked 2026-12-24): V6 style, Traditional. Suggested size 0.6 for PA-CF; the Rapido 2 UHF listing includes a V6 plated copper and a V6 hardened steel nozzle, so the first prints don't depend on it | To purchase |
+| Beacon probe (current RevH) | Beacon3D | One probe — Contact/TrueZero is a free firmware feature, not a variant. West3D lists it as "Beacon H Normal", the version its listing recommends for Stealthburner (not Low Profile). Beacon warns against the BTT Pi and Manta; the Pi 4B is fine | To purchase |
+| X carriage for the Monolith gantry | Printed, black ABS | MGN12H, Stealthburner mount, clears the Monolith belt clamp. STL not found yet; see questions.md | **Open, blocks Stage 2** |
+| Vitalii3D CNC Carriage Mount | West3D | Stealthburner-compatible, 6061 aluminum, MGN12 | Candidate for the row above; Monolith fit not confirmed |
 | Beacon adapter for Vitalii3D mount | Printables #1227654 | Printable; only needed if CNC carriage adopted | Future — TBD |
 
 ## Toolhead — Stealthburner (Voron Design)
@@ -21,11 +22,11 @@ Items not in the West3D kit that must be sourced before Stage 2 assembly.
 | Beacon probe | ✅ Community mounts on Printables |
 | Nitehawk SB board | ✅ Already included in LDO Rev D+ kit |
 | StealthChanger backplate | ✅ Stealthburner backplate in DraftShift/StealthChanger repo |
-| Vitalii3D CNC MGN12 carriage | ✅ Compatible |
+| Vitalii3D CNC MGN12 carriage | Fits Stealthburner; Monolith belt path not confirmed |
 
 **STL source:** https://github.com/VoronDesign/Voron-Stealthburner
 
-## SexBall Probe — Tool Offset Calibration (Stage 4, order any time)
+## SexBall Probe — Tool Offset Calibration (Stage 4; hold until the toolchanger is chosen)
 
 Used for automated XYZ offset calibration across all 6 tools. Mounts on the bed frame via T-nut. Run once per tool add/change.
 
@@ -62,5 +63,5 @@ Ref: docs.beacon3d.com/contact — see decisions.md 2026-07-05.
 | Titanium backers 350mm | Ordered from West3D |
 | E3D Revo HF | In kit; removed by user — set aside |
 | CW2 extruder motor | In kit; not used with G2E — set aside |
-| **Beefy Front Idlers (BFI) V2.4** | Free add-on with West3D (BDF Kit); replaces stock front XY idler stacks — install during Phase 3 AB motion assembly |
-| **Beefy Z Idlers (BZI) V2.4** | Free add-on with West3D (BDF Kit); replaces stock Z idler stacks — install during Phase 2 Z drive assembly |
+| Beefy Front Idlers (BFI) V2.4 | Free add-on with West3D (BDF Kit). **Not used:** the Monolith kit has its own 2WD front idlers (decisions.md 2026-12-23). Spare |
+| Beefy Z Idlers (BZI) V2.4 | Free add-on with West3D (BDF Kit). **Not used:** DoomCube puts the Z idlers at the bottom with its own printed brackets (decisions.md 2026-12-23). Spare |

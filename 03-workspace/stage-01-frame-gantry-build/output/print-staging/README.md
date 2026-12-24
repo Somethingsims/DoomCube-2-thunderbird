@@ -1,45 +1,82 @@
-# Stage 1 Print Staging
+# Stage 1 print staging: every printed part for the build
 
-**Purpose:** the printed parts of `Project Thunderbird` (Vorlong DoomCube design in Fusion), ready to load into Bambu Studio. Only Thunderbird parts live here.
+**This file is the master list of printed parts.** Other docs point here. Updated 2026-12-24.
 
-**Updated 2026-11-10:** cut down to Thunderbird parts only, then the Thunderbird Z drives (`02`) and door handle (`10`) added. Everything else (DoomCube repo Z drive mounts, Monolith Z-joints, Vorlong stock skirts, stock joints, deck supports, build tools, Z belt covers, the superseded door flange and the ABS round 1 plate notes) moved to `../_removed-from-staging-2026-11-10/`, same folder names.
+**What's printed for this build:** stock DoomCube-2 350 (rounded corners) plus stock Voron 2.4 R2 for everything DoomCube doesn't replace, lengthened in Y for Vorlong, on the LDO Monolith CNC gantry (2WD, FT, milled Z joints). Bought parts replace printed ones where we have them. A part modified for this build replaces the original, and the original goes to `../retired/` (its README says what replaced what). decisions.md 2026-12-23.
 
-Printer: **Bambu P2S**. `[a]` prefix = accent color per the mod's own convention.
+Printer: **Bambu P2S**. **Material: black ABS for every part**, `[a]` parts included (decisions.md 2026-12-21). `[a]` marks parts the mods print in an accent colour; those get reprinted in colour at the rebuild after functional testing.
+
+## Status at a glance
+
+| Folder | What | Status |
+| --- | --- | --- |
+| `00-build-tools` | squaring jig, Z locks, tension meter, pulley jigs | Printed, except the Monolith 9mm pulley helper |
+| `01-doomcube-corners` | corner blocks, base accents, lower + upper caps | **All printed.** Dry-fit pending |
+| `02-z-drives` | DoomCube mains/retainers + stock R2 motor mounts/tensioners | **All printed** |
+| `03-doomcube-panel-frame` | panel frame rails and flanges | To print |
+| `04-z-idlers` | DoomCube Z idlers (bottom of the Z belts) | **To print, before frame assembly** |
+| `06-z-belt-covers` | DoomCube covers for the belt notches in the top deck (placed in Thunderbird) | To print |
+| `07-monolith` | FT spacers, X/Y endstop housings, optional cable clips | **To print, before gantry install** |
+| `08-electronics-bay` | PSU brackets, bottom cover posts, deck spacers, WAGO DIN mount, power inlet panel | To print |
+| `09-thunderbird-leaf-skirts` | Leaf skirts | To print last; one leaf main as a test first |
+| `10-door` | DoomCube door handle | To print |
+
+**Ready-to-open Bambu Studio projects** are in `print-projects/` (made 2026-12-24, sliced without warnings, not printed yet). Generic ABS, textured PEI, 5 mm brim, High Flow nozzle.
+
+| Project | Parts | Nozzle | Settings | Slicer estimate |
+| --- | --- | --- | --- | --- |
+| `01-frame-and-gantry` | all of `04`, FT spacers x2, X/Y endstop housings, pulley helper (13) | 0.4 | 8 walls, 8/8, 45% | 5.2 h, 131 g |
+| `02-electronics-bay` | PSU brackets x2, bottom cover posts x6, deck spacers x4, WAGO DIN mount, power inlet panel (14) | 0.4 | 8 walls, 8/8, 45% | 5.5 h, 145 g |
+| `03-belt-covers-and-door-handle` | all of `06` and `10` (5) | 0.4 | 4 walls, 4/4, 15% | 2.3 h, 68 g |
+| `04-leaf-skirt-test` | one `leaf_end_main_top_A`, **lattice face down** | 0.4 | 4 walls, 4/4, 15% | 2.3 h, 40 g |
+| `05-panel-skirt-flanges-0.8` | 24 flanges from `03`, 4 plates | 0.8 | 0.4 mm layers, 4 walls, 4/4, 15% | 12.8 h, 592 g |
+| `06-panel-inner-frames-0.8` | 42 inner frame rails from `03`, 4 plates | 0.8 | same | 18 h, 704 g |
+| `07-door-frame-0.8` | 12 door frame parts from `03` | 0.8 | same | 4.9 h, 194 g |
+
+Print order from here: `04`, `07` and the pulley helper in `00` (needed to assemble the frame and gantry), then `08`, `06`, `03`, `10`, and `09` last.
 
 ---
 
-## 01-doomcube-corners (match Thunderbird's Rounded Corners) — ASA-CF, 0.4mm HS nozzle, 8 walls / 8 top-bottom / 40% infill
+## 00-build-tools: assembly aids, not part of the printer
+
+| File | Qty | Source | Status |
+| --- | --- | --- | --- |
+| `jig.stl` | 4 | mods/build-tools/extrusion-squaring-jig | printed |
+| `z-locks-150.stl` | 3 | mods/build-tools/z-locks | printed |
+| `TensionMeter.stl` | 1 | mods/build-tools/belt-tension-meter (100% infill) | printed |
+| `pulley_jig.stl` | 1 | stock R2 Tools | printed. For the stock-size pulleys (Z drives) |
+| `LDO_9mm_pulley_alignment_helper.stl` | 1 | Monolith LDO kit repo `STLs/Tools/` | **to print.** The tool the Monolith manual uses to align the 9 mm gantry pulleys (p.29, p.45) |
+
+## 01-doomcube-corners (match Thunderbird's Rounded Corners): ABS, 0.4mm nozzle, 8 walls / 8 top-bottom / 45% infill
 
 Structural — frame + Z drive junction, high sustained load.
 
 | File | Qty | Source |
 |---|---|---|
-| lower_corner_x4.stl | 4 | mods/doomcube-2/STLs/Corners/Rounded Extrusions/Lower/ |
-| upper_corner_x4.stl | 4 | mods/doomcube-2/STLs/Corners/Rounded Extrusions/Upper/ |
-| [a]_lower_corner_cap_x4.stl | 4 | same. Required: the foot bolts through it |
+| lower_corner_x4.stl | 4 (printed) | mods/doomcube-2/STLs/Corners/Rounded Extrusions/Lower/ |
+| upper_corner_x4.stl | 4 (printed) | mods/doomcube-2/STLs/Corners/Rounded Extrusions/Upper/ |
+| [a]_lower_corner_cap_x4.stl | 4 (printed) | same. Required: the foot bolts through it |
 | [a]_upper_corner_cap_x4.stl | 4 | same. Cosmetic top cap |
-| [a]_corner_base_accent_x8.stl | 8 | mods/doomcube-2/STLs/Corners/Rounded Extrusions/. Required: 5 mm spacer between corner block and extrusions |
+| [a]_corner_base_accent_x8.stl | 8 (printed) | mods/doomcube-2/STLs/Corners/Rounded Extrusions/. Required: 5 mm spacer between corner block and extrusions |
 
 `[a]` = accent colour only. The base accents and lower caps are part of the corner stack (checked in the CAD 2026-09-30), not decorative shrouds.
 
-## 02-thunderbird-z-drives — ASA-CF, 0.4mm HS, 8/8/40%
+## 02-z-drives: ABS, 0.4mm, 8/8/45%
 
-Structural: the Z motor drive at each lower corner, under continuous belt tension. From `Z Axis/Z Drives/Z Belt Drive v1` in Thunderbird (4 placements, exported 2026-11-10).
-
-The main and retainer are a modified stock Voron 2.4 R2 Z drive (about 1 mm off the stock file, main 48.0 cm³ vs 49.0). They are not the DoomCube repo `z_drive_main`/`retainer`, which are now in `../_removed-from-staging-2026-11-10/`. The motor mounts and belt tensioners in Thunderbird are identical to the stock R2 files, so the stock files are used (the Fusion export of the motor mount was not watertight).
+Structural: the Z motor drive at each corner, under continuous belt tension. DoomCube mounts the Z drives on **top** of the top frame extrusions (Thunderbird: z = 260..324 mm), not at the bottom like stock. Mains and retainers are the DoomCube repo files (decisions.md 2026-12-21). The motor mounts and tensioners are stock Voron 2.4 R2.
 
 | File | Qty | Source |
 |---|---|---|
-| `z_drive_main_A_x2.stl` | 2 | Thunderbird |
-| `z_drive_main_B_mirror_x2.stl` | 2 | Thunderbird, mirror of A |
-| `z_drive_retainer_A_x2.stl` | 2 | Thunderbird |
-| `z_drive_retainer_B_mirror_x2.stl` | 2 | Thunderbird, mirror of A |
-| `z_motor_mount_a_x2.stl` / `_b_x2.stl` | 2 + 2 | stock R2 `Z_Drive/`, identical to Thunderbird |
-| `[a]_belt_tensioner_a_x2.stl` / `_b_x2.stl` | 2 + 2 | stock R2 `Z_Drive/`, identical to Thunderbird |
+| `z_drive_main_a_x2_doom.stl` / `_b_x2_doom.stl` | 2 + 2 (printed) | mods/doomcube-2/STLs/Z_Drives/ |
+| `z_drive_retainer_a_x2_doom.stl` / `_b_x2_doom.stl` | 2 + 2 (printed) | same |
+| `z_motor_mount_a_x2.stl` / `_b_x2.stl` | 2 + 2 (printed) | stock R2 `Z_Drive/` |
+| `[a]_belt_tensioner_a_x2.stl` / `_b_x2.stl` | 2 + 2 (printed) | stock R2 `Z_Drive/` |
 
-Compatible with the Monolith: the drives sit at the Vorlong Z joint positions in Thunderbird (pulleys at Y −307 / +207 mm), and the Monolith keeps the stock Z belt path. Fit-check one corner with the Monolith Z joint before printing the set in ASA-CF.
+The stock R2 `z_drive_baseplate` is not used: the DoomCube main sits directly on the top extrusion, and the rubber foot the baseplate carried moves to the DoomCube lower corner cap.
 
-## 03-doomcube-panel-frame — ASA, 0.8mm HF, 4/4/15%
+The trimmed Thunderbird exports of the main and retainer are retired (`../retired/02-thunderbird-z-drives/`). Fit-check one assembled corner with the milled Monolith Z joint, and check for cracks after tensioning the belts.
+
+## 03-doomcube-panel-frame: ABS, 0.8mm HF, 4/4/15%
 
 Not structural. Panel frame edges and skirt flanges that clip into the extrusion slots. **Vorlong-ready as of 2026-11-10**: quantities and lengths checked against `Project Thunderbird` (every piece exported and compared mesh-to-mesh against the DoomCube repo STLs; repo files kept wherever they match exactly).
 
@@ -66,7 +103,62 @@ Note: in Thunderbird 6 of the 12 side inner frame edges are mirrored copies, and
 
 Thunderbird STLs are exported from the body's own component frame, so they open at odd angles: lay them flat in the slicer.
 
-## 09-thunderbird-leaf-skirts — ASA, cosmetic (2026-11-10)
+## 04-z-idlers: ABS, 0.4mm, 8/8/45%
+
+Because DoomCube puts the Z drives at the top, the Z idlers go at the **bottom** of each Z belt. DoomCube ships its own printed idlers for this ("New Z Idlers (only printed parts required)", DoomCube README). Uses the stock R2 Z idler hardware, per corner: one 20T 9 mm toothed idler (4 in the LDO kit BOM), 3x M5x30 BHCS (axle and 2 mounting screws), M3x16 SHCS and M3 hex nut (tension). Modeled in Thunderbird 2026-12-24; every hole lines up. The BZI metal idlers from West3D are made for the stock top position and are not used. Placed in Thunderbird 2026-12-23 (`Z Axis/Z Idlers (DoomCube)`, from DoomCube's own CAD, front pair moved 100 mm for Vorlong; no collisions with frame, rails or bed).
+
+| File | Qty | Source |
+| --- | --- | --- |
+| `z_tensioner_bracket_a_x2_dc.stl` | 2 | DoomCube repo `STLs/Z_Idlers/` (restored from git history to `01-reference/mods/doomcube-2/STLs/Z_Idlers/`) |
+| `z_tensioner_bracket_b_x2_dc.stl` | 2 | same |
+| `[a]_z_tensioner_bracket_x4_9mm_dc.stl` | 4 | same. The `_pinned` variant is for the Pins mod; not used |
+
+## 06-z-belt-covers: ABS, cosmetic
+
+| File | Qty | Source |
+| --- | --- | --- |
+| `[a]_z_belt_cover_non_reflectix_A_x2.stl` / `_B_x2.stl` | 2 + 2 | DoomCube repo `STLs/Panels/Deck/` |
+
+They close the corner notches in the **top deck** where the Z belts pass down from the drives, so dust from the top bay doesn't fall into the chamber. Z height is unchanged by Vorlong, so the stock files fit.
+
+Placed in Thunderbird 2026-12-23 (`Z Axis/Z Belt Covers (DoomCube)`), using DoomCube's own `CAD/Doors and Side Panels/z_belt_cover_non_reflectix.step` (now in `01-reference/mods/doomcube-2/CAD/`):
+
+- The plate goes under the top frame extrusions, flush with the outside of the frame. The curved wall points up into the deck notch.
+- Two M3 holes per cover: one into the side extrusion and one into the front or rear extrusion, so M3 T-nuts. The length isn't in DoomCube's docs; M3x8 is a starting guess [check at fit].
+- A goes front-left and rear-right, B goes front-right and rear-left.
+- Checks: the belt strands clear the window, and nothing hits the Z drives, rails, deck or gantry. The keys and the wall touch the extrusion faces by 0.5 mm or less (inside the tolerance of DoomCube's 250-size reference).
+- At the bottom deck the covers don't fit: the DoomCube idler sticks up through the notch there and blocks the window.
+
+## 07-monolith: ABS, 0.4mm, 8/8/45%
+
+Printed parts the LDO Monolith CNC kit needs in this configuration (2WD, FT rear mounts, milled Z joints). Sources: `Monolith3D/LDO_Monolith_Gantry_Kits` (CC BY-NC-SA 4.0) and `Monolith3D/Monolith_Gantry`. Copies kept in `01-reference/mods/monolith-gantry/`.
+
+| File | Qty | Why |
+| --- | --- | --- |
+| `LDO_V2_FT_spacer_x2.stl` | 2 | Required. LDO BOM `_33_LDO_V2_9mm_rear_motor_mounts_FT_0.csv` lists 2; manual p.54 installs them on the FT rear mounts. Applies to 2WD. Already shown in Thunderbird's rear mounts |
+| `X_endstop_housing_x1.stl` | 1 | X endstop under the **left** Y extrusion (manual p.14; Monolith CAD). Home Y first. It slides along the extrusion; set its Y position when the toolhead is fitted. Left side means X homes to min, unlike stock Voron (X max) |
+| `Y_endstop_housing_x1.stl` | 1 | Y endstop on the rear extrusion between the rear mounts, triggered by the X beam |
+| `optional-cable-clips/Cable_management_clip_S/M/L.stl` | as needed | Optional. Clip to the M3 hole on the milled Z joints |
+
+Endstops vs sensorless: the Beacon does Z homing, QGL and the bed mesh, but not X/Y. Switches chosen (decisions.md 2026-12-23). Both housings take a **KW10 microswitch** with 2x M2x10 self-tappers and mount with M3 drop-in T-nuts (X: 2x M3x30, Y: 2x M3x12), per the Monolith STEPs. Both are placed in Thunderbird (`Gantries/Monolith Gantry (Vorlong)/Endstops (Monolith)`).
+
+Not needed: `LDO_9mm_VT_NP_spacer`, `V2_Z_idler_spacer`, `Printed_Hybrid_V2_Z_joint_spacer_NP` are NP-mode parts. The milled Z joint kit ships its own spacers.
+
+## 08-electronics-bay: ABS, 0.4mm
+
+Stock R2 electronics bay parts the LDO kit doesn't already supply. The kit's printed parts include the Leviathan brackets, 4 DIN clips, bed WAGO mount and DIN end caps (`01-reference/documentation/ldo-bom-rev-d.md`), so those aren't staged.
+
+| File | Qty | Source | Note |
+| --- | --- | --- | --- |
+| `lrs_200_psu_bracket_x2.stl` | 2 | stock R2 `Electronics_Bay/` | LRS-200-24 (kit PSU). Stage 4 adds an LRS-100-48 |
+| `deck_spacer_x4.stl` | 4 | custom, modeled in Thunderbird | Goes through the 17 mm deck holes between a bed rail and a DIN rail. M5x30 BHCS |
+| `plug_panel_iec_switch_1mm_x1.stl` | 1 | Thunderbird panel plus the stock Voron `power_inlet_IECGS_1mm` cutout | For the LDO kit's combined socket, switch and fuse. Replaces the filtered-inlet panel, which that part doesn't fit. Keeps the network jack opening |
+| `bottom_cover_post_x6.stl` | 6 | custom, `../electronics-bay/bottom-cover-post.step` | Holds the bottom cover. The foot goes under the skirt flange on an existing M3 skirt screw, which has to be 5 mm longer (M3x20 suggested, check at assembly). M3 heat-set insert in the bottom end. Prints on its side |
+| `wago_221-415_din_mount_x1.stl` | 1 | stock R2 WAGO mount with a flat back | Screws onto the kit's 4th DIN clip with 2 M2x10 self-tapping screws, before the WAGOs go in. The stock mount needs a frame face that the DoomCube deck covers |
+
+DoomCube moves the low-voltage electronics to the top and keeps high voltage at the bottom (DoomCube README). **Thunderbird won't follow that** (decision 2026-12-23): the top is kept free for the toolchanger umbilicals and a tophat that extends upward, so the electronics bay is a custom layout, likely all in the bottom bay. Everything goes underneath, closed by a bottom cover (2026-12-24). The layout is in `../electronics-bay/electronics-bay-layout.svg`; cover and components are modeled in Thunderbird. The Raspberry Pi mounts on the Leviathan (LDO), so it needs no bracket.
+
+## 09-thunderbird-leaf-skirts: ABS, cosmetic (2026-11-10)
 
 The Leaf skirt set from `Project Thunderbird` (cannabis lattice, sized for Vorlong). Exported 2026-11-10 from the visible Leaf set, 69 bodies + the power inlet section, then grouped by comparing the meshes, so each file is one distinct shape and the `_x` count is how many the printer needs. Every file is watertight.
 
@@ -82,7 +174,7 @@ Each skirt piece is three prints: the **main** (leaf lattice face), the **accent
 | `leaf_center_146_main_bottom_x1.stl` | 1 | front, bottom |
 | `leaf_center_246_main_top_x2.stl` | 2 | left and right sides, top |
 | `leaf_center_246_main_bottom_x2.stl` | 2 | left and right sides, bottom |
-| `power_inlet_skirt_section_x1.stl` | 1 | rear, bottom center (no accent or panel; the filtered mains keystone is a bought part) |
+| `power_inlet_skirt_section_x1.stl` | 1 | rear, bottom center (no accent or panel; its inlet panel is `08-electronics-bay/plug_panel_iec_switch_1mm_x1.stl`) |
 | `[a]_end_accent_A_x8.stl` | 8 | accent strip, left ends |
 | `[a]_end_accent_B_mirror_x8.stl` | 8 | accent strip, right ends |
 | `[a]_center_146_accent_x3.stl` | 3 | |
@@ -91,13 +183,13 @@ Each skirt piece is three prints: the **main** (leaf lattice face), the **accent
 | `center_146_backing_panel_x3.stl` | 3 | |
 | `center_246_backing_panel_x4.stl` | 4 | |
 
-Totals: 24 mains (incl. power inlet), 23 accents, 23 panels. Print one leaf main as a test first (cannabis-skirt README): ribs are 2.2 mm and the serrations 0.7 mm deep, so check them on the nozzle you plan to use. The Blank skirt set in Thunderbird is not exported.
+Totals: 24 mains (incl. power inlet), 23 accents, 23 panels. Print the mains **face down** (rotate about 80 degrees so the lattice face is on the bed): standing on the flange as exported, the downward leaf tips start in mid-air and Bambu Studio warns about floating regions. Print one leaf main as a test first (cannabis-skirt README): ribs are 2.2 mm and the serrations 0.7 mm deep, so check them on the nozzle you plan to use. The Blank skirt set in Thunderbird is not exported.
 
 Fusion source: `Skirts/Leaf Skirts` and `Skirts/Unique Skirt Sections/Power Inlet Section`. Export and grouping scripts were one-off (session 2026-11-10); to redo, export each visible body with `exportManager.createSTLExportOptions` (mm, high refinement).
 
 ---
 
-## 10-door — ASA
+## 10-door: ABS
 
 | File | Qty | Source |
 |---|---|---|
@@ -107,16 +199,16 @@ The hinges in Thunderbird are Misumi HHPSN5 metal hinges (bought, not printed); 
 
 ---
 
-## Deliberately NOT staged (open items, not blockers)
+## Open items (not staged)
 
-| Item | Why excluded |
-|---|---|
-| Thunderbird gantries (Afterburner, Mantis, Stock Doom) | Not compatible: the build uses the LDO Monolith CNC gantry |
-| Thunderbird Z idlers (Doom Smildler v3) | BZI metal idlers used instead |
-| Thunderbird Z endstop housing | Beacon homes Z |
-| 12864 display and HourMeter skirt sections | Hidden in Thunderbird, not part of the current skirt layout |
-| Blank skirt set (Thunderbird) | Leaf set chosen and staged in `09-thunderbird-leaf-skirts/`; Hexagon, Bruag and Slotted were removed from Thunderbird 2026-10-18 |
-| DoomCube printed door hinges ×6, latches ×2 | Style/source (printed vs. Misumi HHPSN5-SET metal hinges) deferred — see frame-spec-doomcube.md |
-| "Z-idler spacer / LDO_V2_FT_spacer" (named in stage-01 CONTEXT.md) | No matching STL found anywhere in the project. BFI/BZI V2.4 metal idlers (free add-on, decisions.md 2026-05-29) likely supersede whatever this was — confirm during Z-idler assembly before sourcing a print for it |
-| Stock Front_Idler / Z_Idler printed parts | Superseded by BFI/BZI V2.4 metal idlers included in the kit |
-| Beacon mount for Stealthburner | Stage 2 item, not Stage 1 — still needs sourcing from Printables |
+| Item | Status |
+| --- | --- |
+| Nevermore Micro V5 Duo | Under the bed between the bed extrusions; the V2 plenum is 130 mm wide, which matches Thunderbird's 130 mm gap. Needs a 5015 fan (not in the kit) and carbon. Read LDO's guide (`ldomotion.com/guides/nevermore-v5-duo---v24`) before printing. See `01-reference/documentation/nevermore-options.md` |
+| Cable routing | **Umbilical** (decision 2026-12-23), for the future multi-tool setup. No drag chains: the LDO kit chains are spares. Toolhead umbilical parts come with the toolhead work (Stage 2); the A/B motors and endstops on the Monolith gantry still need a route (Monolith cable clips in `07` are one option) |
+| Electronics bay | Modeled in Thunderbird 2026-12-24. Still to do: airflow (fans, slots in the skirts or cover), earth connection for the bottom cover |
+| Bottom cover for the bay | Not in the model or the panel cut list. The kit's 469 x 469 mm bottom panel is 100 mm short in Y |
+| Stealthburner X carriage for the Monolith belt clamp, Beacon mount | Stage 2 (questions.md) |
+| Door hinges | Misumi HHPSN5 metal hinges (bought); the hinge-side door frame edge in `03` has the recess |
+| 12864 display and hour meter skirt sections | Hidden in Thunderbird, not part of the current skirt layout |
+
+Retired and replaced parts: `../retired/README.md`.

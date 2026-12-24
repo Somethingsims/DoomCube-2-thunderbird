@@ -23,6 +23,7 @@
 - **Inputs:** Frame specs (frame-spec-vorlong.md, frame-spec-doomcube.md), LDO Monolith gantry kit + manual (`01-reference/documentation/ldo-monolith-gantry-v2-batch-2-plus.pdf`), Carbonara CF X-beam, 9mm belts
 - **Outputs:** Complete assembled frame and gantry; kit AB motors responding in 2WD; QGL working; 350mm XYZ travel confirmed
 - **Acceptance criteria:** AB motors move; QGL completes without error; full 350mm XYZ travel verified
+- **Printed parts:** black ABS throughout, accents included. Accent colours are reprinted at a rebuild after functional testing (decisions.md 2026-12-21)
 - **Note:** Vorlong 500mm Y rails installed from day one (correct for both 2WD and AWD Monolith)
 
 ### Stage 2 — Toolhead T0 Install
@@ -39,7 +40,9 @@
 
 ---
 
-## Part 2 — StealthChanger Expansion (Stage 4)
+## Part 2 — Toolchanger Expansion (Stage 4)
+
+> **System reopened 2026-12-21** (decisions.md). The goals and deliverables below are the StealthChanger version and will be rewritten once a system is chosen.
 
 ### Part 2 Goals
 
