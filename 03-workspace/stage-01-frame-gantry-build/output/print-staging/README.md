@@ -156,7 +156,7 @@ Stock R2 electronics bay parts the LDO kit doesn't already supply. The kit's pri
 | `bottom_cover_post_x6.stl` | 6 | custom, `../electronics-bay/bottom-cover-post.step` | Holds the bottom cover. The foot goes under the skirt flange on an existing M3 skirt screw, which has to be 5 mm longer (M3x20 suggested, check at assembly). M3 heat-set insert in the bottom end. Prints on its side |
 | `wago_221-415_din_mount_x1.stl` | 1 | stock R2 WAGO mount with a flat back | Screws onto the kit's 4th DIN clip with 2 M2x10 self-tapping screws, before the WAGOs go in. The stock mount needs a frame face that the DoomCube deck covers |
 
-DoomCube moves the low-voltage electronics to the top and keeps high voltage at the bottom (DoomCube README). **Thunderbird won't follow that** (decision 2026-12-23): the top is kept free for the toolchanger umbilicals and a tophat that extends upward, so the electronics bay is a custom layout, likely all in the bottom bay. Everything goes underneath, closed by a bottom cover (2026-12-24). The layout is in `../electronics-bay/electronics-bay-layout.svg`; cover and components are modeled in Thunderbird. The Raspberry Pi mounts on the Leviathan (LDO), so it needs no bracket.
+DoomCube moves the low-voltage electronics to the top and keeps high voltage at the bottom (DoomCube README). **Thunderbird won't follow that** (decision 2026-12-23): the top is kept free for the toolchanger umbilicals and a tophat that extends upward, so the electronics bay is a custom layout. Everything goes underneath, closed by a bottom cover (2026-12-24). The layout is in `../electronics-bay/electronics-bay-layout.svg`; cover and components are modeled in Thunderbird. The Raspberry Pi mounts on the Leviathan (LDO), so it needs no bracket.
 
 ## 09-thunderbird-leaf-skirts: ABS, cosmetic (2026-11-10)
 
@@ -206,7 +206,7 @@ The hinges in Thunderbird are Misumi HHPSN5 metal hinges (bought, not printed); 
 | Nevermore Micro V5 Duo | Under the bed between the bed extrusions; the V2 plenum is 130 mm wide, which matches Thunderbird's 130 mm gap. Needs a 5015 fan (not in the kit) and carbon. Read LDO's guide (`ldomotion.com/guides/nevermore-v5-duo---v24`) before printing. See `01-reference/documentation/nevermore-options.md` |
 | Cable routing | **Umbilical** (decision 2026-12-23), for the future multi-tool setup. No drag chains: the LDO kit chains are spares. Toolhead umbilical parts come with the toolhead work (Stage 2); the A/B motors and endstops on the Monolith gantry still need a route (Monolith cable clips in `07` are one option) |
 | Electronics bay | Modeled in Thunderbird 2026-12-24. Still to do: airflow (fans, slots in the skirts or cover), earth connection for the bottom cover |
-| Bottom cover for the bay | Not in the model or the panel cut list. The kit's 469 x 469 mm bottom panel is 100 mm short in Y |
+| Bottom cover for the bay | Modeled and in the panel cut list (`bottom-cover.dxf`, 2026-12-24), not ordered. The kit's 469 x 469 mm bottom panel is 100 mm short in Y, so it isn't used |
 | Stealthburner X carriage for the Monolith belt clamp, Beacon mount | Stage 2 (questions.md) |
 | Door hinges | Misumi HHPSN5 metal hinges (bought); the hinge-side door frame edge in `03` has the recess |
 | 12864 display and hour meter skirt sections | Hidden in Thunderbird, not part of the current skirt layout |

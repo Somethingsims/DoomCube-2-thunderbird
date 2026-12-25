@@ -77,11 +77,13 @@ DoomCube skirts are at the **base** of the printer. ModularDock mounts at **gant
 
 ## Open Items Before Ordering
 
+> Updated 2026-12-25: only the SendCutSend order is still open. Current panel list: `01-reference/mods/doomcube-2/DXFs-350/README-vorlong-cutlist.md` (13 sheets with the bottom cover).
+
 | Item | Action |
 |------|--------|
-| DXF modifications | DXFs downloaded (`01-reference/mods/doomcube-2/DXFs-350/`). Add 100mm Y to the **horizontal** panels (top/bottom covers, both decks) and the **side** outlines; leave back + doors stock. Quote at SendCutSend. |
+| DXF modifications | **Done.** Files are final; order not submitted |
 | Extrusion choice confirmed | Rounded HFSR5-404020-530 selected (no machining required) |
-| Skirt style | Defer — cosmetic, decide after tuning |
-| Door hardware | Defer — printed hinges or Misumi, cosmetic |
-| Front clearance sizing | Coordinate with frame-spec-vorlong.md — both mods need to be finalized together before ordering |
+| Skirt style | **Resolved:** Thunderbird Leaf skirts |
+| Door hardware | **Resolved:** Misumi HHPSN5 metal hinges plus the DoomCube printed handle |
+| Front clearance sizing | **Resolved:** Vorlong +100 mm; extrusions ordered 2026-08-08 |
 | Panel clip / 4040 groove fastener spec | **Resolved (2026-08-14)** — DoomCube-2 repo has no unique fastener BOM; README defers to standard Voron 2.4 hardware (M3 heat-sets, M3 SHCS) for all panel clips. Fully covered by LDO kit BOM + on-hand inventory (see `01-reference/purchases/tools-consumables-inventory.md`). Only discrete spec in repo: door hinges are Misumi HHPSN5-SET (silver) or HHPBSN5-SET (black), qty 2 each — needed only if skipping printed hinges. |

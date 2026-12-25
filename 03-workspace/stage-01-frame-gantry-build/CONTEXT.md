@@ -18,9 +18,9 @@ None — this is Stage 1. All hardware must be sourced and printed parts ready b
 
 | Item | Source | Notes | Status |
 |------|--------|-------|--------|
-| MGN9H 500mm Y linear rails (×2) | Amazon — uxcell 2-pack | H carriage, 1 block per rail; correct for Vorlong Y extension, 2WD and AWD | ✅ Ordered 2026-08-08 |
-| LDO Monolith CNC Gantry kit | LDO Systems | CNC-milled plates; 2WD/AWD capable | ✅ Ordered 2026-09-11 |
-| Gates GT2 9mm belt | Bundled with gantry | Check length covers both AB belts (questions.md) | ✅ Ordered 2026-09-11 |
+| MGN9H 500mm Y linear rails (×2) | Amazon — uxcell 2-pack | H carriage, 1 block per rail; correct for Vorlong Y extension, 2WD and AWD | ✅ On hand (confirmed 2026-12-25) |
+| LDO Monolith CNC Gantry kit | LDO Systems | CNC-milled plates; 2WD/AWD capable | ✅ On hand (confirmed 2026-12-25) |
+| Gates GT2 9mm belt | Bundled with gantry | Check length covers both AB belts (questions.md) | ✅ On hand (confirmed 2026-12-25) |
 | Carbonara CF X-beam 350mm | — | Replaces the stock X extrusion | ✅ Received 2026-08-08 |
 | Monolith CNC Z Joint Kit (LDO Motors) ×1 | West3D | Used instead of the printed Hybrid_V2_Z_joint a/b (decisions.md 2026-11-10) | ✅ On hand |
 | Monolith CNC Belt Clamp (LDO Motors) ×1 | West3D | Clips onto the MGN12H X carriage, not the Z belts (questions.md) | ✅ On hand |
@@ -57,13 +57,12 @@ Layout reminders that change the print list from stock R2:
 1. Assemble Vorlong frame: 570mm Y extrusions (×6), 550mm gantry crossmembers (×2), per frame-spec-vorlong.md
 2. Install DoomCube-2 vertical extrusions (4× HFSR5-404020-530); fit DoomCube corner blocks and Z mounts
 3. Install the Z drives on top of the top frame extrusions (×4, DoomCube layout), the DoomCube Z idlers at the bottom (×4), build plate, and bed assembly
-4. Install Monolith gantry (CNC-milled kit) and 2WD XY joints per the LDO Monolith manual. Y rails go on the **inside** of the Y extrusions; titanium backers, if used, go on the **outside**, never on top (manual p.12)
+4. Degrease the 500mm MGN9H Y rails (uxcell) and re-lube them with high-temp grease, then install the Monolith gantry (CNC-milled kit) and 2WD XY joints per the LDO Monolith manual. Y rails go on the **inside** of the Y extrusions; titanium backers, if used, go on the **outside**, never on top (manual p.12)
 5. Install stock LDO AB motors (from kit)
 6. Route 9mm belts per 2WD belt path (Gates GT2 EPDM 9mm, bundled with Monolith gantry order)
-7. Install 500mm MGN9H Y rails (uxcell — re-lube with high-temp grease before install)
-8. Wire all Z motors, AB motors, bed, endstops — no toolhead yet
-9. Install DoomCube-2 panels (DXF modified for Vorlong +100mm Y)
-10. Power on; verify AB motors respond, QGL completes, 350mm XY travel confirmed
+7. Wire all Z motors, AB motors, bed, endstops — no toolhead yet
+8. Install DoomCube-2 panels (DXF modified for Vorlong +100mm Y)
+9. Power on; verify AB motors respond, QGL completes, 350mm XY travel confirmed
 
 ## Electronics architecture
 
@@ -94,6 +93,6 @@ None blocking Stage 1.
 | Question | Answer |
 |----------|--------|
 | DoomCube panel DXFs | Modified + validated 2026-06-14. Final set in `01-reference/mods/doomcube-2/DXFs-350/`. SendCutSend-validated. Confirm Body1 ≡ Body2 before submitting. |
-| 9mm belt length | Gates GT2 EPDM 9mm bundled with the Monolith gantry order, 2026-09-11 — used now for Stage 1's 2WD belt path. |
+| 9mm belt length | About 4.25 m needed for the two A/B belts and 4.75 m for the four Z belts, spare included (model, 2026-12-24). The kit's 6 m covers Z. Measure the bundled Gates belt before cutting: it has to be at least 4.25 m (questions.md). |
 | dderg XY-joint mod source | Deferred to Stage 4 (AWD-specific). Source: Monolith UserMods repo (UserMods/dderg). Joints mount upside-down; −2mm front Y travel. |
 | Fysetc CNC Shuttle | Deferred to Stage 4. StealthChanger-specific: don't buy until the toolchanger is chosen (decisions.md 2026-12-21). |

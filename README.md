@@ -34,7 +34,7 @@ Status: printing frame parts. The printer isn't assembled yet, so nothing here h
 | You want | Look in |
 | --- | --- |
 | STLs to print, with quantities and settings | `03-workspace/stage-01-frame-gantry-build/output/print-staging/` (start with its README) |
-| Panel DXFs for the Vorlong depth (12 sheets, double-skinned) | `01-reference/mods/doomcube-2/DXFs-350/` |
+| Panel DXFs for the Vorlong depth (12 double-skinned sheets plus a single bottom cover) | `01-reference/mods/doomcube-2/DXFs-350/` |
 | Leaf skirt lattice scripts and previews | `03-workspace/stage-01-frame-gantry-build/output/cannabis-skirt/` |
 | Frame specs and extrusion BOM | `03-workspace/stage-01-frame-gantry-build/input/` |
 | Build log | `03-workspace/stage-01-frame-gantry-build/output/build-log.md` |

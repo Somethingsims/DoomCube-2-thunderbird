@@ -25,17 +25,17 @@
 
 | Item | Status | Notes |
 |------|--------|-------|
-| Vorlong extrusions | Ordered 2026-08-08, ships 08/12/2026 | Misumi, Elk Grove IL; HFSB5-2020-570-TPW-SC ×6, HFSB5-2020-550-SC ×2. See `input/frame-spec-vorlong.md` |
-| DoomCube-2 vertical extrusions | Ordered 2026-08-08, ships 08/12/2026 | Misumi, Elk Grove IL; HFSR5-404020-530-SC ×4 — Clear Anodize (only finish Misumi offers for this profile); will be painted black post-delivery. See `input/frame-spec-doomcube.md` |
-| 500mm MGN9H Y rails | Ordered 2026-08-08 | uxcell 2-pack via Amazon; H carriage, one block per rail confirmed |
-| Custom panels | DXFs ready / quote pending submission | Confirm final order before cutting |
+| Vorlong extrusions | On hand (confirmed 2026-12-25) | Misumi, Elk Grove IL; HFSB5-2020-570-TPW-SC ×6, HFSB5-2020-550-SC ×2. See `input/frame-spec-vorlong.md` |
+| DoomCube-2 vertical extrusions | On hand (confirmed 2026-12-25) | Misumi, Elk Grove IL; HFSR5-404020-530-SC ×4 — Clear Anodize (only finish Misumi offers for this profile); will be painted black post-delivery. See `input/frame-spec-doomcube.md` |
+| 500mm MGN9H Y rails | On hand (confirmed 2026-12-25) | uxcell 2-pack via Amazon; H carriage, one block per rail confirmed |
+| Custom panels | DXFs ready / order waits on the user's choice of materials | Confirm final order before cutting |
 
 ### Stage 1 Gantry Hardware
 
 | Item | Status | Notes |
 |------|--------|-------|
-| LDO Monolith CNC Gantry kit (CNC-milled, 2WD/AWD capable) | Ordered 2026-09-11 | LDO Systems. Building in 2WD for Stage 1. See decisions.md 2026-09-11. |
-| Gates GT2 EPDM 9mm belt | Ordered 2026-09-11 | Bundled with gantry order |
+| LDO Monolith CNC Gantry kit (CNC-milled, 2WD/AWD capable) | On hand (confirmed 2026-12-25) | LDO Systems. Building in 2WD for Stage 1. See decisions.md 2026-09-11. |
+| Gates GT2 EPDM 9mm belt | On hand (confirmed 2026-12-25) | Bundled with gantry order |
 | Carbonara Carbon Fiber X-Beam (350mm, Purple) | Received 2026-08-08 | Installs on Monolith gantry now (previously open, resolved — questions.md #18) |
 | Monolith CNC Z Joint Kit by LDO Motors (×1) | On hand | West3D. Used instead of the printed Hybrid_V2_Z_joint a/b (decisions.md 2026-11-10) |
 | Monolith CNC Belt Clamp by LDO Motors (×1) | On hand | West3D. Goes on the X carriage (questions.md) |
