@@ -36,7 +36,7 @@ The list, quantities, sources and status are in `output/print-staging/README.md`
 Printer: **Bambu P2S**. All parts black ABS. Structural: 0.4 mm nozzle, 8 walls, 8 top/bottom, 45% infill. Cosmetic: 0.8 mm HF, 4 walls, 4 top/bottom, 15% infill.
 
 Layout reminders that change the print list from stock R2:
-- DoomCube mounts the Z drives on **top** of the frame, so the Z idlers sit at the bottom and are DoomCube's printed ones (`print-staging/04-z-idlers`), not the BZI metal idlers.
+- DoomCube mounts the Z drives on **top** of the frame, so the Z idlers sit at the bottom and are DoomCube's printed ones (`print-staging/01-frame-and-gantry`), not the BZI metal idlers.
 - The Monolith FT rear mounts need 2 printed `LDO_V2_FT_spacer` in 2WD too (LDO BOM).
 - DoomCube's panel frame holds the deck panels; the stock deck supports aren't used.
 

@@ -11,7 +11,7 @@ A finished, working Voron 2.4 R2 350mm printer with the selected upgrade stack i
 ## Current status
 
 Printing frame parts; frame not assembled yet
-Last updated: 2026-12-25 (frame and gantry hardware all on hand; print projects ready, not printed yet)
+Last updated: 2026-12-28 (frame and gantry hardware all on hand; print projects ready, not printed yet)
 
 Current plan:
 - Print everything in black ABS, accent parts included. Accent and other colours are reprinted at a rebuild after functional testing. ASA-CF is dropped for now (decisions.md 2026-12-21)
@@ -21,8 +21,9 @@ Current plan:
 - Use Stealthburner for T0 with Rapido 2 Plus UHF PT1000, G2E, Beacon, and Nitehawk SB
 
 Next actions:
+- Paint the 4 DoomCube verticals (`HFSR5-404020-530`, clear anodized) black before assembling the frame
 - Dry-fit the 8 ABS corner blocks with the base accents and lower caps (all corner parts printed, upper caps too). Waiting on the workspace being set up
-- Z drives: all printed (DoomCube mains and retainers, stock R2 motor mounts and tensioners). DoomCube mounts them on **top** of the frame, so the Z idlers go at the bottom: print the DoomCube Z idlers (`print-staging/04-z-idlers/`); the BZI and BFI metal idlers aren't used (decisions.md 2026-12-23). Check one assembled corner against the milled Monolith Z joint
+- Z drives: all printed (DoomCube mains and retainers, stock R2 motor mounts and tensioners). DoomCube mounts them on **top** of the frame, so the Z idlers go at the bottom: print the DoomCube Z idlers (`print-staging/01-frame-and-gantry/`); the BZI and BFI metal idlers aren't used (decisions.md 2026-12-23). Check one assembled corner against the milled Monolith Z joint
 - Before Stage 2: print a Stealthburner X carriage for MGN12H that clears the Monolith belt clamp. No ready-made STL found yet; adapting one in CAD is the fallback (questions.md). Hold off on a CNC shuttle
 - Bambu Studio projects for the next prints are in `03-workspace/stage-01-frame-gantry-build/output/print-staging/print-projects/`; start with `01-frame-and-gantry`
 - Print next, before frame and gantry assembly: DoomCube Z idlers, Monolith FT spacers x2 and X/Y endstop housings (KW10 switches), Monolith 9 mm pulley helper. Then electronics bay parts, Z belt covers, panel frame, door handle, one leaf main as a test, then the leaf skirts. Master list: `03-workspace/stage-01-frame-gantry-build/output/print-staging/README.md`; retired parts in `output/retired/`

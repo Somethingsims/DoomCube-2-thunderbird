@@ -65,14 +65,14 @@
 - [x] DoomCube corners: blocks, base accents x8, lower caps x4, upper caps x4 (ABS; dry-fit pending)
 - [x] Z drives: DoomCube mains and retainers, stock R2 motor mounts x4 and belt tensioners x4 (ABS)
 - [x] Build tools: squaring jig x4, Z locks x3, tension meter, stock pulley jig (ABS)
-- [ ] DoomCube Z idlers (`print-staging/04-z-idlers`), before frame assembly
-- [ ] Monolith FT spacers x2 and X/Y endstop housings (`print-staging/07-monolith`), before gantry install
-- [ ] Monolith 9 mm pulley alignment helper (`print-staging/00-build-tools`)
-- [ ] Electronics bay: PSU brackets x2, deck spacers x4, WAGO DIN mount, power inlet panel, bottom cover posts x6 (`print-staging/08-electronics-bay`)
-- [ ] DoomCube Z belt covers (`print-staging/06-z-belt-covers`)
-- [ ] DoomCube panel frame (`print-staging/03-doomcube-panel-frame`)
-- [ ] Door handle (`print-staging/10-door`)
-- [ ] Thunderbird Leaf skirts (`print-staging/09-thunderbird-leaf-skirts`; test one leaf main first)
+- [ ] DoomCube Z idlers (`print-staging/01-frame-and-gantry`), before frame assembly
+- [ ] Monolith FT spacers x2 and X/Y endstop housings (`print-staging/01-frame-and-gantry`), before gantry install
+- [ ] Monolith 9 mm pulley alignment helper (`print-staging/01-frame-and-gantry`)
+- [ ] Electronics bay: PSU brackets x2, deck spacers x4, WAGO DIN mount, power inlet panel, bottom cover posts x6 (`print-staging/02-electronics-bay`)
+- [ ] DoomCube Z belt covers (`print-staging/03-belt-covers-and-door-handle`)
+- [ ] DoomCube panel frame (`print-staging/05-panel-skirt-flanges-0.8`, `06-panel-inner-frames-0.8`, `07-door-frame-0.8`)
+- [ ] Door handle (`print-staging/03-belt-covers-and-door-handle`)
+- [ ] Thunderbird Leaf skirts (`print-staging/08-leaf-skirts`; print `04-leaf-skirt-test` first)
 
 ### Keep out of this stage
 

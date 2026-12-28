@@ -163,10 +163,10 @@ Since the kit hasn't been assembled yet, build the extended frame from the start
 2. Substitute 570mm extrusions for the 6 frame A positions when building top and bottom frame rectangles.
 3. Substitute 550mm extrusions for the 2 gantry crossmember positions during gantry assembly.
 4. Install 500mm MGN9H Y rails during gantry assembly.
-5. Print Vorlong skirt STLs in ABS/ASA before assembly — they replace stock front/rear bottom skirts.
+5. Skirts: use the Thunderbird Leaf skirts (`output/print-staging/08-leaf-skirts/`). The Vorlong skirts are retired because they don't fit the DoomCube corners.
 6. Order custom panels after DoomCube DXF modifications are done — use Vorlong DXF files as starting point, then apply DoomCube panel groove adjustments.
 
-**Squareness check:** Frame is now rectangular (470mm × 570mm in XY). Top face diagonal = √(470² + 570²) = **737mm** — both diagonals must match.
+**Squareness check:** Frame is now rectangular (470mm × 570mm in XY). Top face diagonal = √(470² + 570²) = **738.8mm** — both diagonals must match.
 
 ---
 
@@ -177,5 +177,5 @@ Since the kit hasn't been assembled yet, build the extended frame from the start
 | **Dock Y depth** | ✅ Resolved — StealthChanger reference config (`Toolhead_T0.cfg`) confirms tools park at Y=−71mm. +100mm provides ~29mm margin beyond the 71mm gantry travel requirement, covering front extrusion width and dock body depth. |
 | Front clearance sizing | ✅ Resolved — +100mm is appropriately sized, not over-compensating. Confirmed via Y=−71mm reference config analysis above. |
 | Belt surplus check | 9mm belts now (Monolith). Need ~2200mm per AB belt; measure the bundled 9mm belt + kit 9mm belt before assembly. Tracked in questions.md. |
-| Vorlong STLs | Download 4 skirt STLs from DraftShift/StealthChanger UserMods before frame assembly |
+| Vorlong STLs | ✅ Not needed: the Thunderbird Leaf skirts replace the Vorlong skirts |
 | ModularDock frame height | "Standard frame" vs "short frame" is about **tool height compatibility**, not Vorlong. Stealthburner/XOL require standard frame. Confirm correct variant when ordering ModularDock parts. |

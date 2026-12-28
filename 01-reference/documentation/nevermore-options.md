@@ -6,7 +6,7 @@ Research 2026-12-23. Sources: the Nevermore GitHub repos (`nevermore3d/Nevermore
 
 - The kit builds a **Nevermore Micro V5 Duo** (printed part guide Rev D: "Print the version which uses 3x6 magnets"). The kit has the hardware but **no fan** for it, and no carbon.
 - The LDO build FAQ replaces manual pages 250-253 and 256 (the stock exhaust) with LDO's guide at `ldomotion.com/guides/nevermore-v5-duo---v24`. Not read yet: the fetch tool could not reach that domain. Read it before printing.
-- Wiring guide Rev D: the pre-wired "Filter Fan" goes to **FAN3 (PF9)** on the Octopus. Check whether that's the Nevermore fan or a separate one.
+- Wiring guide Rev D: the pre-wired "Filter Fan" goes to **FAN3 (PF9)**. LDO's Leviathan config (`MotorDynamicsLab/LDOVoron2`, `Firmware/leviathan-printer-rev-d.cfg`, checked 2026-12-28) uses the same port on the Leviathan: `[heater_fan exhaust_fan]`, `pin: PF9`. That file is headed Leviathan V1.1 and ours is V1.2, so check the FAN3 label on the board. Still open: whether this lead is the Nevermore fan or a separate one. The Leviathan fan ports are 5 V or 24 V selectable; match the fan before plugging it in.
 - LDO also ships `exhaust_cover.stl` to blank the stock exhaust opening. DoomCube's rear panel has no exhaust cutout, so we don't need it.
 
 ## Nevermore Micro V5 Duo (recommended for now)
