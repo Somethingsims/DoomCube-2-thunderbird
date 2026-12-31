@@ -8,7 +8,7 @@ Assemble the Voron 2.4 R2 350mm on the Vorlong +100mm Y + DoomCube-2 frame using
 
 [ ] Not started  [x] In progress  [ ] Complete
 
-Printing: everything in black ABS (decisions.md 2026-12-21). Done: jobs 01 to 03, corner blocks, base accents, lower and upper caps, build tools and the Z drive parts, except the 4 redesigned Z drive mains (next). The top deck frames and top leaf skirts are on hold (`/02-planning/top-section-plan.md`). The master parts list with status is `output/print-staging/README.md`.
+Printing: everything in black ABS (decisions.md 2026-12-21). Done: jobs 01 to 03, corner blocks, base accents, lower and upper caps, build tools and the Z drive parts, including the 4 redesigned Z drive mains. The top deck frames and top leaf skirts are on hold (`/02-planning/top-section-plan.md`). The master parts list with status is `output/print-staging/README.md`.
 
 ## Prerequisite
 

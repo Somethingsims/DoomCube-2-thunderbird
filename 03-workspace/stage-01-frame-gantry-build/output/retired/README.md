@@ -14,6 +14,8 @@ The build rule (decisions.md 2026-12-23): stock DoomCube-2 350 and stock Voron 2
 | `06-stock-xy-joints/` | LDO Monolith CNC XY joints (kit) | Monolith gantry |
 | `07-deck-supports/deck_support_4mm_x8.stl` (stock R2) | DoomCube deck panel inner frame (`print-staging/06-panel-inner-frames-0.8`) | DoomCube holds both deck panels inside the frame with its own panel frame; the DoomCube CAD has no deck supports (checked 2026-12-23) |
 | `530mm-frame/` (3 side panel flanges, the rear center flange, the side inner frame edge) | The `panel_*`, `back_panel_*` and new `side_panel_center_skirt_flange_246` files in `print-staging/05-panel-skirt-flanges-0.8/` and `06-panel-inner-frames-0.8/` | Two-sheet versions. The back and sides are one sheet each (decisions.md 2026-12-30) |
+| `top-deck-frame/` (4 files, 12 pieces) | The top door and the tray strips in Thunderbird | The old top deck was deleted from the design (2026-12-31) |
+| `top-leaf-skirts/` (4 files, 12 pieces) | The same mains with trimmed lips and mitered corners in Thunderbird, not exported yet | The top section redesign changed their shape (2026-12-31) |
 | `first-plate-abs-round1.md` | — | Notes from the September ABS fit-check plate |
 
 Not in this folder, but also not printed for this build:

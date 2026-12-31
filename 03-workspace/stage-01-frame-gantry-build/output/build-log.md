@@ -27,6 +27,7 @@
 |------|--------|-------|
 | Vorlong extrusions | On hand (confirmed 2026-12-25) | Misumi, Elk Grove IL; HFSB5-2020-570-TPW-SC ×6, HFSB5-2020-550-SC ×2. See `input/frame-spec-vorlong.md` |
 | 580 mm uprights | **To order** | Misumi: HFSR5-404020-580 ×4 (clear anodize, to be painted black) and `HFSB5-2020-580-AP10-BP100-CP290-DP480-EP570` ×4, access holes drilled by Misumi. See `input/frame-spec-doomcube.md` |
+| Front door extrusions | **To order** | Misumi: `HFSB5-2020-578-LCP-RCP` ×2 and `HFSB5-2020-428-TPW` ×2. Not in the June cart or the LDO kit. See `input/frame-spec-doomcube.md` |
 | 530 mm DoomCube-2 verticals | On hand, not used | HFSR5-404020-530-SC ×4, replaced by the 580 mm ones (decisions.md 2026-12-30) |
 | 500mm MGN9H Y rails | On hand (confirmed 2026-12-25) | uxcell 2-pack via Amazon; H carriage, one block per rail confirmed |
 | Custom panels | DXFs ready / order waits on the user's choice of materials | Confirm final order before cutting |
@@ -72,8 +73,8 @@
 - [x] Monolith 9 mm pulley alignment helper (`print-staging/01-frame-and-gantry`)
 - [x] Electronics bay: PSU brackets x2, deck spacers x4, WAGO DIN mount, power inlet panel, bottom cover posts x6 (`print-staging/02-electronics-bay`)
 - [x] DoomCube Z belt covers (`print-staging/03-belt-covers-and-door-handle`)
-- [ ] Redesigned Z drive mains x4 (`print-staging/01-frame-and-gantry`)
-- [ ] DoomCube panel frame, without the top deck pieces for now (`print-staging/05-panel-skirt-flanges-0.8`, `06-panel-inner-frames-0.8`, `07-door-frame-0.8`)
+- [x] Redesigned Z drive mains x4 (`print-staging/01-frame-and-gantry`)
+- [ ] DoomCube panel frame, bottom flanges only for now (`print-staging/05-panel-skirt-flanges-0.8`, `06-panel-inner-frames-0.8`, `07-door-frame-0.8`)
 - [x] Door handle (`print-staging/03-belt-covers-and-door-handle`)
 - [ ] Thunderbird Leaf skirts (`print-staging/08-leaf-skirts`; print `04-leaf-skirt-test` first; top pieces on hold)
 
@@ -93,7 +94,7 @@
 - [ ] Assemble frame with Vorlong 570mm Y extrusions and 550mm gantry crossmembers
 - [ ] Bolt each 2020 upright into its rounded vertical, then install them with the DoomCube corner blocks
 - [ ] Verify squareness
-- [ ] Print the 4 redesigned Z drive mains (`print-staging/01-frame-and-gantry/z_drive_main_a/b_bottom_x2.stl`), then install the Z drives upside down under the bottom frame extrusions
+- [ ] Install the Z drives, with the 4 redesigned mains (`print-staging/01-frame-and-gantry/z_drive_main_a/b_bottom_x2.stl`, printed), upside down under the bottom frame extrusions
 - [ ] Install the DoomCube Z idlers at the top corners (stock R2 Z idler hardware)
 - [ ] Install MGN9H 500mm Y rails on the inside of the Y extrusions (Monolith layout, manual p.12); backers on the outside
 

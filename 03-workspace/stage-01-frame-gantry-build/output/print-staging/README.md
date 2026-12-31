@@ -6,36 +6,34 @@
 
 Printer: **Bambu P2S**. **Material: black ABS for every part**, `[a]` parts included (decisions.md 2026-12-21). `[a]` marks parts the mods print in an accent colour; those get reprinted in colour at the rebuild after functional testing.
 
-> **On hold until the top section is settled** (`02-planning/top-section-plan.md`): the 12 `[a]_top_deck_*` pieces in `06` and the top leaf skirts in `08` (`leaf_*_main_top_*`). Project `06` was sliced with all 42 pieces, so take the top deck ones off the plates before printing. The `04` test piece is a top skirt: print it only to check the ribs, since its shape may change.
+> **Not exported until the top section is approved** (`02-planning/top-section-plan.md`): the new top flanges, the top door frame and the 12 top leaf skirt mains. The old top deck frame (12 pieces) is no longer in the design; its STLs are in `../retired/top-deck-frame/`.
 
 ## Status at a glance
 
-**Folders, Bambu Studio projects and the checklist sections share the same numbers** (since 2026-12-28).
+**Folders and the checklist sections share the same numbers** (since 2026-12-28).
 
 | Folder | What | Status |
 | --- | --- | --- |
 | `00-done` | build tools, corners, Z drives, unused Hybrid Z joints ("Done" in the checklist) | **Printed.** Corner dry-fit pending |
-| `01-frame-and-gantry` | DoomCube Z idlers, Monolith FT spacers, X/Y endstop housings, 9 mm pulley helper | **Printed, except the 4 redesigned Z drive mains: print those next** |
+| `01-frame-and-gantry` | DoomCube Z idlers, Monolith FT spacers, X/Y endstop housings, 9 mm pulley helper | **Printed**, including the 4 redesigned Z drive mains |
 | `02-electronics-bay` | PSU brackets, bottom cover posts, deck spacers, WAGO DIN mount, power inlet panel | **Printed** |
 | `03-belt-covers-and-door-handle` | covers for the belt notches in the bottom deck, door handle | **Printed** |
 | `04-leaf-skirt-test` | one leaf main as a test | To print, before `08` |
-| `05-panel-skirt-flanges-0.8` | panel frame skirt flanges | To print |
-| `06-panel-inner-frames-0.8` | panel frame inner rails | To print, except the top deck pieces (on hold) |
+| `05-panel-skirt-flanges-0.8` | panel frame skirt flanges, bottom only | To print |
+| `06-panel-inner-frames-0.8` | panel frame inner rails | To print |
 | `07-door-frame-0.8` | door panel frame | To print |
-| `08-leaf-skirts` | Leaf skirts | To print last, not sliced yet. Top pieces on hold |
+| `08-leaf-skirts` | Leaf skirts | To print last. Top mains on hold |
 | `optional-cable-clips` | Monolith cable clips | Optional, not counted in the checklist |
 
-**Ready-to-open Bambu Studio projects** are in `print-projects/` (made 2026-12-24; 05, 06 and 07 rebuilt 2026-12-30 for the 580 mm frame and the single-sheet back, sides and bottom deck; sliced without warnings). Generic ABS, textured PEI, 5 mm brim, High Flow nozzle.
+**No sliced projects are kept here (user, 2026-12-31).** The user slices. Parts still to print are STEP files, exported from Thunderbird and already laid on their best side. Parts already printed keep their STLs. Suggested settings, all for a High Flow nozzle with a 5 mm brim on textured PEI:
 
-| Project | Parts | Nozzle | Settings | Slicer estimate |
-| --- | --- | --- | --- | --- |
-| `01-frame-and-gantry` | Z idlers, FT spacers x2, X/Y endstop housings, pulley helper (13) | 0.4 | 8 walls, 8/8, 45% | 5.2 h, 131 g |
-| `02-electronics-bay` | PSU brackets x2, bottom cover posts x6, deck spacers x4, WAGO DIN mount, power inlet panel (14) | 0.4 | 8 walls, 8/8, 45% | 5.5 h, 145 g |
-| `03-belt-covers-and-door-handle` | Z belt covers x4, door handle (5) | 0.4 | 4 walls, 4/4, 15% | 2.3 h, 68 g |
-| `04-leaf-skirt-test` | one `leaf_end_main_top_A`, **lattice face down** | 0.4 | 4 walls, 4/4, 15% | 2.3 h, 40 g |
-| `05-panel-skirt-flanges-0.8` | 24 flanges, 4 plates | 0.8 | 0.4 mm layers, 4 walls, 4/4, 15% | 17.0 h, 700 g |
-| `06-panel-inner-frames-0.8` | 42 inner frame rails, 3 plates | 0.8 | same | 15.9 h, 639 g |
-| `07-door-frame-0.8` | 12 door frame parts | 0.8 | same | 5.1 h, 204 g |
+| Folder | Parts | Nozzle | Settings |
+| --- | --- | --- | --- |
+| `04-leaf-skirt-test` | 1 | 0.4 | 4 walls, 4/4, 15% |
+| `05-panel-skirt-flanges-0.8` | 12 | 0.8 | 0.4 mm layers, 4 walls, 4/4, 15% |
+| `06-panel-inner-frames-0.8` | 30 | 0.8 | same |
+| `07-door-frame-0.8` | 12 | 0.8 | same |
+| `08-leaf-skirts` | bottom mains, accents and backing panels | set by the `04` test | 4 walls, 4/4, 15% |
 
 Print in number order.
 
@@ -100,7 +98,7 @@ The trimmed Thunderbird exports of the main and retainer are retired (`../retire
 | `z_drive_main_a_bottom_x2.stl` | 2 | **Thunderbird** (2026-12-30): DoomCube main with a 45 degree face that clears the foot by about 1 mm, and the two unused stock baseplate holes filled. Front left and rear right |
 | `z_drive_main_b_bottom_x2.stl` | 2 | same, mirrored. Front right and rear left |
 
-Not in the `01-frame-and-gantry` Bambu Studio project; the user slices. Same settings and orientation as the first mains.
+Same settings and orientation as the first mains.
 
 ### DoomCube Z idlers
 
@@ -161,13 +159,13 @@ Placed in Thunderbird 2026-12-23 (`Z Axis/Z Belt Covers (DoomCube)`), using Doom
 
 | File | Qty | Source |
 |---|---|---|
-| `[a]_door_handle_x1.stl` | 1 | Thunderbird `Panels and Door/350Door/Handle`, identical to the DoomCube repo file |
+| `[a]_door_handle_x1.stl` | 1 | Thunderbird `Panels and Door/Front Door/Front Door Handle`, identical to the DoomCube repo file |
 
 The hinges in Thunderbird are Misumi HHPSN5 metal hinges (bought, not printed); the hinge-side door frame edge in `07-door-frame-0.8` has the matching recess.
 
 ## 04-leaf-skirt-test: ABS, 0.4mm, 4/4/15%
 
-One `leaf_end_main_top_A_x4.stl`, lattice face down. Same file as in `08-leaf-skirts`, which needs 3 more after this one. Check the 2.2 mm ribs before printing `08`.
+One `leaf_end_main_bottom_A_x4.step`, lattice face down. Same file as in `08-leaf-skirts`, which needs 3 more after this one. It was a top piece before; the bottom one is final, so the test print can be used. Check the 2.2 mm ribs before printing `08`.
 
 ## 05, 06 and 07: DoomCube panel frame
 
@@ -175,72 +173,66 @@ Not structural. Panel frame edges and skirt flanges that clip into the extrusion
 
 The rails are 3-piece (end + center + end). Vorlong's +100 mm Y only changes the **center** piece of rails that run front to back: the side panel skirt flanges (246 mm) and the deck inner frame (262 mm). Those now come from Thunderbird; the stock-length centers are still used on the rear panel and across the deck.
 
-Thunderbird STLs are exported from the body's own component frame, so they open at odd angles: lay them flat in the slicer.
+The STEP files open lying flat, in print position. Every one was compared with the STL it replaces (within 0.001 mm).
 
 ### 05-panel-skirt-flanges-0.8: ABS, 0.8mm HF, 0.4 mm layers, 4/4/15%
 
+Bottom flanges only. The top flanges were redesigned (`02-planning/top-section-plan.md`) and get exported once the user approves them.
+
 | File | Qty | Source |
 |---|---|---|
-| `[a]_side_panel_center_skirt_flange_246_x4.stl` | 4 | **Thunderbird**, left/right side panels: one slot, closed on top, hollow and ribbed underneath |
-| `[a]_back_panel_center_skirt_flange_x2.stl` | 2 | **Thunderbird**, back panel: one slot, closed on top, hollow and ribbed underneath |
-| `[a]_panel_side_skirt_flange_A_x6.stl` / `_B_mirror_x6.stl` | 6 + 6 | **Thunderbird**, back, left and right panels: one slot, same hollow shape. Looking at a panel from inside the printer, A goes bottom right and top left, B the other two |
-| `[a]_center_skirt_and_display_door_flange_tb_x2.stl` | 2 | **Thunderbird**. Differs slightly from the repo file (+77 mm³, 3 holes at 3.6 mm) |
-| `[a]_side_skirt_door_flange_x4.stl` | 4 | repo |
+| `[a]_side_panel_center_skirt_flange_246_x2.step` | 2 | **Thunderbird**, left/right side panels: one slot, closed on top, hollow and ribbed underneath |
+| `[a]_back_panel_center_skirt_flange_x1.step` | 1 | **Thunderbird**, back panel: one slot, closed on top, hollow and ribbed underneath |
+| `[a]_panel_side_skirt_flange_A_x3.step` / `_B_mirror_x3.step` | 3 + 3 | **Thunderbird**, back, left and right panels: one slot, same hollow shape. Looking at a panel from inside the printer, A goes bottom right, B bottom left |
+| `[a]_center_skirt_and_display_door_flange_tb_x1.step` | 1 | **Thunderbird**. Differs slightly from the repo file (+77 mm³, 3 holes at 3.6 mm) |
+| `[a]_side_skirt_door_flange_x2.step` | 2 | repo |
 
 ### 06-panel-inner-frames-0.8: ABS, 0.8mm HF, 0.4 mm layers, 4/4/15%
 
 | File | Qty | Source |
 |---|---|---|
-| `[a]_panel_inner_frame_center_212_x6.stl` | 6 | **Thunderbird**, back, left and right panels: 13 mm deep, one slot |
-| `[a]_panel_inner_frame_side_A_x6.stl` / `_B_mirror_x6.stl` | 6 + 6 | **Thunderbird**, back, left and right panels. Looking at a panel from inside the printer, A goes bottom right and top left, B the other two |
-| `[a]_top_deck_inner_frame_center_262_x2.stl` | 2 | **Thunderbird**, top deck, front to back, two slots |
-| `[a]_bottom_deck_inner_frame_center_262_x2.stl` | 2 | **Thunderbird**, bottom deck: one groove, cut off below it except for tabs around the screws |
-| `[a]_top_deck_inner_frame_center_x2.stl` | 2 | repo `side_and_deck` part, top deck front and rear |
-| `[a]_bottom_deck_inner_frame_center_x2.stl` | 2 | **Thunderbird**, bottom deck: one groove, cut off below it except for tabs around the screws |
-| `[a]_top_deck_inner_frame_edge_front_back_x4.stl` | 4 | repo, top deck |
-| `[a]_bottom_deck_inner_frame_edge_front_back_x4.stl` | 4 | **Thunderbird**, bottom deck: one groove, cut off below it except for tabs around the screws |
-| `[a]_top_deck_inner_frame_edge_side_x4.stl` | 4 | repo, top deck |
-| `[a]_bottom_deck_inner_frame_edge_side_x4.stl` | 4 | **Thunderbird**, bottom deck: one groove, cut off below it except for tabs around the screws |
+| `[a]_panel_inner_frame_center_212_x6.step` | 6 | **Thunderbird**, back, left and right panels: 13 mm deep, one slot |
+| `[a]_panel_inner_frame_side_A_x6.step` / `_B_mirror_x6.step` | 6 + 6 | **Thunderbird**, back, left and right panels. Looking at a panel from inside the printer, A goes bottom right and top left, B the other two |
+| `[a]_bottom_deck_inner_frame_center_262_x2.step` | 2 | **Thunderbird**, bottom deck: one groove, cut off below it except for tabs around the screws |
+| `[a]_bottom_deck_inner_frame_center_x2.step` | 2 | **Thunderbird**, bottom deck: one groove, cut off below it except for tabs around the screws |
+| `[a]_bottom_deck_inner_frame_edge_front_back_x4.step` | 4 | **Thunderbird**, bottom deck: one groove, cut off below it except for tabs around the screws |
+| `[a]_bottom_deck_inner_frame_edge_side_x4.step` | 4 | **Thunderbird**, bottom deck: one groove, cut off below it except for tabs around the screws |
 
 
 ### 07-door-frame-0.8: ABS, 0.8mm HF, 0.4 mm layers, 4/4/15%
 
 | File | Qty | Source |
 |---|---|---|
-| `[a]_door_panel_frame_center_x2.stl` | 2 | repo, top and bottom (was x4) |
-| `[a]_door_panel_frame_side_center_199_x2.stl` | 2 | **Thunderbird**, left and right, 580 mm frame |
-| `[a]_door_panel_frame_top_bottom_edge_x4.stl` | 4 | repo |
-| `[a]_door_panel_frame_side_edge_x2.stl` | 2 | repo, handle side (was x4) |
-| `[a]_door_panel_frame_side_edge_hinge_misumi_x2.stl` | 2 | **Thunderbird**, hinge side: has a recess at the Misumi HHPSN5 hinges. If printed hinges are chosen instead, print 4 of the repo side edge and skip this |
+| `[a]_door_panel_frame_center_x2.step` | 2 | repo, top and bottom (was x4) |
+| `[a]_door_panel_frame_side_center_197_x2.step` | 2 | **Thunderbird**, left and right, for the 578 mm door (2026-12-31) |
+| `[a]_door_panel_frame_top_bottom_edge_x4.step` | 4 | repo |
+| `[a]_door_panel_frame_side_edge_x2.step` | 2 | repo, handle side (was x4) |
+| `[a]_door_panel_frame_side_edge_hinge_misumi_x2.step` | 2 | **Thunderbird**, hinge side: has a recess at the Misumi HHPSN5 hinges. If printed hinges are chosen instead, print 4 of the repo side edge and skip this |
 
 ## 08-leaf-skirts: ABS, cosmetic (2026-11-10)
 
-The Leaf skirt set from `Project Thunderbird` (cannabis lattice, sized for Vorlong). Exported 2026-11-10 from the visible Leaf set, 69 bodies + the power inlet section, then grouped by comparing the meshes, so each file is one distinct shape and the `_x` count is how many the printer needs. Every file is watertight.
+The Leaf skirt set from `Project Thunderbird` (cannabis lattice, sized for Vorlong). Exported 2026-11-10 from the visible Leaf set, 69 bodies + the power inlet section, then grouped by comparing the meshes, so each file is one distinct shape and the `_x` count is how many the printer needs. Bottom mains, accents and panels were exported again as STEP on 2026-12-31.
 
 Each skirt piece is three prints: the **main** (leaf lattice face), the **accent** strip and the **backing panel** that shows through the leaves (purple in the CAD). The leaf pattern was laid out to read upright from outside, so top and bottom pieces are different files, and so are the left (A) and mirrored right (B) ends. Don't swap them.
 
 | File | Qty | Where |
 |---|---|---|
-| `leaf_end_main_top_A_x4.stl` | 4 | top row, left end of each side |
-| `leaf_end_main_top_B_mirror_x4.stl` | 4 | top row, right end |
-| `leaf_end_main_bottom_A_x4.stl` | 4 | bottom row, left end |
-| `leaf_end_main_bottom_B_mirror_x4.stl` | 4 | bottom row, right end |
-| `leaf_center_146_main_top_x2.stl` | 2 | front and rear, top |
-| `leaf_center_146_main_bottom_x1.stl` | 1 | front, bottom |
-| `leaf_center_246_main_top_x2.stl` | 2 | left and right sides, top |
-| `leaf_center_246_main_bottom_x2.stl` | 2 | left and right sides, bottom |
-| `power_inlet_skirt_section_x1.stl` | 1 | rear, bottom center (no accent or panel; its inlet panel is `02-electronics-bay/plug_panel_iec_switch_1mm_x1.stl`) |
-| `[a]_end_accent_A_x8.stl` | 8 | accent strip, left ends |
-| `[a]_end_accent_B_mirror_x8.stl` | 8 | accent strip, right ends |
-| `[a]_center_146_accent_x3.stl` | 3 | |
-| `[a]_center_246_accent_x4.stl` | 4 | |
-| `end_backing_panel_x16.stl` | 16 | 3 mm, any end |
-| `center_146_backing_panel_x3.stl` | 3 | |
-| `center_246_backing_panel_x4.stl` | 4 | |
+| `leaf_end_main_bottom_A_x4.step` | 4 | bottom row, left end. 1 of the 4 comes from the `04` test |
+| `leaf_end_main_bottom_B_mirror_x4.step` | 4 | bottom row, right end |
+| `leaf_center_146_main_bottom_x1.step` | 1 | front, bottom |
+| `leaf_center_246_main_bottom_x2.step` | 2 | left and right sides, bottom |
+| `power_inlet_skirt_section_x1.step` | 1 | rear, bottom center (no accent or panel; its inlet panel is `02-electronics-bay/plug_panel_iec_switch_1mm_x1.stl`) |
+| `[a]_end_accent_A_x8.step` | 8 | accent strip, left ends |
+| `[a]_end_accent_B_mirror_x8.step` | 8 | accent strip, right ends |
+| `[a]_center_146_accent_x3.step` | 3 | |
+| `[a]_center_246_accent_x4.step` | 4 | |
+| `end_backing_panel_x16.step` | 16 | 3 mm, any end |
+| `center_146_backing_panel_x3.step` | 3 | |
+| `center_246_backing_panel_x4.step` | 4 | |
 
-Totals: 24 mains (incl. power inlet), 23 accents, 23 panels. Print the mains **face down** (rotate about 80 degrees so the lattice face is on the bed): standing on the flange as exported, the downward leaf tips start in mid-air and Bambu Studio warns about floating regions. Print one leaf main as a test first (cannabis-skirt README): ribs are 2.2 mm and the serrations 0.7 mm deep, so check them on the nozzle you plan to use. The Blank skirt set in Thunderbird is not exported.
+The 12 top mains aren't exported: their lips changed with the top section, and the old STLs are in `../retired/top-leaf-skirts/`. Totals with them: 24 mains (incl. power inlet), 23 accents, 23 panels. The mains lie **lattice face down** in the STEP files; standing on the flange, the leaf tips would start in mid-air. Print one leaf main as a test first (cannabis-skirt README): ribs are 2.2 mm and the serrations 0.7 mm deep, so check them on the nozzle you plan to use. The Blank skirt set in Thunderbird is not exported.
 
-Fusion source: `Skirts/Leaf Skirts` and `Skirts/Unique Skirt Sections/Power Inlet Section`. Export and grouping scripts were one-off (session 2026-11-10); to redo, export each visible body with `exportManager.createSTLExportOptions` (mm, high refinement).
+Fusion source: `Skirts/Leaf Skirts` and `Skirts/Unique Skirt Sections/Power Inlet Section`. Export and grouping scripts were one-off (session 2026-11-10); to redo, copy the body into a scratch document, turn it to its print position and use `exportManager.createSTEPExportOptions`.
 
 ## optional-cable-clips
 

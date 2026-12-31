@@ -33,6 +33,8 @@ Both blocking items are resolved, so extrusions and panels can now be ordered to
 | `HFSB5-2020-550` | 550mm | 2 | gantry Y-rail crossmembers | plain (roll-in T-nut) | Misumi |
 | `HFSR5-404020-580` | 580mm | 4 | DoomCube-2 verticals, **to order** | plain, rounded 404020 | Misumi |
 | `HFSB5-2020-580-AP10-BP100-CP290-DP480-EP570` | 580mm | 4 | 2020 uprights nested in the verticals, **to order** | access holes drilled by Misumi; check positions, faces and size before ordering | Misumi |
+| `HFSB5-2020-578-LCP-RCP` | 578mm | 2 | front door uprights, **to order** | wrench hole near each end (7.35 mm, both directions) for the crossbar screws | Misumi |
+| `HFSB5-2020-428-TPW` | 428mm | 2 | front door crossbars, top and bottom, **to order** | tapped both ends | Misumi |
 | MGN9H 500mm rail | 500mm | 2 | Y linear rails | H carriage | uxcell via Amazon (ordered 2026-08-08) + high-temp re-lube |
 
 **Keep from LDO kit (do not order):** 4× 470mm A (X-direction top/bottom frame), 1× 430mm D, 1× 340mm E. The 4× 530mm B verticals and the 4 rounded 530 mm ones are spares now: 580 mm uprights replace them. Stock 6× 470 Y and 2× 450 gantry → set aside as surplus.

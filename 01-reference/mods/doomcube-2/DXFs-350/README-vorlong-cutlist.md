@@ -21,7 +21,7 @@ repo downloads are in `archive/`. Units = mm.
 | `side-panel.dxf` | 2 | 2 | 557.9 × 577.8 | ACM 3mm | Plain. One sheet per side, in the outer slot. +100 on depth, +50 on height. |
 | `top-panel.dxf` | 2 | 1 | 558 × 458 | ACM 3mm | DeckPanelTop. +100 on depth. 4 corner notches + square notch breaking the back edge (centered). |
 | `deck-panel.dxf` | 1 | 1 | 558 × 458 | ACM 3mm | DeckPanelBottom, one sheet in the upper slot. +100 on depth. 4 corner notches + Ø12 round hole at the back (not touching edge), 84mm from back edge. 4 × Ø17 holes for the electronics bay deck spacers (added 2026-12-24; the rear pair moved 10 mm forward 2026-12-30 to clear the Z motors). Needs an earth connection: it is the ceiling of the mains bay. |
-| `door.dxf` | 2 | 1 | 416 × 527.8 | PC 3mm clear | Plain. +50 on height. Clear so you can see prints. **Single inset front door**, double-skinned (2 sheets). |
+| `door.dxf` | 2 | 1 | 416 × 525.8 | PC 3mm clear | Plain. +48 on height (the door is 578 mm tall, 2 mm less than the frame, for clearance; 2026-12-31). Clear so you can see prints. **Single inset front door**, double-skinned (2 sheets). |
 | `bottom-cover.dxf` | 1 | 1 | 507 × 607 | ACM 3mm | Closes the electronics bay (added 2026-12-24). 17.2 mm corner notches for the feet, 6 × Ø4 holes for M3 screws. Same width as DoomCube's original cover, +100 on depth. No air slots yet. |
 
 Material: **ACM (aluminum composite) 3mm black** for solid panels; **polycarbonate
@@ -44,11 +44,11 @@ corner back to clear the Z belt covers (about 23 x 44 mm).
 
 ## Name mapping (your CAD -> file)
 
-- 350SidePanel (back instance) -> `back-panel.dxf`
-- 350SidePanel (×2 side instances) -> `side-panel.dxf`
-- 350DeckPanelTop -> `top-panel.dxf`
-- 350DeckPanelBottom -> `deck-panel.dxf`
-- 350Door -> `door.dxf`
+- Back Panel -> `back-panel.dxf`
+- Left Panel and Right Panel -> `side-panel.dxf`
+- 350DeckPanelTop (old top deck, deleted from the model 2026-12-31) -> `top-panel.dxf`
+- Bottom Deck -> `deck-panel.dxf`
+- Front Door -> `door.dxf`
 
 ## What changed vs the repo originals
 

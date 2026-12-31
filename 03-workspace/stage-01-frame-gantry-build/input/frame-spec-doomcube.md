@@ -29,6 +29,25 @@ Source: DoomCube-2 README (BOM note) and its photos `404020-1.jpg`, `404020-2.jp
 
 ---
 
+## Front door extrusions
+
+Source: the Project Thunderbird model. Added 2026-12-31. **To order:** they aren't in the Misumi cart from 2026-06-14 or in the LDO frame kit.
+
+| Part | Length | Qty | Where |
+|------|--------|-----|-------|
+| `HFSB5-2020-578-LCP-RCP` | 578 mm | 2 | Left and right sides of the swinging door |
+| `HFSB5-2020-428-TPW` | 428 mm | 2 | Top and bottom of the swinging door, between the uprights |
+
+- Each crossbar end is a blind joint: an M5 screw in the tapped end of the crossbar, with its head in the upright's slot. The hex key goes in through the wrench hole. That is 4 joints. Stock Voron blind joints use M5x16 button heads.
+- The wrench holes are centered 10 mm from each end of the upright, in line with the crossbars. The model had them 35 mm from the ends, left over from the 530 mm frame; fixed 2026-12-31.
+- `LCP` and `RCP` are Misumi's fixed-position crossed wrench holes at the left and right ends. Check the hole position on Misumi's drawing before ordering [the 10 mm is from the model, UNVERIFIED with Misumi].
+- The crossbar part number is built from the 428 mm length in the model. Check it on Misumi's site before ordering [UNVERIFIED].
+- The surplus LDO 470 mm pieces are long enough to cut down for the crossbars, but the cut end would need a new M5 thread. The spare 530 mm uprights are too short for the 578 mm ones.
+- These four pieces are the frame of the swinging front door. Nothing bolts it to the printer except the two Misumi HHPSN5 hinges, which join the left upright to the left rounded post. The handle is on the right upright.
+- The uprights are 578 mm, not 580, so the door has 1 mm of clearance to the flanges above and below, the same as to the posts on each side (user, 2026-12-31).
+
+---
+
 ## Panels — DoomCube + Vorlong Combined
 
 DoomCube's panel system uses the 4040 groove to mount panels — not the standard Voron clip system. Panel dimensions also shift because the 4040 profile is wider than 2020.
@@ -55,7 +74,7 @@ Vorlong extends the **Y axis** (front-to-back depth). A panel only changes if it
 | `side-panel.dxf` | 2 (one per side) | 557.9 × 577.8 | +100 depth | plain, one sheet (2026-12-30) |
 | `top-panel.dxf` (DeckPanelTop) | 2 | 558 × 458 | +100 depth | 4 corner notches + square notch breaking back edge |
 | `deck-panel.dxf` (DeckPanelBottom) | 1 | 558 × 458 | +100 depth | 4 corner notches + Ø12 round hole at back (84mm from edge) |
-| `door.dxf` | 2 | 416 × 527.8 | none (X-Z plane) | plain |
+| `door.dxf` | 2 | 416 × 525.8 | none (X-Z plane) | plain |
 
 > **Panels are double-skinned** — each panel position = 2 stacked sheets in the CAD (`Panels` component has Body1 + Body2), except the back, sides and bottom deck, which are one sheet each since 2026-12-30, hence qty = 8 sheets total. Heights are for the 580 mm uprights (decisions.md 2026-12-30). Good for hot-chamber insulation (Nylon / PA-CF). Material: ACM 3mm black for solid panels, Polycarbonate 3mm clear for the door. SendCutSend validated all files at correct mm + closed paths.
 >
