@@ -93,7 +93,7 @@ Stealthburner is **Standard / 60mm-class** per stealthchanger.com toolhead listi
 
 ### Z-axis — no change
 
-No Z frame change needed. The Tophat (+200mm Z) is a separate future upgrade — no frame modification required.
+Vorlong itself needs no Z frame change. This build uses 580 mm uprights anyway, for the full 350 mm of Z with the Monolith gantry (decisions.md 2026-12-30). The Tophat (+200mm Z) is a separate future upgrade — no frame modification required.
 
 ---
 

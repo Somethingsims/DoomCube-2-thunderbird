@@ -2,6 +2,18 @@
 
 Research 2026-12-23. Sources: the Nevermore GitHub repos (`nevermore3d/Nevermore_Micro`, `nevermore3d/StealthMax`), LDO's Voron 2.4 docs (docs.ldomotors.com: printed part guide Rev D, build FAQ, wiring guide Rev D) and the Thunderbird Fusion model.
 
+## Update 2026-12-29: options compared, not decided
+
+The user may use something other than the kit's Nevermore. A Micro V6 is in the Thunderbird model as a candidate: it fits between the bed rails, in front of the bed heater.
+
+| Option | Filter | Where | For and against |
+| --- | --- | --- | --- |
+| **Nevermore Micro V6** (recommended) | Carbon | Under the bed | Replaces the V5 Duo upstream. Same size, quieter, handles more heat, magnet-held cartridge. Needs 2x 5015 fans and 8x 6x3 mm magnets (the kit has 3x6) |
+| Nevermore Micro V5 Duo | Carbon | Under the bed | The kit has its hardware. Thin lids can warp |
+| SEPARATOR by Thejiral (Printables 590107) | Recirculating | Under the bed | Different design in the same spot. Fit not checked |
+| BentoBox | HEPA and carbon | Anywhere in the chamber | Catches particles too, but restricts airflow more. Needs a mount |
+| Nevermore StealthMax | HEPA and 2 L carbon | Panel | Strongest and biggest. Better left to Stage 4 |
+
 ## What the LDO kit gives us
 
 - The kit builds a **Nevermore Micro V5 Duo** (printed part guide Rev D: "Print the version which uses 3x6 magnets"). The kit has the hardware but **no fan** for it, and no carbon.
@@ -9,7 +21,7 @@ Research 2026-12-23. Sources: the Nevermore GitHub repos (`nevermore3d/Nevermore
 - Wiring guide Rev D: the pre-wired "Filter Fan" goes to **FAN3 (PF9)**. LDO's Leviathan config (`MotorDynamicsLab/LDOVoron2`, `Firmware/leviathan-printer-rev-d.cfg`, checked 2026-12-28) uses the same port on the Leviathan: `[heater_fan exhaust_fan]`, `pin: PF9`. That file is headed Leviathan V1.1 and ours is V1.2, so check the FAN3 label on the board. Still open: whether this lead is the Nevermore fan or a separate one. The Leviathan fan ports are 5 V or 24 V selectable; match the fan before plugging it in.
 - LDO also ships `exhaust_cover.stl` to blank the stock exhaust opening. DoomCube's rear panel has no exhaust cutout, so we don't need it.
 
-## Nevermore Micro V5 Duo (recommended for now)
+## Nevermore Micro V5 Duo (the kit's version)
 
 - Two 5015 blowers, intake on top, exhaust upward. Made for the Voron V2: it sits **under the bed, between the two bed extrusions**, fixed with one M3 into a 2020 T-nut on each side.
 - **Fits Thunderbird as is.** The V2 plenum (`V5_Duo/V2/V2_Duo_Plenum.stl`) is 130.0 mm wide, and Thunderbird's bed extrusions are 130 mm apart (x -65 to +65). The plenum is 20.6 mm tall. The space from the extrusion tops (z -225) to the bed heater (z -220.5) leaves room for the lid, but check the cartridge height against the heater before printing.

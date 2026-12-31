@@ -1,0 +1,70 @@
+# Umbilical, gantry wiring and filament path plan
+
+Planned 2026-12-29. Nothing here is built or tested. Cable lengths come from the Thunderbird model and need a trial with string or spare wire before anything is cut.
+
+## Short version
+
+- Two loops. Loop 1 runs from the toolhead to the middle of the rear gantry extrusion. Loop 2 runs from the gantry to the back of the frame.
+- Everything then goes down the back of the printer, through the bottom deck, into the electronics bay.
+- The top of the printer stays free for toolchanger umbilicals and the tophat. The Z drives moved to the bottom for this on 2026-12-30.
+- The filament tube is separate from the wires, so either can be changed alone.
+
+## Loop 1: toolhead to gantry
+
+| Item | Plan |
+| --- | --- |
+| Carries | Nitehawk SB cable (USB and 24 V) and the Beacon USB cable |
+| Toolhead end | PG7 cable gland on the G2E, using hartk's `G2E_Umbilical` mount (Galileo 2 repo, user mods). Needs a PG7 gland, M3x35 and M3x50 screws |
+| Gantry end | Printed strain relief at the centre of the rear gantry extrusion. To design |
+| Support | 0.8 mm spring steel wire inside the sleeve, so the loop stands up and stays off the print |
+| Length | The farthest corner is about 420 mm away in plan view. Start the trial at 550 mm |
+
+Beacon needs its own USB run unless the Nitehawk SB has a port that can carry it. Check the board when it's in hand. Use a flexible USB cable: Beacon's stock cable isn't recommended for constant bending.
+
+## Loop 2: gantry to frame
+
+| Item | Plan |
+| --- | --- |
+| Carries | Everything from loop 1, the A and B motor wires, and the X and Y endstop wires |
+| Gantry end | Same rear bracket as loop 1 |
+| Frame end | Fixed bracket on a rear frame extrusion, about halfway up the Z travel, so the loop is shortest |
+| Along the gantry | Motor and endstop wires follow the rear and side extrusions. The Monolith cable clips (`print-staging/optional-cable-clips`) screw to the milled Z joints |
+| Length | Set by a trial with the gantry at the top and at the bottom |
+
+Keep the loop clear of the rear Z belts at both ends of travel.
+
+## Into the electronics bay
+
+The bottom deck has a 12 mm hole at the rear. It's probably too small for two USB cables, 24 V, two motor cables and the endstop wires, especially with connectors fitted. Measure the bundle and its largest connector **before the deck panels are cut**, then enlarge the hole or add a second one. Fit a grommet.
+
+Keep these wires away from the mains side of the bay, which is on the rear DIN rail.
+
+## Filament path
+
+- The tube goes into the top of the G2E through a push-fit coupler.
+- It arcs over the back of the gantry to a coupler high on the rear of the frame. The spool or dry box sits outside.
+- Use tube with 2.5 or 3 mm bore. The smaller bore drags more on a long path.
+- Coil the tube around the umbilical only if a trial shows that it sags or snags.
+
+## Height above the toolhead
+
+The model gives these figures for a flat, closed top deck:
+
+| | mm |
+| --- | --- |
+| Bed surface to underside of the top deck | 453 |
+| Toolhead height, nozzle to top of extruder | 132 (about 140 with the UHF hotend) |
+| Print height left | about 321 (about 313 with the UHF hotend) |
+
+The cable gland, tube and their bends take more off that. **Superseded 2026-12-30:** the heights above are for the 530 mm frame, where opening the deck would only have reached about 326 mm. The 580 mm uprights give the full 350 mm even with a closed deck, before the cable and its bends. The cable still needs an opening in the top deck and the raised tophat, which is already the direction in `decisions.md` (2026-05-31 and 2026-12-23). Don't cut the top deck sheets as closed panels until this is settled.
+
+## Toolchanger later
+
+Loop 2 stays, minus the toolhead cables. Each tool gets its own umbilical to a fixed exit at the top rear, so loop 1 and its gantry bracket are the only parts that are replaced.
+
+## Order of work
+
+1. Settle the top deck opening and the deck cable hole before the panels are cut.
+2. With the gantry running by hand, trial both loops with string, at all four corners and both ends of Z.
+3. Design the rear gantry bracket and the frame bracket from the trial.
+4. Print them with the toolhead parts in Stage 2.

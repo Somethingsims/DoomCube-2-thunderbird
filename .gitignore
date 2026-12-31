@@ -25,3 +25,6 @@ CLAUDE.md
 03-workspace/stage-01-frame-gantry-build/input/misumi-frame-extrusion-cart-*.pdf
 01-reference/mods/doomcube-2/DXFs-350/SendCutSend.pdf
 01-reference/Voron 2.4.xlsx
+
+# Third-party UHF printhead parts, no licence stated
+03-workspace/stage-02-toolhead-t0/output/uhf-printhead/

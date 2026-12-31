@@ -53,6 +53,16 @@ Personal tools and consumables already owned, outside the LDO kit contents (see 
 
 > **Total: 4010 pcs.** This is a general hardware assortment (SHCS + FHCS only — no BHCS). Not Voron-specific lengths; useful as backup/overflow stock, not a primary source for kit-matched fasteners.
 
+## 2020 T-nuts and M5 button heads (ordered 2026-08-14)
+
+On top of the LDO kit's own fasteners.
+
+| Item | Qty |
+|------|-----|
+| M5 roll-in spring T-nut, 2020 series (Yaocom) | 100 |
+| M3 T-nut, 2020 series (SpzcdZa) | 105 |
+| M5x16 BHCS, ISO 7380, class 12.9, black oxide | 100 |
+
 ## Other
 
 | Item | Notes |
@@ -73,4 +83,5 @@ Per `03-workspace/stage-01-frame-gantry-build/` and prior conversation:
 - ✅ Feeler gauges — have
 - ✅ Wire ferrules + soldering — have/solder
 - ❓ Dial indicator (magnetic base) — open, optional (gantry coplanarity check beyond the engineer's square)
-- ⚠️ Vorlong-specific fasteners **not** covered by LDO kit or this inventory — still need to source: 16× M5×16 BHCS, 16× M5 roll-in T-nut (2020), ~20× M3 hammer-head T-nut (2020). See `frame-spec-vorlong.md`. Note: this inventory's screw set has SHCS/FHCS only, no BHCS — the Vorlong BHCS requirement is not covered by on-hand stock.
+- ✅ Vorlong-specific fasteners (16× M5×16 BHCS, 16× M5 roll-in T-nut, ~20× M3 T-nut): covered by the 2026-08-14 order above.
+- ❓ Joining the rounded and 2020 uprights: T-nuts covered (about 24× M5). Still needs M5×6 button heads (check the length first, see `frame-spec-doomcube.md`). Misumi drills the access holes, so no drill bit or jig is needed.

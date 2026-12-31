@@ -2,7 +2,7 @@
 
 ## What this stage does
 
-Install and validate the full T0 upgrade stack on the running 2WD Monolith gantry from Stage 1: Stealthburner body, Phaetus Rapido 2 Plus UHF PT1000 hotend, LDO Galileo 2 G2E extruder, Beacon probe, Undertaker TC nozzle, and Nitehawk SB toolhead board. The toolhead mounts on an X-carriage on the Carbonara X-beam (not chosen yet; Stealthburner isn't on the Monolith project's compatible toolhead list, see questions.md). AWD, 48V, and the Fysetc shuttle are deferred to Stage 4. First print at end of this stage.
+Install and validate the full T0 upgrade stack on the running 2WD Monolith gantry from Stage 1: Stealthburner body, Phaetus Rapido 2 Plus UHF PT1000 hotend, LDO Galileo 2 G2E extruder, Beacon probe, Undertaker TC nozzle, and Nitehawk SB toolhead board. The toolhead mounts on an X-carriage on the Carbonara X-beam (a printed one adapted for the Monolith belt clamp, `output/x-carriage/`; not printed yet). AWD, 48V, and the Fysetc shuttle are deferred to Stage 4. First print at end of this stage.
 
 ## Status
 
@@ -27,7 +27,7 @@ Stage 1 complete — all 4 motors responding, QGL completing, 350mm travel confi
 | Phaetus Rapido 2 Plus UHF PT1000 | Phaetus direct | UHF variant; V6 thread; PT1000 thermistor; 350°C ceiling; Plus variant requires Phaetus adapter nut for volcano thread | ✅ Received 2026-08-08 |
 | Undertaker TC nozzle | Magic Nozzle / Fabreeko | Tungsten carbide; V6 thread; compatible with Rapido 2 Plus UHF | To purchase |
 | Beacon probe (USB, current RevH) | Beacon3D.com | One standard probe; Contact/TrueZero is a firmware feature, not a separate variant (decisions.md 2026-07-05) | To purchase |
-| X carriage, MGN12H, 9mm belts, Monolith belt path | Print in black ABS | Has to clear the Monolith belt clamp (on hand). STL not found yet; see questions.md | Open |
+| X carriage, MGN12H, 9mm belts, Monolith belt path | Print in black ABS | Adapted in CAD to clear the Monolith belt clamp (on hand). STLs and open points in `output/x-carriage/README.md` | Ready for a test print |
 
 Items already in kit (West3D): Stealthburner printed parts, Nitehawk SB, G2E, Titanium backers.
 
@@ -35,7 +35,7 @@ Items already in kit (West3D): Stealthburner printed parts, Nitehawk SB, G2E, Ti
 
 | Part | Material | Notes |
 |------|----------|-------|
-| Beacon mount for Stealthburner | Black ABS | Source from Printables; must match the chosen carriage (stock printed or Vitalii3D, which has its own adapter, Printables 1227654) |
+| Beacon mount for Stealthburner | Black ABS | Spacer bar for the adapted carriage in `output/x-carriage/`. Wait for the real UHF nozzle height before printing |
 | Any missing Stealthburner printed parts | Black ABS | Verify kit parts before printing replacements |
 
 ## Process

@@ -197,7 +197,7 @@ Source: `V2.4 350 BOM (Rev. D) _ LDO Documentation.pdf`
 | LDO-V2.4F350-2020T-470A | 10 | |
 | LDO-V2.4F350-2020T-530B | 4 | |
 
-> **[Build note]** Stock 350mm frame extrusions. Per the Vorlong + DoomCube specs, keep 4× 470A (X direction), 1× 430D, 1× 340E; the 6× 470A (Y), 2× 450C and 4× 530B are replaced and set aside. Don't cut or modify them.
+> **[Build note]** Stock 350mm frame extrusions. Per the Vorlong + DoomCube specs, keep 4× 470A (X direction), 1× 430D, 1× 340E. The 4× 530B are not used: new 580 mm uprights replace them (decisions.md 2026-12-30). The 6× 470A (Y) and 2× 450C are replaced and set aside; don't cut or modify those.
 
 ---
 

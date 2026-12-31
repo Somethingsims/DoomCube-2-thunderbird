@@ -23,7 +23,7 @@ A personal Voron 2.4 R2 350mm 3D printer build. This project keeps the different
 
 - **Component compatibility:** resolved 2026-05-30. Stealthburner carries the Rapido 2 Plus UHF (Phaetus adapter), G2E (native), Beacon (community mount) and Nitehawk SB (in kit). Rapidoburner was ruled out.
 - **Build volume preservation:** resolved with Vorlong +100mm Y (tools park at Y=-71mm; ~29mm margin). See `03-workspace/stage-01-frame-gantry-build/input/frame-spec-vorlong.md`.
-- **Frame geometry:** resolved. Extrusions ordered 2026-08-08 (6x 570mm, 2x 550mm, 4x HFSR5-404020-530). See `frame-spec.md`.
+- **Frame geometry:** resolved. Extrusions ordered 2026-08-08 (6x 570mm, 2x 550mm, 4x HFSR5-404020-530). The uprights change to 580 mm for the full 350 mm of Z (decisions.md 2026-12-30). See `frame-spec.md`.
 
 Remaining open items live in `questions.md`.
 

@@ -26,20 +26,21 @@ Note: LDO kit includes pre-printed Stealthburner parts; verify which are usable 
 
 | Part | Qty | Color | Status |
 |------|-----|-------|--------|
-| Stealthburner main body | 1 | Primary | Included in LDO kit - verify condition |
-| Stealthburner cowl/front duct | 1 | Primary | Included in LDO kit - verify condition |
+| Stealthburner UHF body, no logo | 1 | Primary | Print: `uhf-printhead/stealthburner_uhf_body_no_logo.stl`. Replaces the kit's body and front plate |
+| Stealthburner UHF printhead front (ducts) | 1 | Primary | Print: `uhf-printhead/stealthburner_uhf_printhead_front.stl` |
 | G2E extruder housing | 1 | Primary | Included in G2E kit (West3D) |
-| Stealthburner accent parts (logo insert, latch, etc.) | varies | Accent | Included in LDO kit |
+| Stealthburner accent parts (latch, etc.) | varies | Accent | Included in LDO kit. Leave out the logo insert |
 
 #### Beacon Mount for Stealthburner
 
-No official Beacon mount in stock Stealthburner repo; use a community mount from Printables.
+The adapted X carriage takes a printed spacer bar for the Beacon. Both are in `x-carriage/`.
 
 | Part | Qty | Color | Status |
 |------|-----|-------|--------|
-| Beacon mount for Stealthburner | 1 | Primary | Need to source for stock carriage |
+| X carriage, right and left halves | 1 + 1 | Primary | Ready for a test print |
+| Beacon spacer bar | 1 | Primary | Wait for the UHF nozzle height |
 
-> Note: the carriage isn't chosen yet. It has to work with the Monolith's 9mm belt path (questions.md).
+> Details and checks: `x-carriage/README.md`.
 
 ### Build tools, frame and gantry parts (Stage 1)
 
