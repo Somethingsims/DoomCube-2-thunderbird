@@ -16,7 +16,7 @@ Store specs, datasheets, purchase links, and compatibility notes for all hardwar
 | Backers | Titanium backers | Received | West3D |
 | MCU | Leviathan | Received | West3D (in kit) |
 | Toolhead board | Nitehawk SB | Received | West3D (in kit) |
-| Gantry | LDO Monolith CNC gantry (CNC-milled) | Ordered 2026-09-11 | Built 2WD in Stage 1; AWD in Stage 4 |
+| Gantry | LDO Monolith CNC gantry (CNC-milled) | On hand (confirmed 2026-12-25) | Built 2WD in Stage 1; AWD in Stage 4 |
 | X-beam | Carbonara carbon fiber X-beam, 350mm | Received 2026-08-08 | |
 | Spare | Nitehawk-36 Rev C | Received | Unassigned since the Stealthburner decision; see questions.md |
 | Base kit | LDO Voron 2.4 R2 350mm | Received | West3D - delivered 2026-06-07 |

@@ -29,6 +29,8 @@ Use this alongside the LDO Build Notes (`ldo-build-notes-faq.md`) which override
 >
 > **[Build note — gantry]** A/B Drives and Idlers (p62), Gantry (p82) and A/B Belts (p124) are replaced by the LDO Monolith manual (`ldo-monolith-gantry-v2-batch-2-plus.pdf`), built in 2WD for Stage 1.
 >
+> **[Build note: frame, Z drives, panels]** Updated 2027-01-01. The Z drives (p22) use DoomCube mains and retainers, upside down under the bottom frame extrusions, with DoomCube's printed Z idlers at the top. DoomCube's panel frame replaces the stock deck supports and panel clips (p240), the Leaf skirts replace the stock skirts (p212), and an umbilical replaces the drag chains (p194-195). Parts per corner: `03-workspace/stage-01-frame-gantry-build/output/print-staging/README.md`.
+>
 > **Rapido 2 Plus UHF assembly note:** The Plus UHF variant requires the Phaetus adapter nut (same part used for Rapido 1 UHF volcano nozzles) — this is included with the hotend. The official Stealthburner printhead README documents the standard HF variant only; refer to Phaetus documentation for Plus UHF-specific assembly. Install heatsink in correct orientation (rotate ±120° via grub screw if needed) before mounting to Stealthburner ducts.
 
 ---

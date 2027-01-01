@@ -76,7 +76,7 @@ Vorlong extends the **Y axis** (front-to-back depth). A panel only changes if it
 | `deck-panel.dxf` (DeckPanelBottom) | 1 | 558 × 458 | +100 depth | 4 corner notches + Ø12 round hole at back (84mm from edge) |
 | `door.dxf` | 2 | 416 × 525.8 | none (X-Z plane) | plain |
 
-> **Panels are double-skinned** — each panel position = 2 stacked sheets in the CAD (`Panels` component has Body1 + Body2), except the back, sides and bottom deck, which are one sheet each since 2026-12-30, hence qty = 8 sheets total. Heights are for the 580 mm uprights (decisions.md 2026-12-30). Good for hot-chamber insulation (Nylon / PA-CF). Material: ACM 3mm black for solid panels, Polycarbonate 3mm clear for the door. SendCutSend validated all files at correct mm + closed paths.
+> **Panels are double-skinned** — each panel position = 2 stacked sheets in the CAD (`Panels` component has Body1 + Body2), except the back, sides and bottom deck, which are one sheet each since 2026-12-30, hence qty = 8 sheets total. Heights are for the 580 mm uprights (decisions.md 2026-12-30). Good for hot-chamber insulation (Nylon / PA-CF). Material: ACM 3mm black for solid panels, Polycarbonate 3mm clear for the door. SendCutSend validated the June files at correct mm + closed paths; the back, side and door have been resized since, so check them again before ordering.
 >
 > **Corrections log:** (2026-06-11) bottom/decks are horizontal and extend; back is X-Z and does not. (2026-06-14) the depth axis on the decks is the drawing **X** axis, not Y — extend X. The repo `cover_panel_topbottom` is a plain square with no cutouts and is not used; the cutout panels are the two decks. Door (418×477.8) is a single inset front door, smaller than the rear panel.
 
@@ -88,13 +88,13 @@ DoomCube-2 has ~136 STLs. Required for this build (filter for 350mm + 404020 pro
 
 - Z drive mounts (DoomCube-specific, ×4 sets)
 - Corner blocks — upper (×4) and lower (×4)
-- Skirt choice: **Hexagon**, Blank, Bruag, or Slotted (defer style decision until after tuning)
+- Skirts: Thunderbird Leaf set (resolved, see below)
 - Panel frame edges and clips for 4040 groove system
-- Door hardware: hinges (×6), handles (×4), latches (×2)
+- Door hardware: one printed handle; the hinges are Misumi metal ones
 
-> Print in ABS or ASA. Skirt parts: 0.3mm layer height, 20% infill per DoomCube repo recommendation. All others: standard 0.2mm / 40% infill.
+> Black ABS. Quantities, settings and status are in `output/print-staging/README.md`, the master list.
 
-> Door hinges: printed or Misumi HHPSN5-SET metal hinges. Style decision — defer.
+> Door hinges: Misumi HHPSN5 metal hinges.
 
 ---
 
@@ -106,7 +106,7 @@ DoomCube skirts are at the **base** of the printer. ModularDock mounts at **gant
 
 ## Open Items Before Ordering
 
-> Updated 2026-12-25: only the SendCutSend order is still open. Current panel list: `01-reference/mods/doomcube-2/DXFs-350/README-vorlong-cutlist.md` (9 sheets with the bottom cover).
+> Updated 2027-01-01: still to order are the 580 mm uprights, the front door extrusions (both above) and the SendCutSend panels. Current panel list: `01-reference/mods/doomcube-2/DXFs-350/README-vorlong-cutlist.md` (9 sheets with the bottom cover).
 
 | Item | Action |
 |------|--------|

@@ -2,7 +2,7 @@
 
 Custom DoomCube skirt: cannabis leaves cut through the 4 mm skirt face, with a contrasting backing panel behind.
 
-## Leaf lattice redesign (2026-10-18, waiting for approval)
+## Leaf lattice redesign (2026-10-18, approved and built)
 
 The user asked to go back to the traced leaf, strip detail down to what the printer can do, and lay it out the way the stock hexagon skirt is built. Measured from the `Hexagon Skirts 350` center skirt in Project Thunderbird: every rib is 2.2 mm, the cut window sits 2.2 mm in from the ends and about 4 mm from top and bottom, and cells that reach the window edge are cut off flat (half-hexes at the ends, flat-topped hexes top and bottom).
 
@@ -62,4 +62,4 @@ Next: cut the leaf layouts into the 21 visible Leaf mains. Layouts in `thunderbi
 - Display (top front center) and hour-meter (bottom front right end) slots now use normal pieces in both sets; the two unique sections are hidden, not deleted. The power-inlet slot (bottom rear center) still uses the unique part. The Leaf set is the visible set; the Blank set is switched off.
 - Parts rebuilt through the API can draw stale (looked like gaps) until the occurrence is toggled off and on; the geometry was in place.
 - Leaf lattice cut into all 23 visible Leaf mains (2026-10-18, user approved the three layouts, panels stay purple). Each removed volume matches open area x 3.87 mm to 0.01 %, every main is one piece. Method: the three patterns were built once as single tool solids in an unsaved scratch document, copied into Thunderbird with TemporaryBRepManager, placed with each piece's face frame (`lattice/cut_pieces.json`, `lattice/apply.py`) and subtracted. Bottom rear center (power inlet slot) is uncut and hidden.
-- Leaf set exported and staged 2026-11-10 in `print-staging/08-leaf-skirts/` (16 distinct files with quantities; top/bottom and left/right ends are different files). Blank set not exported. Next: test print one leaf main.
+- Leaf set exported and staged 2026-11-10 in `print-staging/08-leaf-skirts/` (16 distinct files with quantities; top/bottom and left/right ends are different files). Blank set not exported. Since 2026-12-31 that folder holds 12 STEP files: the 12 top mains were redesigned and aren't exported yet. Next: test print one leaf main.

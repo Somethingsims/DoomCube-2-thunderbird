@@ -21,7 +21,7 @@ Status: printing frame parts. The printer isn't assembled yet, so nothing here h
 
 | Area | Change |
 | --- | --- |
-| Panels | Sides, top and deck are 100 mm deeper. Back, sides and door are 50 mm taller. The back, sides and bottom deck are one ACM sheet each with foam insulation instead of two sheets; the door and top are still double. The top is being redesigned. |
+| Panels | Sides, top and deck are 100 mm deeper. Back and sides are 50 mm taller, the door 48 mm. The back, sides and bottom deck are one ACM sheet each with foam insulation instead of two sheets; the door and top are still double. The top is being redesigned. |
 | Panel frame | Center pieces of the front-to-back rails are longer: side skirt flange centers 246 mm (x4), deck inner frame centers 262 mm (x4). The back, side and bottom deck pieces are redrawn for a single sheet, and the upright pieces are longer for the 580 mm frame. |
 | Door | Hinge-side frame edge has a recess for Misumi HHPSN5 metal hinges. |
 | Z drives and idlers | DoomCube parts turned upside down: drives at the bottom in the electronics bay like a stock 2.4, DoomCube printed idlers at the top, so the top stays free for a tophat and toolchanger. The front pair is 100 mm further forward for Vorlong. Motor mounts and tensioners are stock R2. |
@@ -33,7 +33,7 @@ Status: printing frame parts. The printer isn't assembled yet, so nothing here h
 
 | You want | Look in |
 | --- | --- |
-| STLs to print, with quantities and settings | `03-workspace/stage-01-frame-gantry-build/output/print-staging/` (start with its README) |
+| Parts to print (STEP; STL for parts already printed), with quantities and settings | `03-workspace/stage-01-frame-gantry-build/output/print-staging/` (start with its README) |
 | Panel DXFs for the Vorlong depth (8 sheets plus a bottom cover) | `01-reference/mods/doomcube-2/DXFs-350/` |
 | Leaf skirt lattice scripts and previews | `03-workspace/stage-01-frame-gantry-build/output/cannabis-skirt/` |
 | Frame specs and extrusion BOM | `03-workspace/stage-01-frame-gantry-build/input/` |
@@ -52,8 +52,8 @@ The full Fusion model, `Project Thunderbird.f3d`, is too big to keep in git. Dow
 
 ## Known issues
 
-- The Fusion model still shows 600 mm bed rails. The real part is 570 mm (V2.4 manual p.18-20).
-- STLs exported from the Fusion model open at odd angles. Lay them flat in the slicer.
+- The Fusion model on the Releases page is from 2026-11-27. It still has the 530 mm frame, two-sheet panels and 600 mm bed rails (the real part is 570 mm, V2.4 manual p.18-20). The files in this repo match the current 580 mm frame.
+- The STEP files in `print-staging` already lie in print position. Parts you export from the Fusion model yourself open at odd angles, so lay them flat in the slicer.
 - Leaf skirt ribs are 2.2 mm with 0.7 mm serrations. Test-print one piece on your nozzle first.
 
 ## Credits and license

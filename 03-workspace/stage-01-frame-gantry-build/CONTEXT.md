@@ -92,7 +92,7 @@ None blocking Stage 1.
 
 | Question | Answer |
 |----------|--------|
-| DoomCube panel DXFs | Modified + validated 2026-06-14. Final set in `01-reference/mods/doomcube-2/DXFs-350/`. SendCutSend-validated. Confirm Body1 ≡ Body2 before submitting. |
+| DoomCube panel DXFs | Modified + validated 2026-06-14. Final set in `01-reference/mods/doomcube-2/DXFs-350/`. Resized 2026-12-30 and 2026-12-31 for the 580 mm frame, so run the back, side and door files through the SendCutSend check again before ordering. |
 | 9mm belt length | About 4.25 m needed for the two A/B belts and 5.1 m for the four Z belts, spare included (580 mm model, 2026-12-31). The kit's 6 m covers Z. Measure the bundled Gates belt before cutting: it has to be at least 4.25 m (questions.md). |
 | dderg XY-joint mod source | Deferred to Stage 4 (AWD-specific). Source: Monolith UserMods repo (UserMods/dderg). Joints mount upside-down; −2mm front Y travel. |
 | Fysetc CNC Shuttle | Deferred to Stage 4. StealthChanger-specific: don't buy until the toolchanger is chosen (decisions.md 2026-12-21). |

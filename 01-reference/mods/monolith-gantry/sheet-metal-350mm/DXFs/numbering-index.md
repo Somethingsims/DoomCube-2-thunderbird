@@ -20,4 +20,4 @@
 
 Quantities verified from the STEP assemblies (front/rear motor mount + X-axis), not the configurator's bom.csv (which only lists hardware, not plates).
 
-Both header fixes ($MEASUREMENT for mm/inch, mirrored-hole correction on 4 files) are already applied to these numbered files. Pre-fix originals are in `pre-measurement-fix-backup/` and `originals-with-hole-offset-bug/`.
+Both header fixes ($MEASUREMENT for mm/inch, mirrored-hole correction on 4 files) are already applied to these numbered files. Pre-fix originals are in `pre-measurement-fix-backup/`.

@@ -56,7 +56,7 @@ The model gives these figures for a flat, closed top deck:
 | Toolhead height, nozzle to top of extruder | 132 (about 140 with the UHF hotend) |
 | Print height left | about 321 (about 313 with the UHF hotend) |
 
-The cable gland, tube and their bends take more off that. **Superseded 2026-12-30:** the heights above are for the 530 mm frame, where opening the deck would only have reached about 326 mm. The 580 mm uprights give the full 350 mm even with a closed deck, before the cable and its bends. The cable still needs an opening in the top deck and the raised tophat, which is already the direction in `decisions.md` (2026-05-31 and 2026-12-23). Don't cut the top deck sheets as closed panels until this is settled.
+The cable gland, tube and their bends take more off that. **Superseded 2026-12-30:** the heights above are for the 530 mm frame, where opening the deck would only have reached about 326 mm. The 580 mm uprights give the full 350 mm even with a closed deck, before the cable and its bends. **Superseded 2026-12-31:** the flat top deck is gone and a hinged top door replaces it, so the cable can't pass through the top. With the door closed it touches from about Z 165 when the toolhead is at the back. First idea: a sideways exit at the toolhead with a flatter loop (`top-section-plan.md`).
 
 ## Toolchanger later
 
@@ -64,7 +64,7 @@ Loop 2 stays, minus the toolhead cables. Each tool gets its own umbilical to a f
 
 ## Order of work
 
-1. Settle the top deck opening and the deck cable hole before the panels are cut.
+1. Solve the umbilical route under the top door, and settle the bottom deck cable hole before that panel is cut.
 2. With the gantry running by hand, trial both loops with string, at all four corners and both ends of Z.
 3. Design the rear gantry bracket and the frame bracket from the trial.
 4. Print them with the toolhead parts in Stage 2.

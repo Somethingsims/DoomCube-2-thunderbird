@@ -30,7 +30,7 @@
 | Front door extrusions | **To order** | Misumi: `HFSB5-2020-578-LCP-RCP` ×2 and `HFSB5-2020-428-TPW` ×2. Not in the June cart or the LDO kit. See `input/frame-spec-doomcube.md` |
 | 530 mm DoomCube-2 verticals | On hand, not used | HFSR5-404020-530-SC ×4, replaced by the 580 mm ones (decisions.md 2026-12-30) |
 | 500mm MGN9H Y rails | On hand (confirmed 2026-12-25) | uxcell 2-pack via Amazon; H carriage, one block per rail confirmed |
-| Custom panels | DXFs ready / order waits on the user's choice of materials | Confirm final order before cutting |
+| Custom panels | Not ordered | Back, sides and door DXFs are ready; top, deck and bottom cover are on hold (cut list). Confirm the final order before cutting |
 
 ### Stage 1 Gantry Hardware
 

@@ -4,7 +4,10 @@
 
 Store mod STLs, CAD files, and documentation here.
 
-## Existing mods (already in Build Help folder)
+## Collected mods
+
+What's kept here is in `build-tools/`, `future/` and `stealthburner/`. The fancase, PanzerChain and Pins mods are listed for reference only; their files aren't in this folder.
+
 - Belt Tension Meter by Kruppes
 - Octopus fancase mod
 - PanzerChain 2.4 by Slidr

@@ -1,8 +1,8 @@
 # DoomCube-2 350mm panels: cut list for Vorlong +100mm Y and the 580 mm frame
 
-DXFs for the Vorlong +100mm Y build. **Updated 2026-12-30 for the 580 mm uprights:** back, side and door are 50 mm taller, the back and sides are now one sheet each, and the door is 416 mm wide instead of 418. The 530 mm versions are in `archive/530mm-frame/`; don't cut those.
+DXFs for the Vorlong +100mm Y build. **Updated 2026-12-30 for the 580 mm uprights:** back and side are 50 mm taller and the door 48 mm, the back and sides are now one sheet each, and the door is 416 mm wide instead of 418. The 530 mm versions are in `archive/530mm-frame/`; don't cut those.
 
-**Ready to cut:** back, side and door. **Hold:** top (deck opening not settled), deck (rear cable hole size) and bottom cover (air slits). Vorlong's +100 has been
+**Ready to cut:** back, side and door. **Hold:** top (`top-panel.dxf` is the old top deck; two 474 × 574 mm sheets for the top door replace it), deck (rear cable hole size) and bottom cover (air slits). Vorlong's +100 has been
 applied to the panels whose depth (front-to-back) dimension is affected. Original
 repo downloads are in `archive/`. Units = mm.
 
@@ -53,7 +53,7 @@ corner back to clear the Z belt covers (about 23 x 44 mm).
 ## What changed vs the repo originals
 
 - Sides + top + deck: +100mm on the depth (front-to-back) axis only.
-- Back, sides + door: +50mm on the height for the 580 mm uprights (2026-12-30).
+- Back + sides: +50mm on the height for the 580 mm uprights (2026-12-30). Door: +48mm (2026-12-31).
 - Door: 416 mm wide, was 418. The slots are 418 mm apart at the bottom, so 418 left no room to
   expand. All panel slots are 3.25 mm, for 3 mm sheet.
 - All cutouts preserved exactly (corner notches, back hole/notch); coordinates

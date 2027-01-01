@@ -176,7 +176,7 @@ Source: `V2.4 350 BOM (Rev. D) _ LDO Documentation.pdf`
 | Drag Chain, 10×10mm, R18 | 2 |
 | Drag Chain, 10×15mm, R28 | 1 |
 
-> **[Build note]** The 50×50×15 centrifugal and 40×40×10 axial fans are the stock Stealthburner fans. This build uses Stealthburner, so they're used. The kit's 6m of 9mm Gates belt suits the 9mm Monolith AB path; check the length against the Vorlong requirement (questions.md).
+> **[Build note]** The 50×50×15 centrifugal and 40×40×10 axial fans are the stock Stealthburner fans. This build uses Stealthburner, so they're used. The kit's 6m of 9mm Gates belt goes to the four Z belts (about 5.1 m with spare); the A/B belts come from the belt bundled with the Monolith gantry (questions.md). Drag chains: not used, the build has an umbilical.
 
 ---
 
@@ -239,7 +239,7 @@ Source: `V2.4 350 BOM (Rev. D) _ LDO Documentation.pdf`
 | Side Panel, PC, Clear, 483×503×3mm | 2 |
 | Top Panel, PC, Clear, 483×483×3mm | 1 |
 
-> **[Build note]** Deck panel is 4mm thick — use `deck_support_4mm` printed part, not the 3mm version (per Build Notes).
+> **[Build note]** Deck panel is 4mm thick — use `deck_support_4mm` printed part, not the 3mm version (per Build Notes). Neither applies to this build: the deck is a cut ACM sheet held by the DoomCube panel frame.
 
 ---
 

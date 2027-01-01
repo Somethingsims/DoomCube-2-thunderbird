@@ -40,11 +40,11 @@ Items already in kit (West3D): Stealthburner printed parts, Nitehawk SB, G2E, Ti
 
 ## Process
 
-1. Verify Stealthburner printed parts from LDO kit (body, cowl, accent parts) — condition check before use
+1. Print the UHF body and front duct (`output/print-queue.md`); they replace the kit's body and front plate. Verify the other Stealthburner parts from the LDO kit — condition check before use
 2. Install Rapido 2 Plus UHF PT1000 via official Phaetus SB mount adapter (included with hotend); correct heatsink orientation if needed (rotate ±120° via grub screw)
 3. Install G2E extruder — native CW2-interface drop-in, no adapter needed
 4. Install Undertaker TC nozzle — hot-tighten at 250°C to Rapido 2 spec
-5. Install Beacon probe via community Stealthburner Beacon mount (from Printables)
+5. Measure the nozzle height, then print the Beacon spacer bar and install the Beacon on the adapted X carriage (`output/x-carriage/README.md`)
 6. Install Nitehawk SB; wire toolhead (hotend, thermistor, fans, extruder motor, Beacon)
 7. Mount assembled toolhead on the chosen X-carriage on the Monolith gantry. Check the carriage's belt clamps against Monolith's flipped, offset belt path (Monolith manual p.3). The Fysetc CNC Shuttle is deferred to Stage 4
 8. Titanium backers: the Y backers should already be on the outside of the Y extrusions from Stage 1 (Monolith manual p.12). X backer: likely not applicable to the Carbonara CF X-beam; see questions.md

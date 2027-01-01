@@ -60,4 +60,4 @@ Printing (suggested, needs a test print). The goal is easy printing, not less pl
 1. Redesign the door frame joints without the tabs, then get the open questions answered.
 2. Check how the top skirts and corner pieces fasten to the frame and to each other. This wasn't done: the model export was stopped partway, and it was read-only.
 3. Draw a side view of both setups, now and with the tophat, for the user to approve.
-4. Once approved, export STLs for the 21 flange pieces, 12 skirt mains and 7 door frame pieces, and update the print jobs, checklist, `top-panel.dxf` and cut list. The user does the slicing.
+4. Once approved, export STEP files for the 21 flange pieces, 12 skirt mains and 7 door frame pieces, and update the print jobs, checklist, `top-panel.dxf` and cut list. The user does the slicing.

@@ -11,9 +11,9 @@ deck/bottom panels, and new printed side skirts. Size variants for 250/300/350
 build plates — this build uses the 350 variant.
 
 `STLs/Skirts/side_skirt_a_350_+100y_x2.stl` and `side_skirt_b_350_+100y_x2.stl`
-already in this folder match this mod's output — likely the source for our
-Stage 1 frame build. Confirm against `stage-01-frame-gantry-build/input/`
-before relying on it as the sole reference.
+in this folder match this mod's output. **Not used for this build:** they don't fit the
+DoomCube corners, so the Thunderbird Leaf skirts replace them
+(`03-workspace/stage-01-frame-gantry-build/output/retired/README.md`).
 
 ### Tavroswyn / Vorlong_+100y (StealthChanger deck panel mod)
 https://github.com/DraftShift/StealthChanger/tree/main/UserMods/Tavroswyn/Vorlong_%2B100y

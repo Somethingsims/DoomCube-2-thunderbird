@@ -7,7 +7,7 @@ The build rule (decisions.md 2026-12-23): stock DoomCube-2 350 and stock Voron 2
 | Folder / file | Replaced by | Why |
 | --- | --- | --- |
 | `02-thunderbird-z-drives/` (main + retainer, 4 files) | DoomCube `z_drive_main/retainer_*_doom` in `print-staging/00-done/` | Trimmed stock-style exports from Thunderbird. The DoomCube files are the stock DoomCube part and were already printed (decisions.md 2026-12-21) |
-| `03-doomcube-panel-frame/[a]_center_skirt_and_display_door_flange_x2.stl` | `[a]_center_skirt_and_display_door_flange_tb_x2.stl` in `print-staging/05-panel-skirt-flanges-0.8/` | Thunderbird version has the hole changes (2026-11-10) |
+| `03-doomcube-panel-frame/[a]_center_skirt_and_display_door_flange_x2.stl` | `[a]_center_skirt_and_display_door_flange_tb_x1.step` in `print-staging/05-panel-skirt-flanges-0.8/` | Thunderbird version has the hole changes (2026-11-10) |
 | `04-vorlong-skirts/` | Thunderbird Leaf skirts, `print-staging/08-leaf-skirts/` | Vorlong's skirts are for the stock 2020 frame and don't fit the DoomCube corners |
 | `05-monolith-z-joints/` (belt clips; the printed Hybrid Z joints are in `print-staging/00-done/`) | LDO Monolith milled Z joint kit (bought) | decisions.md 2026-11-10. The milled kit ships its own spacers |
 | `05-stock-z-joints/` | LDO Monolith milled Z joints | Monolith gantry |
