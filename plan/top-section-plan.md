@@ -65,7 +65,7 @@ The user will probably add a riser that lifts the lid, to give the filament path
 | ~~Clear or solid lid?~~ | Answered 2026-12-31: two sheets of poly with foam tape between |
 | ~~What holds the door down?~~ | Answered 2026-12-31: hinge at the back, single handle at the front, no magnets |
 | ~~Is there already a tophat, or are we designing one?~~ | Answered 2027-01-01: our own design, after a riser. Its height is set then; the 200 and 250 mm in older notes no longer apply |
-| How tall is the riser? | 80 mm, with both lines leaving the toolhead sideways |
+| How tall is the riser? | 80 mm, with filament and wires in one bundle out the back wall. Not approved yet |
 
 ## Next steps
 

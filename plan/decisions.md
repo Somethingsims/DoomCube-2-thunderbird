@@ -70,3 +70,4 @@
 | 2027-01-01 | **No new Fusion model release on GitHub until the top door joints are redesigned.** | User. | Publish the current model now |
 | 2027-01-01 | **The chamber is designed for 65 °C.** | User. Covers ABS, ASA, PA-CF, PAHT-CF and smaller PC parts, and is the highest temperature LDO tested the Nitehawk-36 at. Details in `reference/documentation/chamber-temperatures.md`. | 60 °C; 70 °C and up |
 | 2027-01-01 | **Filament and wires leave the toolhead sideways.** | User. The simulation says it needs an 80 mm riser (`plan/umbilical-plan.md`); that height isn't approved yet. | Straight up, which needs far more height |
+| 2027-01-01 | **Filament enters at the back, not through the top.** A riser wall is fine. | User, prefers how the P2S feeds. Their idea to bundle the toolhead wires with the filament tube simulates well with an 80 mm riser (`plan/umbilical-plan.md`). Height and bundle not final. | Left side of the riser with separate lines |

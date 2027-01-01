@@ -7,9 +7,28 @@ Planned 2026-12-29. Nothing here is built or tested. Cable lengths come from the
 - Two loops. Loop 1 runs from the toolhead to the middle of the rear gantry extrusion. Loop 2 runs from the gantry to the back of the frame.
 - Everything then goes down the back of the printer, through the bottom deck, into the electronics bay.
 - The top of the printer stays free for toolchanger umbilicals and the tophat. The Z drives moved to the bottom for this on 2026-12-30.
-- The filament tube is separate from the wires, so either can be changed alone.
+- The filament tube and the toolhead wires run as one bundle to the back wall of the riser (section below). Loop 1 to the gantry is no longer the plan.
+
+## Preferred route, 2027-01-01: filament and toolhead wires in one bundle, out the back
+
+User's idea: the toolhead wires follow the filament tube so they stiffen each other, and the filament enters at the back like on the P2S, not through the top door. A riser wall is fine. **Calculated, not tested.** It replaces the two separate lines in the next section.
+
+| | Bundle |
+| --- | --- |
+| At the toolhead | 45 mm radius elbow, pointing to the right front (45° forward of straight right), tilted up 20° |
+| Other end | Middle of the riser's back wall (x 0), 40 mm above the current door sheet, tilted up 20° into the printer |
+| Free length | 760 mm |
+| Stiffness | 4 mm tube, the wires and a 1 mm spring steel wire. Without the spring wire it drops into the print |
+| Tightest bend | 44 to 45 mm radius, checked from Z 0 to Z 350 |
+| Clearance | About 50 mm to the toolhead, at least 39 mm above the gantry, about 78 mm to a stock style Z chain. Slides along the door near full height. Can rub the front right idler around mid height, so that corner needs a smooth guard |
+
+Checked on a 5 x 5 grid of toolhead positions with the bundle 30% softer and 40% stiffer. Of about 50 layouts tried with a 60 mm riser and 430 through the back panel under the frame, none passed. That was a limited search, not proof that they can't work.
+
+The gantry to bay run then carries only the A/B motor and endstop wires. The toolhead wires run down the outside of the back to the electronics bay, or inside a rear corner: to decide. Join the tube and wires with clips, not tight zip ties, so the tube can be replaced and isn't squeezed. Drawing: `design/filament-path/bundle-rear-exit.png`.
 
 ## Sideways route, 2027-01-01
+
+**Superseded the same day by the bundle above.**
 
 **Calculated, not tested.** The user asked for a sideways exit at the toolhead. Both lines were simulated as springy tubes with gravity, moving the head through a 5 x 5 grid of positions at Z 350 in both directions. The filament tube was also checked lower down and at Z 0. Stiffness was varied by at least 30% either way, because the real values aren't known.
 
@@ -78,7 +97,7 @@ Keep these wires away from the mains side of the bay, which is on the rear DIN r
 ## Filament path
 
 - The tube goes into the top of the G2E through a push-fit coupler.
-- It leaves sideways and goes to a fitting in the left side of the riser (section above). The spool or dry box sits outside, on the left or behind.
+- It leaves sideways and goes to a fitting in the back wall of the riser (preferred route above). The spool or dry box sits behind the printer.
 - Use tube with 2.5 or 3 mm bore. The smaller bore drags more on a long path.
 - Coil the tube around the umbilical only if a trial shows that it sags or snags.
 
