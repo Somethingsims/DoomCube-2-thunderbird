@@ -17,11 +17,11 @@ Planned 2026-12-29. Nothing here is built or tested. Cable lengths come from the
 
 | | Filament tube | Wires (loop 1) |
 | --- | --- | --- |
-| At the toolhead | Printed elbow on the G2E inlet, 45 mm radius, pointing to the left front (50° forward of straight left) | Gland lying flat on top of the extruder motor, pointing to the left rear (40° behind straight left) |
+| At the toolhead | Printed elbow on the G2E inlet, 45 mm radius, pointing to the left front (50° forward of straight left) | Gland lying flat on top of the extruder motor, pointing to the left rear (50° behind straight left) |
 | Other end | Through the left side of the riser, near the middle (y -30), 42 mm above the current door sheet, tilted up 25° into the printer | On the rear gantry extrusion, 80 mm left of centre, pointing right and up 50° |
 | Free length | 660 mm of 4 mm tube | 500 mm, with a 1.2 mm spring steel wire instead of 0.8 mm |
 | Tightest bend | 44 mm radius | 39 mm radius |
-| Clearance | At least 32 mm above the gantry. Slides along the door near full height | 7 mm to the toolhead, 1 mm to the top rear idlers. Slides along the door at the rear |
+| Clearance | At least 32 mm above the gantry. Slides along the door near full height and can brush a corner idler, so the riser needs a smooth guard there | 7 mm to the toolhead, 1 mm to the top rear idlers. Slides along the door at the rear |
 
 The two lines stay 55 mm apart. Drawing: `design/filament-path/loops-at-z350.png` (solid is filament, dashed is wires). Shapes in the model: `CHECK filament path, sideways, 80 mm riser`.
 
