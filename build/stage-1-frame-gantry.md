@@ -8,7 +8,7 @@ Assemble the Voron 2.4 R2 350mm on the Vorlong +100mm Y + DoomCube-2 frame using
 
 [ ] Not started  [x] In progress  [ ] Complete
 
-Printing: everything in black ABS (decisions.md 2026-12-21). Done: jobs 01 to 03, corner blocks, base accents, lower and upper caps, build tools and the Z drive parts, including the 4 redesigned Z drive mains. The top deck frames and top leaf skirts are on hold (`/02-planning/top-section-plan.md`). The master parts list with status is `output/print-staging/README.md`.
+Printing: everything in black ABS (decisions.md 2026-12-21). Done: jobs 01 to 03, corner blocks, base accents, lower and upper caps, build tools and the Z drive parts, including the 4 redesigned Z drive mains. The top deck frames and top leaf skirts are on hold (`/plan/top-section-plan.md`). The master parts list with status is `print/README.md`.
 
 ## Prerequisite
 
@@ -27,16 +27,16 @@ None — this is Stage 1. All hardware must be sourced and printed parts ready b
 
 > **Deferred to Stage 4:** 4× S45R long-shaft motors (AWD), LRS-100-48, Leviathan Expansion Board, Fysetc CNC Shuttle, dderg XY joints. LDO Monolith CNC Gantry kit (CNC-milled) purchased 2026-09-11 and used now, in 2WD, for Stage 1 — see decisions.md 2026-09-11.
 
-Frame hardware (Vorlong + DoomCube-2) sourced per input specs — see `frame-spec-vorlong.md` and `frame-spec-doomcube.md` in `/input/`.
+Frame hardware (Vorlong + DoomCube-2) sourced per input specs — see `frame-spec-vorlong.md` and `frame-spec-doomcube.md` in `build/`.
 
 ## Printed parts to prepare before starting
 
-The list, quantities, sources and status are in `output/print-staging/README.md` (the one master list; decisions.md 2026-12-23). Retired parts and what replaced them: `output/retired/README.md`.
+The list, quantities, sources and status are in `print/README.md` (the one master list; decisions.md 2026-12-23). Retired parts and what replaced them: `archive/retired-prints/README.md`.
 
 Printer: **Bambu P2S**. All parts black ABS. Structural: 0.4 mm nozzle, 8 walls, 8 top/bottom, 45% infill. Cosmetic: 0.8 mm HF, 4 walls, 4 top/bottom, 15% infill.
 
 Layout reminders that change the print list from stock R2:
-- The Z drives go at the **bottom** of the frame, upside down, in the electronics bay; the Z idlers go at the top and are DoomCube's printed ones (`print-staging/01-frame-and-gantry`), not the BZI metal idlers (decisions.md 2026-12-30). A/B parts per corner: see the print-staging README.
+- The Z drives go at the **bottom** of the frame, upside down, in the electronics bay; the Z idlers go at the top and are DoomCube's printed ones (`print/01-frame-and-gantry`), not the BZI metal idlers (decisions.md 2026-12-30). A/B parts per corner: see `print/README.md`.
 - The Monolith FT rear mounts need 2 printed `LDO_V2_FT_spacer` in 2WD too (LDO BOM).
 - DoomCube's panel frame holds the deck panels; the stock deck supports aren't used.
 
@@ -44,18 +44,18 @@ Layout reminders that change the print list from stock R2:
 
 ## Inputs
 
-- [ ] Read: `/03-workspace/stage-01-frame-gantry-build/input/frame-spec-vorlong.md` — Vorlong extrusion part numbers, lengths, quantities
-- [ ] Read: `/03-workspace/stage-01-frame-gantry-build/input/frame-spec-doomcube.md` — DoomCube-2 extrusion spec, printed parts list
-- [ ] Read: `/03-workspace/stage-01-frame-gantry-build/input/frame-spec.md` — combined frame spec index and cost summary
-- [ ] Read: `/01-reference/documentation/assembly-manual-overview.md` — assembly sequence and LDO deviations
-- [ ] Read: `/01-reference/documentation/ldo-build-notes-faq.md` — page-by-page deviations from stock manual
-- [ ] Read: `/01-reference/documentation/ldo-monolith-gantry-v2-batch-2-plus.pdf` — Monolith assembly (2WD front idlers p.16-22, rear mounts p.37-53, Z-joints p.56-58, XY joints p.70-82, X-beam p.96-98, belt path p.99). Replaces the stock manual's A/B drive, gantry and A/B belt sections
-- [ ] Read: `/02-planning/decisions.md` — electronics architecture (48V rail, common ground, motor wiring)
+- [ ] Read: `/build/frame-spec-vorlong.md` — Vorlong extrusion part numbers, lengths, quantities
+- [ ] Read: `/build/frame-spec-doomcube.md` — DoomCube-2 extrusion spec, printed parts list
+- [ ] Read: `/build/frame-spec.md` — combined frame spec index and cost summary
+- [ ] Read: `/reference/documentation/assembly-manual-overview.md` — assembly sequence and LDO deviations
+- [ ] Read: `/reference/documentation/ldo-build-notes-faq.md` — page-by-page deviations from stock manual
+- [ ] Read: `/reference/documentation/ldo-monolith-gantry-v2-batch-2-plus.pdf` — Monolith assembly (2WD front idlers p.16-22, rear mounts p.37-53, Z-joints p.56-58, XY joints p.70-82, X-beam p.96-98, belt path p.99). Replaces the stock manual's A/B drive, gantry and A/B belt sections
+- [ ] Read: `/plan/decisions.md` — electronics architecture (48V rail, common ground, motor wiring)
 
 ## Process
 
 1. Assemble Vorlong frame: 570mm Y extrusions (×6), 550mm gantry crossmembers (×2), per frame-spec-vorlong.md
-2. Bolt each new 580 mm 2020 upright (access holes drilled by Misumi) into a rounded 580 mm vertical (4× HFSR5-404020-580, painted black first; see `input/frame-spec-doomcube.md`), and install them; fit DoomCube corner blocks and Z mounts. The 530 mm uprights on hand are not used
+2. Bolt each new 580 mm 2020 upright (access holes drilled by Misumi) into a rounded 580 mm vertical (4× HFSR5-404020-580, painted black first; see `build/frame-spec-doomcube.md`), and install them; fit DoomCube corner blocks and Z mounts. The 530 mm uprights on hand are not used
 3. Install the Z drives upside down under the bottom frame extrusions (×4, with the redesigned mains), the DoomCube Z idlers at the top (×4), build plate, and bed assembly
 4. Degrease the 500mm MGN9H Y rails (uxcell) and re-lube them with high-temp grease, then install the Monolith gantry (CNC-milled kit) and 2WD XY joints per the LDO Monolith manual. Y rails go on the **inside** of the Y extrusions; titanium backers, if used, go on the **outside**, never on top (manual p.12)
 5. Install stock LDO AB motors (from kit)
@@ -73,7 +73,7 @@ Layout reminders that change the print list from stock R2:
 
 ## Output
 
-- Create: `/03-workspace/stage-01-frame-gantry-build/output/build-log.md`
+- Update: `build/build-log.md`
 - Criteria: All 4 motors respond to movement commands; QGL completes; full 350mm XYZ travel confirmed; no mechanical binding
 
 ## Do not
@@ -92,7 +92,7 @@ None blocking Stage 1.
 
 | Question | Answer |
 |----------|--------|
-| DoomCube panel DXFs | Modified + validated 2026-06-14. Final set in `01-reference/mods/doomcube-2/DXFs-350/`. Resized 2026-12-30 and 2026-12-31 for the 580 mm frame, so run the back, side and door files through the SendCutSend check again before ordering. |
+| DoomCube panel DXFs | Modified + validated 2026-06-14. Final set in `panels/`. Resized 2026-12-30 and 2026-12-31 for the 580 mm frame, so run the back, side and door files through the SendCutSend check again before ordering. |
 | 9mm belt length | About 4.25 m needed for the two A/B belts and 5.1 m for the four Z belts, spare included (580 mm model, 2026-12-31). The kit's 6 m covers Z. Measure the bundled Gates belt before cutting: it has to be at least 4.25 m (questions.md). |
-| dderg XY-joint mod source | Deferred to Stage 4 (AWD-specific). Source: Monolith UserMods repo (UserMods/dderg). Joints mount upside-down; −2mm front Y travel. |
+| dderg XY-joint mod source | Deferred to Stage 4. Picked for the StealthChanger shuttle, so choose the joints with the toolchanger. Source: Monolith UserMods repo (UserMods/dderg). Joints mount upside-down; −2mm front Y travel. |
 | Fysetc CNC Shuttle | Deferred to Stage 4. StealthChanger-specific: don't buy until the toolchanger is chosen (decisions.md 2026-12-21). |

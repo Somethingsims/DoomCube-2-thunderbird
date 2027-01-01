@@ -1,6 +1,6 @@
 # DoomCube-2 350mm panels: cut list for Vorlong +100mm Y and the 580 mm frame
 
-DXFs for the Vorlong +100mm Y build. **Updated 2026-12-30 for the 580 mm uprights:** back and side are 50 mm taller and the door 48 mm, the back and sides are now one sheet each, and the door is 416 mm wide instead of 418. The 530 mm versions are in `archive/530mm-frame/`; don't cut those.
+DXFs for the Vorlong +100mm Y build. **Updated 2026-12-30 for the 580 mm uprights:** back and side are 50 mm taller and the door 48 mm, the back and sides are now one sheet each, and the door is 416 mm wide instead of 418. The 530 mm versions are in `archive/panels/530mm-frame/`; don't cut those.
 
 **Ready to cut:** back, side and door. **Hold:** top (`top-panel.dxf` is the old top deck; two 474 × 574 mm sheets for the top door replace it), deck (rear cable hole size) and bottom cover (air slits). Vorlong's +100 has been
 applied to the panels whose depth (front-to-back) dimension is affected. Original
@@ -10,7 +10,7 @@ repo downloads are in `archive/`. Units = mm.
 
 > **The door and top are double-skinned** — 2 stacked sheets per position for hot-chamber
 > insulation (Nylon / PA-CF). This matches the CAD: each `Panels` body in the model is
-> **2 bodies** (see `fusion_tree.txt`, `Panels and Door` component). Qty below is **sheets to
+> **2 bodies** (see `archive/fusion_tree.txt`, `Panels and Door` component). Qty below is **sheets to
 > cut** (already ×2), not positions. Total = **8 sheets**,
 > plus 1 bottom cover, which is outside the chamber and single. The back, sides and bottom
 > deck are one ACM sheet each with 1/4" polyimide foam on the inside (decisions.md 2026-12-30).

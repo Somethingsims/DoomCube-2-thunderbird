@@ -15,12 +15,12 @@
 ### Part 1 Deliverables
 
 - Working, calibrated Voron 2.4 R2 350mm printer with T0 installed and tuned
-- Klipper config files backed up in /05-final/
+- Klipper config files backed up in config/
 - Compatibility validation notes for all components
 
 ### Stage 1 — Frame + Gantry Build
 
-- **Inputs:** Frame specs (frame-spec-vorlong.md, frame-spec-doomcube.md), LDO Monolith gantry kit + manual (`01-reference/documentation/ldo-monolith-gantry-v2-batch-2-plus.pdf`), Carbonara CF X-beam, 9mm belts
+- **Inputs:** Frame specs (frame-spec-vorlong.md, frame-spec-doomcube.md), LDO Monolith gantry kit + manual (`reference/documentation/ldo-monolith-gantry-v2-batch-2-plus.pdf`), Carbonara CF X-beam, 9mm belts
 - **Outputs:** Complete assembled frame and gantry; kit AB motors responding in 2WD; QGL working; 350mm XYZ travel confirmed
 - **Acceptance criteria:** AB motors move; QGL completes without error; full 350mm XYZ travel verified
 - **Printed parts:** black ABS throughout, accents included. Accent colours are reprinted at a rebuild after functional testing (decisions.md 2026-12-21)
@@ -36,36 +36,38 @@
 
 - **Inputs:** Stage 2 complete, Klipper docs for the single-tool stack (Leviathan, Nitehawk SB, Beacon, G2E) on the 2WD Monolith gantry
 - **Outputs:** Final Klipper config, input shaper results, pressure advance tuned per material
-- **Acceptance criteria:** Clean first layers at target temperatures; PA and IS tuned; config backed up in /05-final/
+- **Acceptance criteria:** Clean first layers at target temperatures; PA and IS tuned; config backed up in config/
 
 ---
 
 ## Part 2 — Toolchanger Expansion (Stage 4)
 
-> **System reopened 2026-12-21** (decisions.md). The goals and deliverables below are the StealthChanger version and will be rewritten once a system is chosen.
+> **The toolchanger isn't chosen** (reopened 2026-12-21, decisions.md). What any system has to meet is in `build/stage-4-awd-toolchanger.md`. The earlier StealthChanger plan is in `reference/documentation/stealthchanger-plan.md`.
 
 ### Part 2 Goals
 
-- Expand to a 6-tool StealthChanger system using ModularDock (standard frame variant)
-- Install multi-tool CableManagement (umbilicals, ECAS panel, FannyPack)
-- Configure Klipper for multi-tool operation with per-tool offsets and Sexball XY calibration
+- Convert the Monolith gantry to 4-motor AWD on 48 V
+- Choose and install a toolchanger that meets the Stage 4 requirements. The number of tools depends on the system
+- Give each tool its own umbilical to a fixed exit at the top rear
+- Configure Klipper for multi-tool operation with per-tool offsets
 
 ### Part 2 Deliverables
 
-- 6-tool ModularDock installed and all tools docking reliably
-- StealthChanger Klipper config with per-tool offsets backed up in /05-final/
+- AWD gantry tuned on 48 V
+- Toolchanger installed and all tools docking reliably
+- Klipper config with per-tool offsets backed up in config/
 
-### Stage 4 — Monolith AWD + StealthChanger
+### Stage 4 — Monolith AWD + toolchanger
 
-- **Inputs:** Stage 3 complete, Monolith gantry already installed (2WD) from Stage 1, AWD motor mounts from the same kit, 4× LDO-42STH48-2504AH S45R motors, LRS-100-48 48V PSU, Leviathan Expansion Board, dderg XY joints (ABS-CF), DraftShift repos (StealthChanger, ModularDock, CableManagement), 5× additional Nitehawk SB, Nitehawk-Hexa USB hub
-- **Outputs:** Monolith gantry converted to AWD; 48V rail wired; all 4 AB motors responding; all 6 tools home and dock reliably; multi-tool print quality validated
-- **Acceptance criteria:** All 4 AWD motors move on 48V; QGL completes; 6 tools dock/undock reliably; tool offsets calibrated via Sexball; print quality maintained across tools
+- **Inputs:** Stage 3 complete, Monolith gantry already installed (2WD) from Stage 1, AWD motor mounts from the same kit, 4× LDO-42STH48-2504AH S45R motors, LRS-100-48 48V PSU, Leviathan Expansion Board, AWD XY joints and the toolchanger (both chosen in this stage)
+- **Outputs:** Monolith gantry converted to AWD; 48V rail wired; all 4 AB motors responding; all tools home and dock reliably; multi-tool print quality validated
+- **Acceptance criteria:** All 4 AWD motors move on 48V; QGL completes; all tools dock/undock reliably; tool offsets calibrated; print quality maintained across tools
 
 ---
 
 ## Open questions
 
-See /00-brief/questions.md
+See /plan/questions.md
 
 ## Constraints
 

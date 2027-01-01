@@ -1,5 +1,7 @@
 # Nevermore options for Thunderbird
 
+> **2027-01-01: probably none of these.** The user will probably make a custom filter together with the chamber heater. The Micro V6 in the model is a stand-in for the space. This page is background: the fan, carbon and fit notes still help with our own design. Heater limits: `reference/documentation/chamber-temperatures.md`.
+
 Research 2026-12-23. Sources: the Nevermore GitHub repos (`nevermore3d/Nevermore_Micro`, `nevermore3d/StealthMax`), LDO's Voron 2.4 docs (docs.ldomotors.com: printed part guide Rev D, build FAQ, wiring guide Rev D) and the Thunderbird Fusion model.
 
 ## Update 2026-12-29: options compared, not decided
@@ -8,7 +10,7 @@ The user may use something other than the kit's Nevermore. A Micro V6 is in the 
 
 | Option | Filter | Where | For and against |
 | --- | --- | --- | --- |
-| **Nevermore Micro V6** (recommended) | Carbon | Under the bed | Replaces the V5 Duo upstream. Same size, quieter, handles more heat, magnet-held cartridge. Needs 2x 5015 fans and 8x 6x3 mm magnets (the kit has 3x6) |
+| **Nevermore Micro V6** (best of the ready-made ones) | Carbon | Under the bed | Replaces the V5 Duo upstream. Same size, quieter, handles more heat, magnet-held cartridge. Needs 2x 5015 fans and 8x 6x3 mm magnets (the kit has 3x6) |
 | Nevermore Micro V5 Duo | Carbon | Under the bed | The kit has its hardware. Thin lids can warp |
 | SEPARATOR by Thejiral (Printables 590107) | Recirculating | Under the bed | Different design in the same spot. Fit not checked |
 | BentoBox | HEPA and carbon | Anywhere in the chamber | Catches particles too, but restricts airflow more. Needs a mount |

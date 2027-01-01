@@ -17,9 +17,9 @@ This build uses two independent frame modifications. They affect different extru
 
 ---
 
-## Key Dependency — CLEARED (2026-06-14)
+## Key dependency: cleared 2026-06-14
 
-Both blocking items are resolved, so extrusions and panels can now be ordered together:
+The two mods were checked against each other before the first extrusion order. Still to order: the 580 mm uprights, the front door extrusions, and the back, side and door panels. The top, deck and bottom cover panels are on hold (`panels/README.md`).
 
 1. ✅ Vorlong Y extension confirmed appropriately sized (Y=−71mm park → +100mm, ~29mm margin)
 2. ✅ DoomCube DXFs sourced, modified for Vorlong depth, and SendCutSend-validated

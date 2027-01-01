@@ -3,7 +3,7 @@
 > **2026-12-21:** the ASA-CF reprint is dropped (decisions.md). The corner blocks printed here are the final parts if they pass the dry-fit. ASA-CF steps below are history.
 
 **Created:** 2026-09-13
-**Purpose:** first print round for the Phase 1 structural frame parts, in ABS, to validate fit against the extrusions and Z-drive hardware before committing ASA-CF. Once fit is confirmed, reprint this same set in the final material (ASA-CF) per `print-staging/README.md`.
+**Purpose:** first print round for the Phase 1 structural frame parts, in ABS, to validate fit against the extrusions and Z-drive hardware before committing ASA-CF. Once fit is confirmed, reprint this same set in the final material (ASA-CF) per `print/README.md`.
 
 Printer: **Bambu P2S**. Print settings: same as the final-material spec below — only the material changes for this round (ABS instead of ASA-CF). Keep nozzle/walls/infill identical so the fit-check is representative of the final parts.
 
@@ -61,6 +61,6 @@ The `[a]` prefix only means accent colour. Print the base accents and lower caps
 
 - [ ] Dry-fit corner blocks + caps on the DoomCube-2 verticals and frame extrusions
 - [ ] Dry-fit Z-drive mounts on the Z motors + BZI V2.4 idlers
-- [ ] Dry-fit Monolith Z-joints with M5×30 spacers and M3×16 LP SHCS clamp screws (8× M3 heat-set inserts required — see stage-01 CONTEXT.md)
+- [ ] Dry-fit Monolith Z-joints with M5×30 spacers and M3×16 LP SHCS clamp screws (8× M3 heat-set inserts required — see `build/stage-1-frame-gantry.md`)
 - [ ] Note any dimensional or tolerance issues here before reprinting in ASA-CF
 - [ ] Once fit is confirmed, requeue this same 20-piece list in ASA-CF as the production set

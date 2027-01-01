@@ -14,8 +14,8 @@ Stage 2 complete — T0 installed, first print confirmed working.
 
 ## Inputs
 
-- [ ] Read: `/00-brief/brief.md` — target materials (Nylon, PA-CF, high-temp engineering plastics)
-- [ ] Read: `/03-workspace/stage-02-toolhead-t0/output/` — confirmed component stack and any config notes
+- [ ] Read: `/plan/brief.md` — target materials (Nylon, PA-CF, high-temp engineering plastics; day-to-day materials are open in `plan/questions.md`, chamber temperatures in `reference/documentation/chamber-temperatures.md`)
+- [ ] Read: `build/build-log.md` — confirmed component stack and any config notes
 - [ ] Klipper docs for: Beacon probe, Nitehawk SB, Leviathan v1.2 MCU, Galileo 2 G2E
 - [ ] Review: kit AB motor wiring from Stage 1 (A → Leviathan, B → Leviathan; 2WD Monolith on 24V)
 
@@ -29,17 +29,16 @@ Stage 2 complete — T0 installed, first print confirmed working.
 6. Run input shaper (resonance testing on the 2WD Monolith gantry) — record results as the single-tool baseline
 7. Tune pressure advance for primary materials: ABS/ASA first, then Nylon, then PA-CF
 8. Validate first layer and print quality across materials
-9. Back up final printer.cfg to `/05-final/`
+9. Back up final printer.cfg to `config/`
 
 ## Output
 
-- Create: `/03-workspace/stage-03-firmware-tuning/output/printer.cfg`
-- Create: `/03-workspace/stage-03-firmware-tuning/output/tuning-notes.md` — IS results, PA values per material, any config decisions
-- Copy final versions to: `/05-final/`
+- Create: `config/printer.cfg`
+- Create: `build/tuning-notes.md` — IS results, PA values per material, any config decisions
 - Criteria: Clean first layers at target temperatures; PA and IS tuned; config backed up
 
 ## Do not
 
 - Do not skip input shaper — this is a 350mm CoreXY, resonance matters
-- Do not start Stage 4 (Monolith AWD + StealthChanger) without a fully tuned, production-quality single-toolhead config
-- Do not tune for AWD or toolchanger motion in this stage — the gantry upgrade and StealthChanger are handled in Stage 4
+- Do not start Stage 4 (AWD and toolchanger) without a fully tuned, production-quality single-toolhead config
+- Do not tune for AWD or toolchanger motion in this stage — both are handled in Stage 4

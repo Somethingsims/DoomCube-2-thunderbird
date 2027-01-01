@@ -5,6 +5,8 @@ LDO notes reference the Official Voron V2.4 Assembly Manual as of **2023-07-04**
 > Notes in **[brackets]** are specific to this build's stack (Stealthburner + Rapido 2 Plus UHF + G2E, Beacon, Leviathan, Nitehawk SB, Monolith CNC gantry). Updated 2026-09-26; earlier bracket notes referred to Rapidoburner, which was dropped 2026-05-30.
 >
 > **[Build note — gantry]** The stock manual's A/B drive (p62+), gantry (p82+) and A/B belt (p124+) sections are replaced by the LDO Monolith manual (`ldo-monolith-gantry-v2-batch-2-plus.pdf`). The LDO notes for those pages below apply only where the Monolith manual doesn't cover the step.
+>
+> **[Build note — parts we don't use]** Deck supports (p29-30): DoomCube's panel frame holds the deck. Drag chains (p194-195): the build has an umbilical. Nevermore (p250-253, 256): probably a custom filter with the chamber heater (decisions.md 2027-01-01).
 
 ---
 

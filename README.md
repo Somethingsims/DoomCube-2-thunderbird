@@ -15,7 +15,7 @@ Status: printing frame parts. The printer isn't assembled yet, so nothing here h
 | Toolhead | Stealthburner, Phaetus Rapido 2 Plus UHF PT1000, LDO Galileo 2, Beacon, Nitehawk SB over USB |
 | Electronics | LDO Leviathan v1.2 |
 | Printed parts | Black ABS for the first build. Accent colours come later, at a rebuild after testing |
-| Planned | AWD on 48 V, then a toolchanger (system not chosen yet) |
+| Planned | A chamber heater and filter, a riser for the top door and later a tophat, AWD on 48 V, then a toolchanger (system not chosen yet) |
 
 ## What's different from a stock DoomCube 350
 
@@ -33,14 +33,16 @@ Status: printing frame parts. The printer isn't assembled yet, so nothing here h
 
 | You want | Look in |
 | --- | --- |
-| Parts to print (STEP; STL for parts already printed), with quantities and settings | `03-workspace/stage-01-frame-gantry-build/output/print-staging/` (start with its README) |
-| Panel DXFs for the Vorlong depth (8 sheets plus a bottom cover) | `01-reference/mods/doomcube-2/DXFs-350/` |
-| Leaf skirt lattice scripts and previews | `03-workspace/stage-01-frame-gantry-build/output/cannabis-skirt/` |
-| Frame specs and extrusion BOM | `03-workspace/stage-01-frame-gantry-build/input/` |
-| Build log | `03-workspace/stage-01-frame-gantry-build/output/build-log.md` |
-| Why each part was chosen | `02-planning/decisions.md` |
+| Parts to print (STEP; STL for parts already printed), with quantities and settings | `print/` (start with its README) |
+| Panel DXFs for the Vorlong depth (8 sheets plus a bottom cover) | `panels/` |
+| Leaf skirt lattice scripts and previews | `design/cannabis-skirt/` |
+| Frame specs, extrusion BOM and notes for each build stage | `build/` |
+| Build log | `build/build-log.md` |
+| Why each part was chosen | `plan/decisions.md` |
 | Current status and next steps | `CONTEXT.md` |
-| Open questions | `00-brief/questions.md` |
+| Open questions | `plan/questions.md` |
+| Manuals, mod files and component notes | `reference/` |
+| Retired prints, old panel files and the original DoomCube CAD | `archive/` |
 
 ## Fusion model
 
@@ -53,7 +55,7 @@ The full Fusion model, `Project Thunderbird.f3d`, is too big to keep in git. Dow
 ## Known issues
 
 - The Fusion model on the Releases page is from 2026-11-27. It still has the 530 mm frame, two-sheet panels and 600 mm bed rails (the real part is 570 mm, V2.4 manual p.18-20). The files in this repo match the current 580 mm frame.
-- The STEP files in `print-staging` already lie in print position. Parts you export from the Fusion model yourself open at odd angles, so lay them flat in the slicer.
+- The STEP files in `print` already lie in print position. Parts you export from the Fusion model yourself open at odd angles, so lay them flat in the slicer.
 - Leaf skirt ribs are 2.2 mm with 0.7 mm serrations. Test-print one piece on your nozzle first.
 
 ## Credits and license

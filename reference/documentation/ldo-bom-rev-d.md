@@ -158,7 +158,7 @@ Source: `V2.4 350 BOM (Rev. D) _ LDO Documentation.pdf`
 | Aluminium Handle | 2 |
 
 > **[Build note]** M5 Precision Spacers (1mm, ×46) replace M5 Shims throughout the build per LDO Build Notes.  
-> 6×3mm Neodymium Magnets are for Klicky Probe — not used. Can be saved for future mods.
+> 6×3mm Neodymium Magnets are for Klicky Probe — not used. Keep the 16 pieces for the chamber filter or other mods.
 
 ---
 

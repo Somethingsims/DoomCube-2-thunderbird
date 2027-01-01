@@ -1,86 +1,81 @@
-# Stage 4: Monolith AWD + StealthChanger Toolchanger Expansion
+# Stage 4: Monolith AWD and toolchanger
 
-> **Toolchanger reopened 2026-12-21 (decisions.md).** Phase B and the probe strategy below describe the StealthChanger plan and may be replaced. Don't buy shuttles, dock parts, dderg joints or extra Nitehawk SB boards until a system is chosen. Phase A (AWD) also needs a check then, since the dderg joints were picked for the Fysetc shuttle.
+> **The toolchanger isn't chosen** (reopened 2026-12-21, decisions.md). Phase B says what any changer has to meet. Don't buy shuttles, docks, XY joints or extra toolhead boards until it is. The earlier StealthChanger plan is kept in `reference/documentation/stealthchanger-plan.md`.
 
 ## What this stage does
 
-Two phases, in order:
+The machine arrives here as a tuned single-tool printer on the 2WD Monolith gantry. Two phases, in order:
 
-1. **Motion upgrade** — convert the LDO Monolith CNC gantry (installed in 2WD in Stage 1) to 4-motor 48V AWD: AWD front/rear motor mounts, dderg XY joints, LRS-100-48 rail, Leviathan Expansion Board, and the Fysetc CNC shuttle. The 9mm belts are already in place. Re-tune the machine after the conversion.
-2. **6-tool StealthChanger** — build out the StealthChanger / ModularDock toolchanger system, move T0 onto a shuttle, add 5 more tools, wire the USB toolhead fleet, and calibrate per-tool offsets.
-
-Both the AWD conversion and the toolchanger are installed in this stage — the machine arrives here as a tuned single-tool **2WD Monolith** printer from Stage 3.
-
-> **Frame note:** the DoomCube-2 4040-class verticals are one of the layouts the Monolith manual lists for AWD **Full Travel (FT)** mode (manual p.6-8), so NP mode and the Z-belt relocation may not be needed. Confirm against the manual before printing AWD parts.
+1. **Phase A, motion:** convert the gantry to 4-motor AWD on 48 V, then tune again.
+2. **Phase B, toolchanger:** choose a system, install it, add tools and calibrate their offsets.
 
 ## Status
 
-[ ] Not started  [ ] In progress  [ ] Complete
+[x] Not started  [ ] In progress  [ ] Complete
 
 ## Prerequisite
 
-Stage 3 complete — machine fully tuned, printing reliably in target materials.
+Stage 3 complete and signed off in `plan/feedback.md`: fully tuned, printing reliably in the target materials.
 
-## Inputs
+## Read first
 
-- [ ] Read: `/00-brief/brief.md` — volume preservation constraint, 6-tool requirement
-- [ ] Read: `/02-planning/decisions.md` — toolchanger system (StealthChanger confirmed), probe strategy (3-layer)
-- [ ] Read: `/03-workspace/stage-01-frame-gantry-build/input/frame-spec-vorlong.md` — enlarged frame dimensions and docking clearance
-- [ ] Read: `/03-workspace/stage-03-firmware-tuning/output/printer.cfg` — current working config (base for toolchanger additions)
-- [ ] Read: `/01-reference/documentation/stealthchanger-faq.md` — tool count formula, preload adjustment, alignment macros
+- `plan/brief.md`: constraints
+- `plan/decisions.md`: 48 V power and toolchanger rows
+- `build/frame-spec-vorlong.md`: frame dimensions and docking clearance
+- `config/printer.cfg`: the working config from Stage 3
+- `plan/umbilical-plan.md` and `plan/top-section-plan.md`: what's above the gantry
 
-## Electronics architecture (installed in this stage)
+## What a toolchanger has to meet
 
-**Power:**
+| Requirement | Why |
+| --- | --- |
+| Full 350 x 350 x 350 mm print volume | Project constraint |
+| Docks within the 100 mm that Vorlong adds at the front | The frame is already sized for it |
+| Works with the Monolith belt path, 9 mm belts and an MGN12H X rail | The gantry is staying |
+| Carries the Stealthburner, or the cost of changing toolheads is accepted | T0 is a Stealthburner with a Rapido 2 Plus UHF |
+| Chamber of 60 to 65 °C and a nozzle up to 350 °C | Nylon and PA-CF (`reference/documentation/chamber-temperatures.md`) |
+| USB toolhead boards | The Leviathan CAN port stays reserved |
+| One umbilical per tool, to a fixed exit at the top rear | The top is kept free for this |
+| Stable on Voron 2.4 with Klipper, with other people running it | We want a working printer |
 
-- 24V logic rail: kit LRS-200-24 — carried over from Stage 1
-- 48V motor rail: LRS-100-48 — added in this stage (feeds only TMC5160 Vmot; common ground with 24V)
-- Leviathan Expansion Board — added in this stage (2× TMC5160 for the 4th AB pair; Leviathan v1.2 alone has only 7 stepper outputs, AWD needs 8)
+Checked so far: Bondtech INDX (2026-12-21) is limited to 60 °C ambient and a 300 °C nozzle, and its adapter is listed for 6 mm belts, so it misses three of these.
 
-**Toolhead boards (6× Nitehawk SB):**
+To decide with the system: number of tools, toolhead boards and USB hub, how each tool gets its Z 0, and how XY offsets are measured.
 
-- Nitehawk SB communicates via **USB, not CAN**
-- All 6 boards connect via USB hub — Nitehawk-Hexa (questions.md says LDO, this file said DraftShift; confirm maker and availability before Stage 4)
-- 1 Nitehawk SB in LDO kit (T0); purchase 5 more before this stage
+## Electronics added here
 
-## Probe strategy (resolved)
+- **48 V rail:** LRS-100-48, motor power only. Logic stays on the kit's 24 V LRS-200-24, with a common ground.
+- **Leviathan Expansion Board:** 2x TMC5160. The Leviathan has 7 stepper outputs and AWD needs 8.
+- **Toolhead boards:** USB, through a hub. T0 keeps its Nitehawk SB.
 
-Three-layer probing — each component has a distinct role:
+## Phase A: AWD
 
-- **Beacon (T0)** — bed mesh and Z homing; on T0 Stealthburner only
-- **OptoTap (all tools, baked into StealthChanger)** — StealthChanger's own per-tool nozzle-contact probe (opto board + backplate flexure); NOT Voron TAP. Establishes each tool's Z. T0 also carries an OptoTap once it's an SC tool; whether T0's Z=0 is driven by its OptoTap or its Beacon Contact is an open config choice to lock against a reference config in this stage.
-- **Sexball probe** — dedicated calibration tool in its own dock; used for precise XY inter-tool offset calibration
+> The DoomCube-2 verticals are one of the layouts the Monolith manual lists for AWD **Full Travel (FT)** mode (p.6-8), so NP mode and moving the Z belts may not be needed. Confirm it before printing AWD parts.
 
-## Process
+1. Choose the XY joints. The dderg joints were picked for the StealthChanger shuttle, so check whether the joints in the LDO kit work for AWD with the chosen changer.
+2. Confirm the motor part number with LDO. The notes list both `LDO-42STH48-2504AH` (S45R, long shaft) and `LDO-42STH48-2804`, and neither has been checked.
+3. Install the AWD front and rear motor mounts, the 4 motors and the 9 mm belts on the AWD path.
+4. Wire the 48 V rail and the expansion board. Check the common ground.
+5. Update `config/printer.cfg` for the TMC5160 drivers: sense resistor, current and 48 V. Confirm all 4 A/B motors respond and QGL completes.
+6. Run input shaper again and check print quality before adding tools.
 
-### Phase A — Monolith AWD motion upgrade
+## Phase B: toolchanger
 
-1. Replace the 2WD XY joints with dderg XY joints (mount upside-down per decisions.md 2026-06-09; accounts for −2mm front Y travel in dock positions) and install the AWD front/rear motor mounts
-2. Install 4× S45R long-shaft AB motors and re-route the 9mm belts for the AWD path
-3. Wire the 48V rail (LRS-100-48) and Leviathan Expansion Board (2× TMC5160); confirm common ground with 24V
-4. Update printer.cfg for 4-motor AWD (TMC5160 sense_resistor, current, 48V Vmot); confirm all 4 AB motors respond and QGL completes
-5. Re-run input shaper on the AWD gantry; re-validate print quality before adding tools
-
-### Phase B — 6-tool StealthChanger
-
-1. Confirm ModularDock standard frame variant is compatible with Vorlong depth (resolved — see frame-spec-vorlong.md)
-2. Print and install ModularDock hardware for 6 tool positions; install StealthChanger docking row
-3. Install StealthChanger coupler system: 6× Fysetc CNC Shuttles, backplates, endstop hardware; move T0 off the stock carriage onto a shuttle
-4. Install CableManagement umbilical system: 6 umbilicals, FannyPack, ECAS panel
-5. Wire 5 additional Nitehawk SB boards; connect all 6 to Nitehawk-Hexa USB hub
-6. Configure Klipper for toolchanger macros (tool pickup, dock, offset calibration per tool)
-7. Run Sexball probe calibration — establish XY inter-tool offsets for all 6 tools
-8. Validate all 6 tools home and dock reliably; run multi-tool test print
+1. Choose the system against the table above and record it in `plan/decisions.md`.
+2. Model the docks, the tools and their umbilicals in Thunderbird. Check clearance to the door, the skirts and the top before buying.
+3. Settle what's needed above the gantry: the riser or the tophat.
+4. Print and install the docks. Move T0 over first and get it printing again before adding a second tool.
+5. Add the remaining tools one at a time: umbilical, board, config and offsets.
+6. Run a multi-tool test print.
 
 ## Output
 
-- Update: `/03-workspace/stage-03-firmware-tuning/output/printer.cfg` — add toolchanger macros and per-tool config
-- Create: `/03-workspace/stage-04-toolchanger/output/toolchanger-notes.md` — dock tuning, offset data, build notes
-- Copy final versions to: `/05-final/`
-- Criteria: All tools dock/undock reliably; print quality maintained across tools; per-tool offsets calibrated
+- Update: `config/printer.cfg`
+- Create: `build/toolchanger-notes.md` with dock tuning, offsets and build notes
+- Done when: every tool docks and undocks reliably, offsets are calibrated and print quality holds across tools
 
 ## Do not
 
-- Do not start without Stage 3 fully complete and signed off in `/04-review/feedback.md`
-- Do not reduce print volume below 350mm XYZ
-- Do not purchase 5× additional Nitehawk SB without confirming Nitehawk-Hexa USB hub availability first
+- Do not start before Stage 3 is signed off
+- Do not reduce print volume below 350 mm in X, Y or Z
+- Do not buy toolhead boards before the USB hub for them is confirmed available

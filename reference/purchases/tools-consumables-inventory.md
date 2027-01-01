@@ -1,6 +1,6 @@
 # Tools & Consumables Inventory — On Hand
 
-Personal tools and consumables already owned, outside the LDO kit contents (see `01-reference/documentation/ldo-bom-rev-d.md` for kit BOM). Logged from product photos, 2026-08-14.
+Personal tools and consumables already owned, outside the LDO kit contents (see `reference/documentation/ldo-bom-rev-d.md` for kit BOM). Logged from product photos, 2026-08-14.
 
 ## Precision / Measuring
 
@@ -73,7 +73,7 @@ On top of the LDO kit's own fasteners.
 
 ## Gap check against Stage 1 build
 
-Per `03-workspace/stage-01-frame-gantry-build/` and prior conversation:
+Per `build/` and prior conversation:
 
 - ✅ Calipers — have
 - ✅ Bit driver / manual hex set — have (titanium L-key set above); Wera/Bondhus T-handle upgrade optional

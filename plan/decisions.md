@@ -1,5 +1,7 @@
 # Decision Log
 
+> Folder paths in rows before 2027-01-01 are from the old layout. The first row of that date lists the new ones.
+
 | Date | Decision | Rationale | Alternatives considered |
 |------|----------|-----------|------------------------|
 | 2026-05-16 | LDO kit as base (not Siboor or Formbot) | LDO aligns with Leviathan + Nitehawk SB CAN stack; cleaner out-of-box integration | Siboor (mechanical only), Formbot |
@@ -60,3 +62,9 @@
 | 2026-12-31 | **Top section:** the skirts stay on top, and a hinged top door with two poly sheets sits in a tray formed by the flanges at the skirt lip. The back and side top flanges are two pieces each (panel flange and tray strip) so they print without support. Handle at the front, hinges at the back, no magnets. | User decision over several rounds; fine for now, except the screw tabs on the door frame, which get redesigned before printing. Details in `02-planning/top-section-plan.md`. | Lid on separate clips; one flat sheet on a ledge; one-piece flanges with a leg into the chamber |
 | 2026-12-31 | **The front door is 578 mm tall**, 2 mm less than the frame, for 1 mm of clearance at the top and bottom. Its own extrusions are 2x `HFSB5-2020-578-LCP-RCP` and 2x `HFSB5-2020-428-TPW`, to order. | At 580 mm it touched the flanges above and below. The door extrusions were in no order record. | 580 mm door |
 | 2026-12-31 | **Parts for printing are STEP files**, lying in print position. No sliced projects in the repo; the user slices. | User decision. | STL files and ready-made Bambu Studio projects |
+| 2027-01-01 | **Folders reorganized** to `print/`, `panels/`, `build/`, `plan/`, `design/`, `reference/` and `archive/`. Rows above this one use the old paths: `03-workspace/stage-01-frame-gantry-build/output/print-staging` is `print`, its `output/retired` is `archive/retired-prints`, `01-reference` is `reference`, `01-reference/mods/doomcube-2/DXFs-350` is `panels`, and `00-brief`, `02-planning` and `04-review` are `plan`. The empty stage 5 and 6 folders are deleted. | User asked for current files to be easier to reach. | Keep the staged folders |
+| 2027-01-01 | **Chamber filter: probably our own design, made together with the chamber heater.** The Nevermore Micro V6 in the model is only a stand-in, and the kit's V5 Duo isn't planned. | User. Not final. | Nevermore Micro V6, kit V5 Duo, StealthMax (`reference/documentation/nevermore-options.md`) |
+| 2027-01-01 | **Top: probably a riser that lifts the top door first, then a tophat of our own design.** Heights not set. Replaces the 250 mm DraftShift tophat plan of 2026-05-31 and the 200 mm suggestion in the top section plan. | User: the filament path needs some room at the top before the move to a tophat. | DraftShift Tophat; going straight to a tophat |
+| 2027-01-01 | **Nitehawk-36 is kept as a spare.** | User. Its uses, on and off a toolhead, are in `reference/components/nitehawk-36-uses.md`; none chosen. | Return it; hold it for a 36 mm tool |
+| 2027-01-01 | **Stage 4 docs don't assume a toolchanger.** They list what any system has to meet. The StealthChanger plan is one reference note, `reference/documentation/stealthchanger-plan.md`. | User. The system has been open since 2026-12-21. | Keep the StealthChanger steps in the stage file |
+| 2027-01-01 | **No new Fusion model release on GitHub until the top door joints are redesigned.** | User. | Publish the current model now |

@@ -2,11 +2,11 @@
 
 **This file is the master list of printed parts.** Other docs point here. Updated 2026-12-31.
 
-**What's printed for this build:** stock DoomCube-2 350 (rounded corners) plus stock Voron 2.4 R2 for everything DoomCube doesn't replace, lengthened in Y for Vorlong, on the LDO Monolith CNC gantry (2WD, FT, milled Z joints). Bought parts replace printed ones where we have them. A part modified for this build replaces the original, and the original goes to `../retired/` (its README says what replaced what). decisions.md 2026-12-23.
+**What's printed for this build:** stock DoomCube-2 350 (rounded corners) plus stock Voron 2.4 R2 for everything DoomCube doesn't replace, lengthened in Y for Vorlong, on the LDO Monolith CNC gantry (2WD, FT, milled Z joints). Bought parts replace printed ones where we have them. A part modified for this build replaces the original, and the original goes to `archive/retired-prints/` (its README says what replaced what). decisions.md 2026-12-23.
 
 Printer: **Bambu P2S**. **Material: black ABS for every part**, `[a]` parts included (decisions.md 2026-12-21). `[a]` marks parts the mods print in an accent colour; those get reprinted in colour at the rebuild after functional testing.
 
-> **Not exported until the top section is approved** (`02-planning/top-section-plan.md`): the new top flanges, the top door frame and the 12 top leaf skirt mains. The old top deck frame (12 pieces) is no longer in the design; its STLs are in `../retired/top-deck-frame/`.
+> **Not exported until the top section is approved** (`plan/top-section-plan.md`): the new top flanges, the top door frame and the 12 top leaf skirt mains. The old top deck frame (12 pieces) is no longer in the design; its STLs are in `archive/retired-prints/top-deck-frame/`.
 
 ## Status at a glance
 
@@ -77,7 +77,7 @@ Structural: the Z motor drive at each corner, under continuous belt tension. The
 
 The stock R2 `z_drive_baseplate` is not used: the DoomCube main sits directly against the bottom extrusion, and the rubber foot the baseplate carried moves to the DoomCube lower corner cap.
 
-The trimmed Thunderbird exports of the main and retainer are retired (`../retired/02-thunderbird-z-drives/`). Fit-check one assembled corner with the milled Monolith Z joint, and check for cracks after tensioning the belts.
+The trimmed Thunderbird exports of the main and retainer are retired (`archive/retired-prints/02-thunderbird-z-drives/`). Fit-check one assembled corner with the milled Monolith Z joint, and check for cracks after tensioning the belts.
 
 ### Hybrid Z joints: printed, not used
 
@@ -106,13 +106,13 @@ The Z idlers go at the **top** of each Z belt, upside down, because the drives a
 
 | File | Qty | Source |
 | --- | --- | --- |
-| `z_tensioner_bracket_a_x2_dc.stl` | 2 | DoomCube repo `STLs/Z_Idlers/` (restored from git history to `01-reference/mods/doomcube-2/STLs/Z_Idlers/`) |
+| `z_tensioner_bracket_a_x2_dc.stl` | 2 | DoomCube repo `STLs/Z_Idlers/` (restored from git history to `reference/mods/doomcube-2/STLs/Z_Idlers/`) |
 | `z_tensioner_bracket_b_x2_dc.stl` | 2 | same |
 | `[a]_z_tensioner_bracket_x4_9mm_dc.stl` | 4 | same. The `_pinned` variant is for the Pins mod; not used |
 
 ### Monolith parts
 
-Printed parts the LDO Monolith CNC kit needs in this configuration (2WD, FT rear mounts, milled Z joints). Sources: `Monolith3D/LDO_Monolith_Gantry_Kits` (CC BY-NC-SA 4.0) and `Monolith3D/Monolith_Gantry`. Copies kept in `01-reference/mods/monolith-gantry/`.
+Printed parts the LDO Monolith CNC kit needs in this configuration (2WD, FT rear mounts, milled Z joints). Sources: `Monolith3D/LDO_Monolith_Gantry_Kits` (CC BY-NC-SA 4.0) and `Monolith3D/Monolith_Gantry`. Copies kept in `reference/mods/monolith-gantry/`.
 
 | File | Qty | Why |
 | --- | --- | --- |
@@ -126,17 +126,17 @@ Not needed: `LDO_9mm_VT_NP_spacer`, `V2_Z_idler_spacer`, `Printed_Hybrid_V2_Z_jo
 
 ## 02-electronics-bay: ABS, 0.4mm
 
-Stock R2 electronics bay parts the LDO kit doesn't already supply. The kit's printed parts include the Leviathan brackets, 4 DIN clips, bed WAGO mount and DIN end caps (`01-reference/documentation/ldo-bom-rev-d.md`), so those aren't staged.
+Stock R2 electronics bay parts the LDO kit doesn't already supply. The kit's printed parts include the Leviathan brackets, 4 DIN clips, bed WAGO mount and DIN end caps (`reference/documentation/ldo-bom-rev-d.md`), so those aren't staged.
 
 | File | Qty | Source | Note |
 | --- | --- | --- | --- |
 | `lrs_200_psu_bracket_x2.stl` | 2 | stock R2 `Electronics_Bay/` | LRS-200-24 (kit PSU). Stage 4 adds an LRS-100-48 |
 | `deck_spacer_x4.stl` | 4 | custom, modeled in Thunderbird | Already printed. Goes through the 17 mm deck holes between a bed rail and a DIN rail. 23 mm long, M5x30 BHCS |
 | `plug_panel_iec_switch_1mm_x1.stl` | 1 | Thunderbird panel plus the stock Voron `power_inlet_IECGS_1mm` cutout | For the LDO kit's combined socket, switch and fuse. Replaces the filtered-inlet panel, which that part doesn't fit. Keeps the network jack opening |
-| `bottom_cover_post_x6.stl` | 6 | custom, `../electronics-bay/bottom-cover-post.step` | Holds the bottom cover. The foot goes under the skirt flange on an existing M3 skirt screw, which has to be 5 mm longer (M3x20 suggested, check at assembly). M3 heat-set insert in the bottom end. Prints on its side |
+| `bottom_cover_post_x6.stl` | 6 | custom, `design/electronics-bay/bottom-cover-post.step` | Holds the bottom cover. The foot goes under the skirt flange on an existing M3 skirt screw, which has to be 5 mm longer (M3x20 suggested, check at assembly). M3 heat-set insert in the bottom end. Prints on its side |
 | `wago_221-415_din_mount_x1.stl` | 1 | stock R2 WAGO mount with a flat back | Screws onto the kit's 4th DIN clip with 2 M2x10 self-tapping screws, before the WAGOs go in. The stock mount needs a frame face that the DoomCube deck covers |
 
-DoomCube moves the low-voltage electronics to the top and keeps high voltage at the bottom (DoomCube README). **Thunderbird won't follow that** (decision 2026-12-23): the top is kept free for the toolchanger umbilicals and a tophat that extends upward, so the electronics bay is a custom layout. Everything goes underneath, closed by a bottom cover (2026-12-24). The layout is in `../electronics-bay/electronics-bay-layout.svg`; cover and components are modeled in Thunderbird. The Raspberry Pi mounts on the Leviathan (LDO), so it needs no bracket.
+DoomCube moves the low-voltage electronics to the top and keeps high voltage at the bottom (DoomCube README). **Thunderbird won't follow that** (decision 2026-12-23): the top is kept free for the toolchanger umbilicals and a tophat that extends upward, so the electronics bay is a custom layout. Everything goes underneath, closed by a bottom cover (2026-12-24). The layout is in `design/electronics-bay/electronics-bay-layout.svg`; cover and components are modeled in Thunderbird. The Raspberry Pi mounts on the Leviathan (LDO), so it needs no bracket.
 
 ## 03-belt-covers-and-door-handle: ABS, 0.4mm, 4/4/15%, cosmetic
 
@@ -148,7 +148,7 @@ DoomCube moves the low-voltage electronics to the top and keeps high voltage at 
 
 They close the corner notches in the **bottom deck** where the Z belts come up from the drives, between the chamber and the electronics bay. They moved there with the drives on 2026-12-30. Z height is unchanged by Vorlong, so the stock files fit.
 
-Placed in Thunderbird 2026-12-23 (`Z Axis/Z Belt Covers (DoomCube)`), using DoomCube's own `CAD/Doors and Side Panels/z_belt_cover_non_reflectix.step` (now in `01-reference/mods/doomcube-2/CAD/`):
+Placed in Thunderbird 2026-12-23 (`Z Axis/Z Belt Covers (DoomCube)`), using DoomCube's own `CAD/Doors and Side Panels/z_belt_cover_non_reflectix.step` (now in `reference/mods/doomcube-2/CAD/`):
 
 - The plate goes on top of the bottom frame extrusions, flush with the outside of the frame. The curved wall points down into the deck notch.
 - Two M3 holes per cover: one into the side extrusion and one into the front or rear extrusion, so M3 T-nuts. The length isn't in DoomCube's docs; M3x8 is a starting guess [check at fit].
@@ -177,7 +177,7 @@ The STEP files open lying flat, in print position. Every one was compared with t
 
 ### 05-panel-skirt-flanges-0.8: ABS, 0.8mm HF, 0.4 mm layers, 4/4/15%
 
-Bottom flanges only. The top flanges were redesigned (`02-planning/top-section-plan.md`) and get exported once the user approves them.
+Bottom flanges only. The top flanges were redesigned (`plan/top-section-plan.md`) and get exported once the user approves them.
 
 | File | Qty | Source |
 |---|---|---|
@@ -230,7 +230,7 @@ Each skirt piece is three prints: the **main** (leaf lattice face), the **accent
 | `center_146_backing_panel_x3.step` | 3 | |
 | `center_246_backing_panel_x4.step` | 4 | |
 
-The 12 top mains aren't exported: their lips changed with the top section, and the old STLs are in `../retired/top-leaf-skirts/`. Totals with them: 24 mains (incl. power inlet), 23 accents, 23 panels. The mains lie **lattice face down** in the STEP files; standing on the flange, the leaf tips would start in mid-air. Print one leaf main as a test first (cannabis-skirt README): ribs are 2.2 mm and the serrations 0.7 mm deep, so check them on the nozzle you plan to use. The Blank skirt set in Thunderbird is not exported.
+The 12 top mains aren't exported: their lips changed with the top section, and the old STLs are in `archive/retired-prints/top-leaf-skirts/`. Totals with them: 24 mains (incl. power inlet), 23 accents, 23 panels. The mains lie **lattice face down** in the STEP files; standing on the flange, the leaf tips would start in mid-air. Print one leaf main as a test first (cannabis-skirt README): ribs are 2.2 mm and the serrations 0.7 mm deep, so check them on the nozzle you plan to use. The Blank skirt set in Thunderbird is not exported.
 
 Fusion source: `Skirts/Leaf Skirts` and `Skirts/Unique Skirt Sections/Power Inlet Section`. Export and grouping scripts were one-off (session 2026-11-10); to redo, copy the body into a scratch document, turn it to its print position and use `exportManager.createSTEPExportOptions`.
 
@@ -246,7 +246,7 @@ Fusion source: `Skirts/Leaf Skirts` and `Skirts/Unique Skirt Sections/Power Inle
 
 | Item | Status |
 | --- | --- |
-| Nevermore Micro V5 Duo | Under the bed between the bed extrusions; the V2 plenum is 130 mm wide, which matches Thunderbird's 130 mm gap. Needs a 5015 fan (not in the kit) and carbon. Read LDO's guide (`ldomotion.com/guides/nevermore-v5-duo---v24`) before printing. See `01-reference/documentation/nevermore-options.md` |
+| Chamber filter | Probably a custom one, designed together with the chamber heater (user, 2027-01-01). The kit's Nevermore V5 Duo isn't planned, so there's nothing to print yet. Background: `reference/documentation/nevermore-options.md` |
 | Cable routing | **Umbilical** (decision 2026-12-23), for the future multi-tool setup. No drag chains: the LDO kit chains are spares. Toolhead umbilical parts come with the toolhead work (Stage 2); the A/B motors and endstops on the Monolith gantry still need a route (Monolith cable clips in `optional-cable-clips` are one option) |
 | Electronics bay | Modeled in Thunderbird 2026-12-24. Airflow decided 2026-12-29: slits in the front of the bottom cover and skirts, fans at the back behind the leaf skirts. Still to do: model both, earth connection for the bottom cover |
 | Bottom cover for the bay | Modeled and in the panel cut list (`bottom-cover.dxf`, 2026-12-24), not ordered. The kit's 469 x 469 mm bottom panel is 100 mm short in Y, so it isn't used |
@@ -254,4 +254,4 @@ Fusion source: `Skirts/Leaf Skirts` and `Skirts/Unique Skirt Sections/Power Inle
 | Door hinges | Misumi HHPSN5 metal hinges (bought); the hinge-side door frame edge in `07-door-frame-0.8` has the recess |
 | 12864 display and hour meter skirt sections | Hidden in Thunderbird, not part of the current skirt layout |
 
-Retired and replaced parts: `../retired/README.md`.
+Retired and replaced parts: `archive/retired-prints/README.md`.

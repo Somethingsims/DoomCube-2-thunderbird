@@ -66,7 +66,7 @@ Vorlong extends the **Y axis** (front-to-back depth). A panel only changes if it
 - **Side panels** (Y-Z plane — left/right): their width *is* the Y depth → **+100mm**.
 - **Back and door panels** (X-Z plane — width is the X axis): Vorlong does **not** touch X → **no change**.
 
-**Final modified DXFs (done 2026-06-14)** in `01-reference/mods/doomcube-2/DXFs-350/`; originals preserved in `archive/`. The repo ships one shared `side_back` rectangle for sides + back, and a stray plain `cover_panel_topbottom` that is **not** a panel in the CAD (dropped). Five panel files cut from coordinates edited directly (not scaled): +100mm applied to the **depth** axis only.
+**Final modified DXFs (done 2026-06-14)** in `panels/`; originals preserved in `archive/panels/`. The repo ships one shared `side_back` rectangle for sides + back, and a stray plain `cover_panel_topbottom` that is **not** a panel in the CAD (dropped). Five panel files cut from coordinates edited directly (not scaled): +100mm applied to the **depth** axis only.
 
 | Panel (final file) | Qty (sheets) | Size (mm) | Vorlong | Cutouts |
 |--------------------|--------------|-----------|---------|---------|
@@ -92,13 +92,15 @@ DoomCube-2 has ~136 STLs. Required for this build (filter for 350mm + 404020 pro
 - Panel frame edges and clips for 4040 groove system
 - Door hardware: one printed handle; the hinges are Misumi metal ones
 
-> Black ABS. Quantities, settings and status are in `output/print-staging/README.md`, the master list.
+> Black ABS. Quantities, settings and status are in `print/README.md`, the master list.
 
 > Door hinges: Misumi HHPSN5 metal hinges.
 
 ---
 
-## StealthChanger Clearance — Confirmed Non-Issue
+## Toolchanger clearance
+
+Checked for StealthChanger. Check it again once a toolchanger is chosen.
 
 DoomCube skirts are at the **base** of the printer. ModularDock mounts at **gantry height** on the front X extrusion. These are different vertical zones — no interference between DoomCube aesthetics and the toolchanger dock system.
 
@@ -106,7 +108,7 @@ DoomCube skirts are at the **base** of the printer. ModularDock mounts at **gant
 
 ## Open Items Before Ordering
 
-> Updated 2027-01-01: still to order are the 580 mm uprights, the front door extrusions (both above) and the SendCutSend panels. Current panel list: `01-reference/mods/doomcube-2/DXFs-350/README-vorlong-cutlist.md` (9 sheets with the bottom cover).
+> Updated 2027-01-01: still to order are the 580 mm uprights, the front door extrusions (both above) and the SendCutSend panels. Current panel list: `panels/README.md` (9 sheets with the bottom cover).
 
 | Item | Action |
 |------|--------|
@@ -115,4 +117,4 @@ DoomCube skirts are at the **base** of the printer. ModularDock mounts at **gant
 | Skirt style | **Resolved:** Thunderbird Leaf skirts |
 | Door hardware | **Resolved:** Misumi HHPSN5 metal hinges plus the DoomCube printed handle |
 | Front clearance sizing | **Resolved:** Vorlong +100 mm; those extrusions are on hand |
-| Panel clip / 4040 groove fastener spec | **Resolved (2026-08-14)** — DoomCube-2 repo has no unique fastener BOM; README defers to standard Voron 2.4 hardware (M3 heat-sets, M3 SHCS) for all panel clips. Fully covered by LDO kit BOM + on-hand inventory (see `01-reference/purchases/tools-consumables-inventory.md`). Only discrete spec in repo: door hinges are Misumi HHPSN5-SET (silver) or HHPBSN5-SET (black), qty 2 each — needed only if skipping printed hinges. |
+| Panel clip / 4040 groove fastener spec | **Resolved (2026-08-14)** — DoomCube-2 repo has no unique fastener BOM; README defers to standard Voron 2.4 hardware (M3 heat-sets, M3 SHCS) for all panel clips. Fully covered by LDO kit BOM + on-hand inventory (see `reference/purchases/tools-consumables-inventory.md`). Only discrete spec in repo: door hinges are Misumi HHPSN5-SET (silver) or HHPBSN5-SET (black), qty 2 each — needed only if skipping printed hinges. |

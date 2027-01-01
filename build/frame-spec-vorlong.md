@@ -9,6 +9,8 @@
 
 ## Why Vorlong
 
+> The docking figures in this file come from StealthChanger, the system planned when the frame was chosen. The toolchanger was reopened 2026-12-21, and the frame is built to this size either way: any changer has to dock within the 100 mm (`build/stage-4-awd-toolchanger.md`). StealthChanger notes: `reference/documentation/stealthchanger-plan.md`.
+
 StealthChanger front-docks tools at the front of the printer. The gantry needs forward clearance to mate with parked tools. Two documented approaches:
 
 - **DoorBuffer** — a printed crossbar that attaches to the existing front frame, recovering some forward space without modifying the frame. Compatible with ModularDock (incompatible with "stubby" dock variant). Simpler, smaller footprint.
@@ -89,11 +91,11 @@ Stealthburner is **Standard / 60mm-class** per stealthchanger.com toolhead listi
 
 **6 tools fit on the stock 470mm front extrusion. No X extension required.**
 
-> **Open (2026-09-26):** the StealthChanger FAQ clipping lists Stealthburner at 76mm per tool, which gives 5 tools on 470mm. Confirm the Stealthburner dock pitch before Stage 4 ordering. See questions.md.
+> **Open (2026-09-26):** the StealthChanger FAQ clipping lists Stealthburner at 76mm per tool, which gives 5 tools on 470mm. It only matters if StealthChanger is chosen.
 
 ### Z-axis — no change
 
-Vorlong itself needs no Z frame change. This build uses 580 mm uprights anyway, for the full 350 mm of Z with the Monolith gantry (decisions.md 2026-12-30). The Tophat (+200mm Z) is a separate future upgrade — no frame modification required.
+Vorlong itself needs no Z frame change. This build uses 580 mm uprights anyway, for the full 350 mm of Z with the Monolith gantry (decisions.md 2026-12-30). A riser under the top door and later a tophat are separate upgrades with no change to the frame (`plan/top-section-plan.md`).
 
 ---
 
@@ -163,7 +165,7 @@ Since the kit hasn't been assembled yet, build the extended frame from the start
 2. Substitute 570mm extrusions for the 6 frame A positions when building top and bottom frame rectangles.
 3. Substitute 550mm extrusions for the 2 gantry crossmember positions during gantry assembly.
 4. Install 500mm MGN9H Y rails during gantry assembly.
-5. Skirts: use the Thunderbird Leaf skirts (`output/print-staging/08-leaf-skirts/`). The Vorlong skirts are retired because they don't fit the DoomCube corners.
+5. Skirts: use the Thunderbird Leaf skirts (`print/08-leaf-skirts/`). The Vorlong skirts are retired because they don't fit the DoomCube corners.
 6. Order custom panels after DoomCube DXF modifications are done — use Vorlong DXF files as starting point, then apply DoomCube panel groove adjustments.
 
 **Squareness check:** Frame is now rectangular (470mm × 570mm in XY). Top face diagonal = √(470² + 570²) = **738.8mm** — both diagonals must match.
@@ -178,4 +180,4 @@ Since the kit hasn't been assembled yet, build the extended frame from the start
 | Front clearance sizing | ✅ Resolved — +100mm is appropriately sized, not over-compensating. Confirmed via Y=−71mm reference config analysis above. |
 | Belt surplus check | 9mm belts now (Monolith). Need ~2200mm per AB belt; measure the bundled 9mm belt + kit 9mm belt before assembly. Tracked in questions.md. |
 | Vorlong STLs | ✅ Not needed: the Thunderbird Leaf skirts replace the Vorlong skirts |
-| ModularDock frame height | "Standard frame" vs "short frame" is about **tool height compatibility**, not Vorlong. Stealthburner/XOL require standard frame. Confirm correct variant when ordering ModularDock parts. |
+| ModularDock frame height | "Standard frame" vs "short frame" is about **tool height compatibility**, not Vorlong. Stealthburner/XOL require standard frame. Only matters if StealthChanger is chosen. |

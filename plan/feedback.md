@@ -11,4 +11,4 @@ After each stage, record your feedback here before moving to the next stage.
 | Stage 1 — Frame + Gantry Build | | | |
 | Stage 2 — Toolhead T0 Install | | | |
 | Stage 3 — Firmware & Tuning | | | |
-| Stage 4 — StealthChanger | | | |
+| Stage 4 — AWD + toolchanger | | | |

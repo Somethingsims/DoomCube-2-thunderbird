@@ -1,6 +1,6 @@
 # Top section and tophat plan
 
-**Status 2026-12-31: the user is fine with the modeled tray and double-pane top door for now.** Before anything is exported or printed, the 7 screw tabs that join the door frame pieces need a redesign: the user doesn't like them. Don't export the top parts until then. The tophat isn't modeled. The cut list and `top-panel.dxf` still have the old top panel.
+**Status 2026-12-31: the user is fine with the modeled tray and double-pane top door for now.** Before anything is exported or printed, the 7 screw tabs that join the door frame pieces need a redesign: the user doesn't like them. Don't export the top parts until then. Next, probably a riser that lifts the top door for the filament path, and later a tophat of our own design (user, 2027-01-01). Neither is modeled. The cut list and `top-panel.dxf` still have the old top panel.
 
 ## What the user asked for
 
@@ -38,6 +38,17 @@ Printing (suggested, needs a test print). The goal is easy printing, not less pl
 
 - **Umbilical conflict, not solved:** a 550 mm umbilical with both glands pointing up stands about 180 to 300 mm above the gantry (calculated shape, no gravity). At Z 350 that is 57 to 182 mm above z 325; the door's underside is at z 322. With the toolhead at the back it touches the door from about Z 165. The toolhead itself clears the door by about 37 mm at Z 350.
 
+## Riser, then tophat (user, 2027-01-01)
+
+The user will probably add a riser that lifts the lid, to give the filament path some room at the top, before moving to a tophat. The tophat will be our own design, worked out from the model.
+
+What the model says about the riser height, not decided:
+
+- With the toolhead at the back at Z 350, a 550 mm umbilical with both glands pointing up stands 57 to 182 mm above z 325, and the door's underside is at z 322. So that loop needs about 60 to 185 mm more height.
+- A sideways exit at the toolhead with a flatter loop should bring that down. Try it before setting the height.
+- The riser can use the same footprint as the door tray, so the door and its hinges move up unchanged. That needs checking in the model.
+- It adds wall that needs insulation, and height that the chamber heater has to fill.
+
 ## Proposed plan (Claude's, not approved yet)
 
 1. **Stays on the frame:** extrusions, Z idlers, side and back panels, and the flanges that hold those panels. The two old top deck sheets and their two-groove frame pieces are deleted from the model (2026-12-31).
@@ -50,14 +61,15 @@ Printing (suggested, needs a test print). The goal is easy printing, not less pl
 | Question | Claude's suggestion |
 | --- | --- |
 | ~~Where does the lid go?~~ | Answered 2026-12-31: recessed in a tray formed by the panel flanges, at the skirt lip |
-| How does the umbilical get past the low lid? | The door now opens, so the cable shouldn't pass through it. Try a sideways exit at the toolhead with a flatter loop first. Otherwise a tophat, or less print height until there is one |
+| How does the umbilical get past the low lid? | The door now opens, so the cable shouldn't pass through it. Try a sideways exit at the toolhead with a flatter loop first. Then a riser sized for what's left (2027-01-01) |
 | ~~Clear or solid lid?~~ | Answered 2026-12-31: two sheets of poly with foam tape between |
 | ~~What holds the door down?~~ | Answered 2026-12-31: hinge at the back, single handle at the front, no magnets |
-| Is there already a tophat, or are we designing one? | If there is one, get its size. If not, 200 mm tall instead of the 250 mm in decisions.md, because the top section adds height |
+| ~~Is there already a tophat, or are we designing one?~~ | Answered 2027-01-01: our own design, after a riser. Its height is set then; the 200 and 250 mm in older notes no longer apply |
+| How tall is the riser? | Set it from the umbilical test shapes, after trying the flatter loop |
 
 ## Next steps
 
-1. Redesign the door frame joints without the tabs, then get the open questions answered.
+1. Redesign the door frame joints without the tabs, then work out the umbilical loop and the riser.
 2. Check how the top skirts and corner pieces fasten to the frame and to each other. This wasn't done: the model export was stopped partway, and it was read-only.
-3. Draw a side view of both setups, now and with the tophat, for the user to approve.
+3. Draw a side view with the riser for the user to approve.
 4. Once approved, export STEP files for the 21 flange pieces, 12 skirt mains and 7 door frame pieces, and update the print jobs, checklist, `top-panel.dxf` and cut list. The user does the slicing.

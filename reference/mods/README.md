@@ -22,7 +22,7 @@ What's kept here is in `build-tools/`, `future/` and `stealthburner/`. The fanca
 GitHub: [https://github.com/DraftShift](https://github.com/DraftShift)
 Discord + YouTube (@DraftShiftDesign) community
 
-Ecosystem for tool-changing systems on Vorons and other front-mount printer motion systems — not limited to StealthBurner toolheads.
+One candidate for Stage 4, not chosen (`reference/documentation/stealthchanger-plan.md`). Ecosystem for tool-changing systems on Vorons and other front-mount printer motion systems — not limited to StealthBurner toolheads.
 
 | Repo | Description |
 | ---- | ----------- |

@@ -1,5 +1,3 @@
-<!-- Add manuals, BOMs, assembly guides, and official documentation here before starting Stage 1. AI will use this as a constraint. -->
-
 # Documentation Reference
 
 Store manuals, BOMs, wiring diagrams, and assembly guides here.
@@ -16,4 +14,7 @@ Store manuals, BOMs, wiring diagrams, and assembly guides here.
 - `ldo-monolith-gantry-v2-batch-2-plus.pdf` — LDO Monolith Gantry Kit manual (Batch 2+, 2026-09-08). Replaces the stock manual's A/B drive, gantry and belt sections for this build
 - `assembly-manual-overview.md` — stock manual TOC and build-order notes
 - `ldo-build-notes-faq.md`, `ldo-bom-rev-d.md` — LDO deviations and kit BOM, annotated for this build
+- `chamber-temperatures.md`: chamber temperature by material, and what the parts in the chamber can take
+- `nevermore-options.md`: ready-made filters, background for our own
+- `stealthchanger-plan.md`: the earlier toolchanger plan, one candidate for Stage 4
 - `stealthchanger-faq.md`, `voron-discord-help-guides.md`, `heat-set-insert-hole-sizing.md` — clippings
