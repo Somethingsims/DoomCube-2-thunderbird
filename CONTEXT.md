@@ -17,13 +17,14 @@ Last updated: 2027-01-01 (folders reorganized, docs brought in line; no build pr
 ## Start here next session
 
 1. **Top door frame joints.** Replace the 7 screw tabs that stand up from the frame; the user doesn't like them. Claude's suggestion, not approved: overlapping joints screwed from above, so nothing sticks up. The pieces are in `Panels and Door/Top Door` in Thunderbird. Nothing from the top gets exported or printed before this is done.
-2. **Umbilical and riser.** With the top door closed the umbilical touches it from about Z 165 when the toolhead is at the back. The plan is probably a riser that lifts the top door, and later a tophat of our own design (user, 2027-01-01). The user wants the filament in at the back with the toolhead wires bundled to it; that works in simulation (`plan/umbilical-plan.md`). The sideways route is worked out and needs an 80 mm riser (calculated 2027-01-01, not approved or tested): `plan/umbilical-plan.md`, shapes in the group `CHECK filament path, sideways, 80 mm riser`. Next: design the riser, the filament elbow and the gland brackets.
-3. **Then export the top parts as STEP:** 3 front flanges, 9 panel flanges, 9 tray strips, 7 door frame pieces and 12 top leaf mains, each on its best side. Add them to the checklist, and replace `panels/top-panel.dxf` with the two 474 x 574 mm sheets.
+2. **Filament and wire route.** The 80 mm riser is modeled (`plan/top-section-plan.md`), with the filament fitting and the toolhead wires at the back. The gantry wires go down a Z chain (user OK, 2027-01-01). Next: the filament elbow at the toolhead, the two chain brackets, the tube hole in the rear center top skirt, and a guard at the front right idler. The user will measure the Nitehawk and Beacon cables: `plan/umbilical-plan.md`.
+3. **Then export the top parts as STEP:** 9 panel flanges, 8 riser pieces, 7 door frame pieces and 12 top leaf mains, each on its best side. Add them to the checklist, and replace `panels/top-panel.dxf` with the two 474 x 574 mm sheets.
 4. **Then publish a new model release on GitHub.** Not before the joints are redesigned (user, 2027-01-01).
 
 ## Waiting on the user
 
 - **Misumi order:** check the access hole positions, faces and size on the four 2020 uprights, and the wrench hole position on the two door uprights, against Misumi's drawings. Part numbers are in `build/frame-spec.md`.
+- **A/B motor shafts:** the Monolith mounts need shafts of at least 37 mm. The LDO kit's A/B motors are listed at 22 mm. The user will check what they have when the build starts (`plan/questions.md`).
 - **Day-to-day materials:** choose from `reference/documentation/chamber-temperatures.md`. It sets the Stage 3 tuning order.
 - **Skirt screws at the top:** the parts under each screw are about 10 mm thick now. Check the screw length.
 - **Panel order:** back, sides and door are ready to cut; the user confirms the final order. Top, deck and bottom cover are on hold.
@@ -51,7 +52,7 @@ Progress is tracked in `print/stage-1-print-checklist.xlsx`.
 
 ## Not in the model yet
 
-Door screws, inserts and the two M3x50 hinge pins; top skirt screws; the five holes in each corner upright; bay air slits, rear fans and earth points; chamber heater and filter; real umbilicals and filament path; riser; tophat.
+Door screws, inserts and the two M3x50 hinge pins; top skirt screws; the five holes in each corner upright; bay air slits, rear fans and earth points; chamber heater and filter; filament tube and toolhead cables; riser joint screws and inserts; tophat.
 
 ## Stages
 

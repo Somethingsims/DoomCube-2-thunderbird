@@ -58,7 +58,7 @@ Layout reminders that change the print list from stock R2:
 2. Bolt each new 580 mm 2020 upright (access holes drilled by Misumi) into a rounded 580 mm vertical (4× HFSR5-404020-580, painted black first; see `build/frame-spec-doomcube.md`), and install them; fit DoomCube corner blocks and Z mounts. The 530 mm uprights on hand are not used
 3. Install the Z drives upside down under the bottom frame extrusions (×4, with the redesigned mains), the DoomCube Z idlers at the top (×4), build plate, and bed assembly
 4. Degrease the 500mm MGN9H Y rails (uxcell) and re-lube them with high-temp grease, then install the Monolith gantry (CNC-milled kit) and 2WD XY joints per the LDO Monolith manual. Y rails go on the **inside** of the Y extrusions; titanium backers, if used, go on the **outside**, never on top (manual p.12)
-5. Install stock LDO AB motors (from kit)
+5. Install the A/B motors, wires pointing at each other. **Check the shafts first:** the Monolith mounts need 5 mm shafts of at least 37 mm, and the LDO kit's A/B motors are listed at 22 mm (`plan/questions.md`). The Z motors' plugs point to the middle of the bay (`plan/umbilical-plan.md`)
 6. Route 9mm belts per 2WD belt path (Gates GT2 EPDM 9mm, bundled with Monolith gantry order)
 7. Wire all Z motors, AB motors, bed, endstops — no toolhead yet
 8. Install DoomCube-2 panels (DXF modified for Vorlong +100mm Y)

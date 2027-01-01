@@ -1,6 +1,6 @@
 # Top section and tophat plan
 
-**Status 2026-12-31: the user is fine with the modeled tray and double-pane top door for now.** Before anything is exported or printed, the 7 screw tabs that join the door frame pieces need a redesign: the user doesn't like them. Don't export the top parts until then. Next, probably a riser that lifts the top door for the filament path, and later a tophat of our own design (user, 2027-01-01). Neither is modeled. The cut list and `top-panel.dxf` still have the old top panel.
+**Status 2026-12-31: the user is fine with the modeled tray and double-pane top door for now.** Before anything is exported or printed, the 7 screw tabs that join the door frame pieces need a redesign: the user doesn't like them. Don't export the top parts until then. Next, probably a riser that lifts the top door for the filament path, and later a tophat of our own design (user, 2027-01-01). **The 80 mm riser is modeled since 2027-01-01 (section below) and replaces the front flanges and tray strips.** The tophat isn't modeled. The cut list and `top-panel.dxf` still have the old top panel.
 
 ## What the user asked for
 
@@ -42,12 +42,28 @@ Printing (suggested, needs a test print). The goal is easy printing, not less pl
 
 The user will probably add a riser that lifts the lid, to give the filament path some room at the top, before moving to a tophat. The tophat will be our own design, worked out from the model.
 
-**Height: 80 mm, calculated 2027-01-01 for a sideways filament and wire exit** (`plan/umbilical-plan.md`). Not approved by the user yet. Earlier notes on the height:
+**Height: 80 mm, calculated 2027-01-01 for a sideways filament and wire exit** (`plan/umbilical-plan.md`). Approved by the user 2027-01-01. Earlier notes on the height:
 
 - With the toolhead at the back at Z 350, a 550 mm umbilical with both glands pointing up stands 57 to 182 mm above z 325, and the door's underside is at z 322. So that loop needs about 60 to 185 mm more height.
 - A sideways exit at the toolhead with a flatter loop should bring that down. Try it before setting the height.
 - The riser can use the same footprint as the door tray, so the door and its hinges move up unchanged. That needs checking in the model.
 - It adds wall that needs insulation, and height that the chamber heater has to fill.
+
+## Riser as modeled, 2027-01-01
+
+In Thunderbird under `Panels and Door/Riser`. 80 mm, approved by the user. Pictures: `design/filament-path/riser-closed.png` and `riser-rear-open.png`. Not printed or tested.
+
+- **The door tray itself is taller.** The 3 front flanges and 9 tray strips are replaced by 8 riser pieces: 4 L-shaped corners and 4 straight middles. The 9 panel flanges stay as they were. The door and its hinges are unchanged and sit 80 mm higher (sheet underside at z 403.6). The skirts stay where they are, so the door now stands above them.
+- **Wall:** 3 mm, with the same footprint and skirt screws as before. The ledge that carries the door has a 45° underside.
+- **Insulation:** room for a strip of the 0.25 in foam (6.35 mm) all around on the inside, 66 mm high, from just above the Z idlers to the ledge.
+- **Joints:** 8, hidden behind the skirts. Each has two M3x8 SHCS into M3x5x4 inserts, 16 of each in total. Seal the butt joints with foil tape or silicone.
+- **Filament fitting:** PC4-M10 screwed in from the inside of the rear wall at x 30, tilted 20°. The hole is 9.1 mm for an M10x1 tap. Starting value, test print it. It moved from x 0 so that it doesn't block a skirt screw; the simulation still passes (43 mm tightest bend, 56 mm to the toolhead).
+- **Toolhead wires:** three cable tie points along the rear wall lead to two 7.5 mm holes in the rear right corner, above the corner extrusion's chambers.
+- **Door stop:** a hook behind each hinge catches the hinge arms at 97°. The door used to rest on the skirts, which are too low now.
+- **Checks:** no overlaps with anything in the model, door closed or swung from 0 to 97° (it touches the stop between 97 and 98°). A driver reaches every skirt screw. The M3x50 hinge pins aren't modeled.
+- **Printing (suggested, needs a test print):** as modeled, flat base down, no support expected except perhaps under the hinge posts. The largest corner is 178 x 211 mm, and the tallest piece is 116 mm.
+
+**Still to do:** a hole of about 10 mm for the tube through the rear center top skirt, near x 30, z 350 (not cut, it goes through the leaf pattern); a smooth guard at the front right idler; the 7 door frame joints. The hinge notches in the rear skirt end lips aren't needed anymore.
 
 ## Proposed plan (Claude's, not approved yet)
 
@@ -65,11 +81,11 @@ The user will probably add a riser that lifts the lid, to give the filament path
 | ~~Clear or solid lid?~~ | Answered 2026-12-31: two sheets of poly with foam tape between |
 | ~~What holds the door down?~~ | Answered 2026-12-31: hinge at the back, single handle at the front, no magnets |
 | ~~Is there already a tophat, or are we designing one?~~ | Answered 2027-01-01: our own design, after a riser. Its height is set then; the 200 and 250 mm in older notes no longer apply |
-| How tall is the riser? | 80 mm, with filament and wires in one bundle out the back wall. Not approved yet |
+| ~~How tall is the riser?~~ | Answered 2027-01-01: 80 mm, with filament and wires in one bundle out the back wall |
 
 ## Next steps
 
-1. Redesign the door frame joints without the tabs, then work out the umbilical loop and the riser.
+1. Redesign the door frame joints without the tabs.
 2. Check how the top skirts and corner pieces fasten to the frame and to each other. This wasn't done: the model export was stopped partway, and it was read-only.
-3. Draw a side view with the riser for the user to approve.
-4. Once approved, export STEP files for the 21 flange pieces, 12 skirt mains and 7 door frame pieces, and update the print jobs, checklist, `top-panel.dxf` and cut list. The user does the slicing.
+3. Get the user's OK on the modeled riser.
+4. Once approved, export STEP files for the 9 panel flanges, 8 riser pieces, 12 skirt mains and 7 door frame pieces, and update the print jobs, checklist, `top-panel.dxf` and cut list. The user does the slicing.

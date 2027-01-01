@@ -16,7 +16,7 @@ User's idea: the toolhead wires follow the filament tube so they stiffen each ot
 | | Bundle |
 | --- | --- |
 | At the toolhead | 45 mm radius elbow, pointing to the right front (45° forward of straight right), tilted up 20° |
-| Other end | Middle of the riser's back wall (x 0), 40 mm above the current door sheet, tilted up 20° into the printer |
+| Other end | Riser's back wall at x 30 (was x 0, moved to clear a skirt screw), 41 mm above the old door height, tilted up 20° into the printer |
 | Free length | 760 mm |
 | Stiffness | 4 mm tube, the wires and a 1 mm spring steel wire. Without the spring wire it drops into the print |
 | Tightest bend | 44 to 45 mm radius, checked from Z 0 to Z 350 |
@@ -36,7 +36,7 @@ User's idea: use the open space in the rounded uprights, without changing the co
 - Cable facts: the Nitehawk cable is rated for a 28 mm bend radius and 105 °C (LDO docs). Its diameter isn't published: measure it. Shops list it at 2 to 2.5 m; the route needs about 2 m. Beacon's cable is listed at 6 ft (1.83 m), which is probably too short.
 - Deburr the cut ends of the extrusion and protect the cable there. No mains wires in these chambers.
 - The bottom deck hole then only has to pass the A/B motor and endstop wires.
-- The filament fitting at z 364 is behind the centre rear top skirt, so that skirt needs a hole for the tube.
+- The filament fitting at about z 360 is behind the centre rear top skirt, so that skirt needs a hole for the tube.
 
 ## Wires roughed in, 2027-01-01
 
@@ -49,10 +49,21 @@ In the Thunderbird model under `Wiring (rough-in)`. Only the wires whose ends ar
 | Green | Four Z motors | Through the ducts to the front edge of the Leviathan |
 | Black | Z chain, 10 x 10 mm, placeholder | Right of centre, fixed on the rear gantry extrusion at x 50 and low on the frame at x 98 |
 
-- **Chain:** about 548 mm long, 24 mm bend radius at the centreline. It arches up above the gantry: its top is at z 274 with the gantry at Z 350, under the door (z 323.6). The chain and both brackets are placeholders, recommended but not approved by the user.
+- **Chain:** about 548 mm long, 24 mm bend radius at the centreline. It arches up above the gantry: its top is at z 274 with the gantry at Z 350, under the door (z 323.6). The user approved a Z chain (2027-01-01). The chain and both brackets are placeholders.
 - **Chain clearances:** about 7 mm to the toolhead at the back stop and about 5 mm to the A/B belts that cross the back. Tight, so the brackets have to hold the chain straight.
 - **Deck hole:** about 16 mm at x 98, y 210. It isn't cut in the model. Settle it before the deck panel is cut.
 - **Not in yet:** filament tube, toolhead cables, bed, mains and fan wires.
+
+## Motor wire exits and orientation, 2027-01-01
+
+Turn every motor so its wires point to the middle of the printer. Checked against the space in the model.
+
+| Motors | Where the wires come out | Point them | Why |
+| --- | --- | --- | --- |
+| A and B (LDO 2504 S45R, as in the model) | Fixed leads from the middle of one side, close to the rear cap. About 12 mm from the cap end, estimated from a [product photo](https://www.fabreeko.com/products/ldo-42sth48-2504ahs45r-high-temp-stepper-motor-by-ldo). The cap faces up here, so that is near the top | At each other, along the rear gantry extrusion | Clear on both. The Monolith manual says the same (p44, p52). Outward hits the uprights, backward faces the back insulation |
+| Z, four (LDO-42STH48-2004AC) | 6-pin plug on one side of the rear cap, 16 mm wide, 5 mm proud ([LDO drawing](https://cdn.shopify.com/s/files/1/0541/6638/8905/files/LDO-42STH48-2004AC_RevA.pdf)) | Toward the middle of the bay, left motors right and right motors left | Clear on all four. Outward hits the belt drive, upward leaves about 16 mm to the deck insulation |
+
+The Z plug leads are 1000 mm. Wires in the model were redrawn to match.
 
 ## Filament fitting to buy, 2027-01-01
 
@@ -158,7 +169,7 @@ Loop 2 stays, minus the toolhead cables. Each tool gets its own umbilical to a f
 
 ## Order of work
 
-1. Design the 80 mm riser, the filament elbow and the two gland brackets, and settle the bottom deck cable hole before that panel is cut.
+1. The 80 mm riser is modeled (`plan/top-section-plan.md`). Design the filament elbow and the chain brackets, and settle the bottom deck cable hole before that panel is cut.
 2. With the gantry running by hand, trial both loops with string, at all four corners and both ends of Z.
 3. Design the rear gantry bracket and the frame bracket from the trial.
 4. Print them with the toolhead parts in Stage 2.
