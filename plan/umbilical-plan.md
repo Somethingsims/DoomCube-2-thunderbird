@@ -16,10 +16,10 @@ User's idea: the toolhead wires follow the filament tube so they stiffen each ot
 | | Bundle |
 | --- | --- |
 | At the toolhead | 45 mm radius elbow, pointing to the right front (45° forward of straight right), tilted up 20° |
-| Other end | Riser's back wall at x 30 (was x 0, moved to clear a skirt screw), 41 mm above the old door height, tilted up 20° into the printer |
-| Free length | 760 mm |
+| Other end | Exact center (x 0) of the rear band of the riser, at z 356, tilted up 20° into the printer |
+| Free length | 785 mm |
 | Stiffness | 4 mm tube, the wires and a 1 mm spring steel wire. Without the spring wire it drops into the print |
-| Tightest bend | 44 to 45 mm radius, checked from Z 0 to Z 350 |
+| Tightest bend | 47 mm radius, checked from Z 0 to Z 350 |
 | Clearance | About 50 mm to the toolhead, at least 39 mm above the gantry, about 78 mm to a stock style Z chain. Slides along the door near full height. Can rub the front right idler around mid height, so that corner needs a smooth guard |
 
 Checked on a 5 x 5 grid of toolhead positions with the bundle 30% softer and 40% stiffer. Of about 50 layouts tried with a 60 mm riser and 430 through the back panel under the frame, none passed. That was a limited search, not proof that they can't work.
@@ -36,7 +36,7 @@ User's idea: use the open space in the rounded uprights, without changing the co
 - Cable facts: the Nitehawk cable is rated for a 28 mm bend radius and 105 °C (LDO docs). Its diameter isn't published: measure it. Shops list it at 2 to 2.5 m; the route needs about 2 m. Beacon's cable is listed at 6 ft (1.83 m), which is probably too short.
 - Deburr the cut ends of the extrusion and protect the cable there. No mains wires in these chambers.
 - The bottom deck hole then only has to pass the A/B motor and endstop wires.
-- The filament fitting at about z 360 is behind the centre rear top skirt, so that skirt needs a hole for the tube.
+- The filament fitting goes through the plain riser band, below the skirts, so no skirt needs a hole.
 
 ## Wires roughed in, 2027-01-01
 
@@ -56,12 +56,14 @@ In the Thunderbird model under `Wiring (rough-in)`. Only the wires whose ends ar
 
 ## Model parked at full height, 2027-01-01
 
-Thunderbird now has the gantry at Z 350 (it was at about Z 146), with the whole route drawn for a toolhead in the middle. Pictures: `design/filament-path/gantry-at-z350.png` and `gantry-at-z350-side.png`. The shapes don't move with the gantry, so redraw them if it is moved.
+Thunderbird has the gantry at Z 350 (it was at about Z 146), with the whole route drawn for a toolhead in the middle. Pictures: `design/filament-path/gantry-at-z350.png` and `beacon-wire-inside.png`. The shapes don't move with the gantry, so redraw them if it is moved.
 
-- **Orange:** filament tube, from the elbow on the G2E to the fitting in the riser. **Red:** Nitehawk cable (5.5 mm assumed). **Pink:** Beacon cable (4 mm assumed).
-- At this height the bundle lies against the underside of the door and the right side of the riser. Nothing overlaps, and the gantry clears the frame, Z idlers and riser. The motor tops pass about 2 mm under the height of the Z idlers.
-- The turn from the riser wall down into the corner extrusion is tight: about 22 mm radius for the Nitehawk cable, where LDO asks for 28 mm. It is a fixed bend, but try it with the real cable. Raising the two holes would ease it.
-- Length from the toolhead to the bottom of the corner extrusion: about 1.65 m for Nitehawk and 1.8 m for Beacon. The run through the bay isn't drawn. **The stock 1.83 m Beacon cable is too short.**
+- **Orange:** filament tube, from the elbow on the G2E to the fitting at the exact center of the rear band. **Red:** Nitehawk cable (5.5 mm assumed). **Pink:** Beacon cable (3 mm assumed).
+- **Beacon wire inside the toolhead** (user: it must not run on the outside). From the connector through the window in the spacer bar, up between the two X carriage halves, across behind the hotend heatsink, up the wire channel in the Printhead rear part and past the Nitehawk board, then out of the top of the G2E cable cover with the Nitehawk cable. It clears every part. Closest: almost touching the front printhead half beside the heatsink, and about 10 mm from the hotend heater block. **3 mm is the limit at the tight spot. Measure the real cable.** Tightest bend about 7 mm radius, fixed. Its plug has to pass, or be fitted afterwards.
+- The cable cover needs an opening at the top for both cables. It belongs to the elbow and strain relief part, which isn't designed yet.
+- At this height the bundle lies against the underside of the door and the right side of the riser. The gantry clears the frame, Z idlers and riser. The motor tops pass about 2 mm under the height of the Z idlers.
+- The turn down into the corner extrusion has a 28 mm radius for the Nitehawk cable, which is what LDO asks for. The cable brushes the edge of the chamber in the model, so deburr it.
+- Length from the toolhead to the bottom of the corner extrusion: about 1.7 m for Nitehawk and 1.85 m for Beacon. The run through the bay isn't drawn. **The stock 1.83 m Beacon cable is too short.**
 
 ## Motor wire exits and orientation, 2027-01-01
 

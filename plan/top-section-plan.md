@@ -1,6 +1,6 @@
 # Top section and tophat plan
 
-**Status 2026-12-31: the user is fine with the modeled tray and double-pane top door for now.** Before anything is exported or printed, the 7 screw tabs that join the door frame pieces need a redesign: the user doesn't like them. Don't export the top parts until then. Next, probably a riser that lifts the top door for the filament path, and later a tophat of our own design (user, 2027-01-01). **The 80 mm riser is modeled since 2027-01-01 (section below) and replaces the front flanges and tray strips.** The tophat isn't modeled. The cut list and `top-panel.dxf` still have the old top panel.
+**Status 2026-12-31: the user is fine with the modeled tray and double-pane top door for now.** Before anything is exported or printed, the 7 screw tabs that join the door frame pieces need a redesign: the user doesn't like them. Don't export the top parts until then. Next, probably a riser that lifts the top door for the filament path, and later a tophat of our own design (user, 2027-01-01). **The 80 mm riser is modeled since 2027-01-01 (section below): a plain band under the top skirts.** The tophat isn't modeled. The cut list and `top-panel.dxf` still have the old top panel.
 
 ## What the user asked for
 
@@ -53,19 +53,20 @@ The user will probably add a riser that lifts the lid, to give the filament path
 
 In Thunderbird under `Panels and Door/Riser`. 80 mm, approved by the user. Pictures: `design/filament-path/riser-closed.png` and `riser-rear-open.png`. Not printed or tested.
 
-- **The door tray itself is taller.** The 3 front flanges and 9 tray strips are replaced by 8 riser pieces: 4 L-shaped corners and 4 straight middles. The 9 panel flanges stay as they were. The door and its hinges are unchanged and sit 80 mm higher (sheet underside at z 403.6). The skirts stay where they are, so the door now stands above them.
-- **Wall:** 3 mm, with the same footprint and skirt screws as before. The ledge that carries the door has a 45° underside.
-- **Insulation:** room for a strip of the 0.25 in foam (6.35 mm) all around on the inside, 66 mm high, from just above the Z idlers to the ledge.
-- **Joints:** 8, hidden behind the skirts. Each has two M3x8 SHCS into M3x5x4 inserts, 16 of each in total. Seal the butt joints with foil tape or silicone.
-- **Filament fitting:** PC4-M10 screwed in from the inside of the rear wall at x 30, tilted 20°. The hole is 9.1 mm for an M10x1 tap. Starting value, test print it. It moved from x 0 so that it doesn't block a skirt screw; the simulation still passes (43 mm tightest bend, 56 mm to the toolhead).
-- **Toolhead wires:** three cable tie points along the rear wall lead to two 7.5 mm holes in the rear right corner, above the corner extrusion's chambers.
-- **Door stop:** a hook behind each hinge catches the hinge arms at 97°. The door used to rest on the skirts, which are too low now.
-- **Checks:** no overlaps with anything in the model, door closed or swung from 0 to 97° (it touches the stop between 97 and 98°). A driver reaches every skirt screw. The M3x50 hinge pins aren't modeled.
-- **Printing (suggested, needs a test print):** as modeled, flat base down, no support expected except perhaps under the hinge posts. The largest corner is 178 x 211 mm, and the tallest piece is 116 mm.
+**Second version, same day.** The user didn't want the riser to stand above the skirts, and wants the filament to enter in the exact center without crossing the leaf pattern. So the top leaf skirts and the four upper corner pieces moved up 80 mm, and the riser is a plain band between the frame and the skirts.
 
-**Open (user, 2027-01-01):** the user didn't expect the riser to stand above the skirts. Don't export it until the position of the skirts is settled.
+- **Band:** 8 pieces (4 corners, 4 straight middles), flush with the panels, same rounded corners as the uprights, z 320 to 399.9. The skin is 3.5 mm. Inside, a 45° slope runs from the skin up to the ledge that carries the door.
+- **Ring under it, at the old flange height:** the 9 panel flanges, now with full 5 mm tabs, 3 flat front strips, and a second set of the 4 `corner_base_accent` pieces. The underside of the band is flat and drops on from above.
+- **Screws:** M3 through the band's 5 mm foot from the inside, at the 32 old skirt positions, and one M5 per old corner screw position (8) through the foot and the accent into the upright. The skirts then screw into 32 M3x5x4 inserts in the top of the band, and the corner pieces into 8 long M5 inserts (6.4 mm holes, 10.5 mm deep). Screw lengths still to be set.
+- **Joints:** 8, hidden inside. Each has two M3x8 SHCS into M3x5x4 inserts. Seal the butt joints with foil tape or silicone.
+- **Filament fitting:** PC4-M10 screwed in from the inside at x 0, leaving the back at about z 348, tilted 20°. The hole is 9.1 mm for an M10x1 tap. Starting value, test print it. Fit the foot screw at x 0 before the fitting.
+- **Toolhead wires:** three cable tie posts along the inside of the rear band, then down through an open notch in the rear right corner into the corner extrusion. All four corners have the notch.
+- **Door:** unchanged, 80 mm higher (sheet underside at z 403.6). It rests on the rear skirt accents again at about 97°, so the extra door stop of the first version is gone. The hinge notches in the rear skirts are used again.
+- **Checks:** no overlaps with the door closed or swung from 0 to 97° (it touches between 97 and 98°). The M3x50 hinge pins aren't modeled.
+- **Printing (suggested, needs a test print):** as modeled, flat base down, no support expected. The largest corner is 198 x 227 mm, the tallest piece 101 mm. The 8 pieces are about 3.3 liters of solid volume, most of it behind the slope, so use low infill.
+- **Insulation:** not drawn. The skin below the slope is bare over about 29 mm of height.
 
-**Still to do:** a hole of about 10 mm for the tube through the rear center top skirt, near x 30, z 350 (not cut, it goes through the leaf pattern); a smooth guard at the front right idler; the 7 door frame joints. The hinge notches in the rear skirt end lips aren't needed anymore.
+**Still to do:** a smooth guard at the front right idler; the 7 door frame joints; screw lengths.
 
 ## Proposed plan (Claude's, not approved yet)
 
@@ -89,5 +90,5 @@ In Thunderbird under `Panels and Door/Riser`. 80 mm, approved by the user. Pictu
 
 1. Redesign the door frame joints without the tabs.
 2. Check how the top skirts and corner pieces fasten to the frame and to each other. This wasn't done: the model export was stopped partway, and it was read-only.
-3. Get the user's OK on the modeled riser.
-4. Once approved, export STEP files for the 9 panel flanges, 8 riser pieces, 12 skirt mains and 7 door frame pieces, and update the print jobs, checklist, `top-panel.dxf` and cut list. The user does the slicing.
+3. Get the user's OK on the second riser version.
+4. Once approved, export STEP files for the 9 panel flanges, 3 front strips, 8 riser pieces, 12 skirt mains and 7 door frame pieces, and update the print jobs, checklist, `top-panel.dxf` and cut list. The user does the slicing.

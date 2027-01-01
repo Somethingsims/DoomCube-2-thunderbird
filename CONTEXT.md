@@ -17,8 +17,8 @@ Last updated: 2027-01-01 (folders reorganized, docs brought in line; no build pr
 ## Start here next session
 
 1. **Top door frame joints.** Replace the 7 screw tabs that stand up from the frame; the user doesn't like them. Claude's suggestion, not approved: overlapping joints screwed from above, so nothing sticks up. The pieces are in `Panels and Door/Top Door` in Thunderbird. Nothing from the top gets exported or printed before this is done.
-2. **Filament and wire route.** The 80 mm riser is modeled (`plan/top-section-plan.md`), but the user didn't expect it to stand above the skirts: settle that first. The model is parked at Z 350. It comes with the filament fitting and the toolhead wires at the back. The gantry wires go down a Z chain (user OK, 2027-01-01). Next: the filament elbow at the toolhead, the two chain brackets, the tube hole in the rear center top skirt, and a guard at the front right idler. The user will measure the Nitehawk and Beacon cables: `plan/umbilical-plan.md`.
-3. **Then export the top parts as STEP:** 9 panel flanges, 8 riser pieces, 7 door frame pieces and 12 top leaf mains, each on its best side. Add them to the checklist, and replace `panels/top-panel.dxf` with the two 474 x 574 mm sheets.
+2. **Filament and wire route.** The 80 mm riser is a plain band under the raised top skirts, with the filament at the exact center of the back and the Beacon wire inside the toolhead (modeled 2027-01-01; waiting for the user's OK). The model is parked at Z 350. Next: the filament elbow and cable exit on top of the toolhead, the two Z chain brackets, and a guard at the front right idler. The user will measure the Nitehawk and Beacon cables; Beacon has to be about 3 mm or less: `plan/umbilical-plan.md`.
+3. **Then export the top parts as STEP:** 9 panel flanges, 3 front strips, 8 riser pieces, 7 door frame pieces and 12 top leaf mains, each on its best side. Add them to the checklist, and replace `panels/top-panel.dxf` with the two 474 x 574 mm sheets.
 4. **Then publish a new model release on GitHub.** Not before the joints are redesigned (user, 2027-01-01).
 
 ## Waiting on the user
@@ -52,7 +52,7 @@ Progress is tracked in `print/stage-1-print-checklist.xlsx`.
 
 ## Not in the model yet
 
-Door screws, inserts and the two M3x50 hinge pins; top skirt screws; the five holes in each corner upright; bay air slits, rear fans and earth points; chamber heater and filter; filament tube and toolhead cables; riser joint screws and inserts; tophat.
+Door screws, inserts and the two M3x50 hinge pins; top skirt screws; the five holes in each corner upright; bay air slits, rear fans and earth points; chamber heater and filter; riser joint screws and inserts; tophat.
 
 ## Stages
 
