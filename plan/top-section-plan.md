@@ -63,6 +63,8 @@ In Thunderbird under `Panels and Door/Riser`. 80 mm, approved by the user. Pictu
 - **Checks:** no overlaps with anything in the model, door closed or swung from 0 to 97° (it touches the stop between 97 and 98°). A driver reaches every skirt screw. The M3x50 hinge pins aren't modeled.
 - **Printing (suggested, needs a test print):** as modeled, flat base down, no support expected except perhaps under the hinge posts. The largest corner is 178 x 211 mm, and the tallest piece is 116 mm.
 
+**Open (user, 2027-01-01):** the user didn't expect the riser to stand above the skirts. Don't export it until the position of the skirts is settled.
+
 **Still to do:** a hole of about 10 mm for the tube through the rear center top skirt, near x 30, z 350 (not cut, it goes through the leaf pattern); a smooth guard at the front right idler; the 7 door frame joints. The hinge notches in the rear skirt end lips aren't needed anymore.
 
 ## Proposed plan (Claude's, not approved yet)

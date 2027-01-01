@@ -54,6 +54,15 @@ In the Thunderbird model under `Wiring (rough-in)`. Only the wires whose ends ar
 - **Deck hole:** about 16 mm at x 98, y 210. It isn't cut in the model. Settle it before the deck panel is cut.
 - **Not in yet:** filament tube, toolhead cables, bed, mains and fan wires.
 
+## Model parked at full height, 2027-01-01
+
+Thunderbird now has the gantry at Z 350 (it was at about Z 146), with the whole route drawn for a toolhead in the middle. Pictures: `design/filament-path/gantry-at-z350.png` and `gantry-at-z350-side.png`. The shapes don't move with the gantry, so redraw them if it is moved.
+
+- **Orange:** filament tube, from the elbow on the G2E to the fitting in the riser. **Red:** Nitehawk cable (5.5 mm assumed). **Pink:** Beacon cable (4 mm assumed).
+- At this height the bundle lies against the underside of the door and the right side of the riser. Nothing overlaps, and the gantry clears the frame, Z idlers and riser. The motor tops pass about 2 mm under the height of the Z idlers.
+- The turn from the riser wall down into the corner extrusion is tight: about 22 mm radius for the Nitehawk cable, where LDO asks for 28 mm. It is a fixed bend, but try it with the real cable. Raising the two holes would ease it.
+- Length from the toolhead to the bottom of the corner extrusion: about 1.65 m for Nitehawk and 1.8 m for Beacon. The run through the bay isn't drawn. **The stock 1.83 m Beacon cable is too short.**
+
 ## Motor wire exits and orientation, 2027-01-01
 
 Turn every motor so its wires point to the middle of the printer. Checked against the space in the model.
