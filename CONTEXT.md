@@ -43,7 +43,7 @@ Last updated: 2027-01-01 (folders reorganized, docs brought in line; no build pr
 - **Z drives:** they go at the bottom of the frame, upside down, with the DoomCube idlers at the top. Use the redesigned mains (`print/01-frame-and-gantry/`), not the 4 DoomCube mains printed earlier. The BZI and BFI metal idlers are spares.
 - **Bed rails:** 570 mm, mounted as in `Heated Bed/Bed Rail Mounts` in the model. Each rail end takes an OpenBuilds 90° corner bracket, an M5x16 BHCS into the tapped end, and an M5x10 BHCS with a 1 mm shim into a drop-in T-nut.
 - **Panels:** `panels/README.md` has the cut list and the foam cutting plan. The kit's clear side panels are too short for the door.
-- **Deck cable hole:** settle its size before the deck is cut (`plan/umbilical-plan.md`).
+- **Deck cable hole:** about 16 mm at x 98, y 210, for the gantry motor and endstop wires. Not cut in the model; settle it before the deck is cut (`plan/umbilical-plan.md`).
 - **Electronics bay:** everything hangs under the bottom deck on the kit's 2 DIN rails, on the printed 23 mm deck spacers, closed by a cover on 6 posts. Layout: `design/electronics-bay/electronics-bay-layout.svg`. Measure the DIN rails before mounting (modeled at 310 mm). Settle the earth connection for the deck sheet and the bottom cover before wiring. Hold the cover sheet if the air slits will be cut into it.
 - **Before Stage 2:** test print the X carriage (`print/toolhead/x-carriage/`). Don't print the Beacon spacer until the nozzle height is measured. Hold off on a CNC shuttle.
 

@@ -30,13 +30,40 @@ The gantry to bay run then carries only the A/B motor and endstop wires. The too
 
 User's idea: use the open space in the rounded uprights, without changing the corner parts. Measured in the model on the rear right corner; not tried with a real cable.
 
-- The rounded extrusion has two closed hollow chambers along its full 580 mm. Each fits a 12 mm circle. Use one per cable: Nitehawk SB in one, Beacon USB in the other.
+- The rounded extrusion has two closed hollow chambers along its full 580 mm. Each fits a 12 mm circle. Use one per cable: Nitehawk SB in one, Beacon USB in the other. The two rear uprights give four channels in total, so the cables can be separated further if needed.
 - The corner parts already have an open notch on the inside that reaches both chambers, at the top and the bottom. Through the 5 mm accent plates, a cable up to about 5.5 mm goes straight into a chamber. At 6 to 6.5 mm it has to lean by 1 to 4 mm. At 7 mm or more the lower corner is too tight, so the parts would need a bigger notch.
 - Bare cable only. Plugs don't fit through the notch, so fit one end after threading. LDO says the 6-pin Micro-Fit at the adapter end is easy to crimp again. The Beacon cable needs its USB plug cut and refitted, or its other connector taken off.
 - Cable facts: the Nitehawk cable is rated for a 28 mm bend radius and 105 °C (LDO docs). Its diameter isn't published: measure it. Shops list it at 2 to 2.5 m; the route needs about 2 m. Beacon's cable is listed at 6 ft (1.83 m), which is probably too short.
 - Deburr the cut ends of the extrusion and protect the cable there. No mains wires in these chambers.
 - The bottom deck hole then only has to pass the A/B motor and endstop wires.
 - The filament fitting at z 364 is behind the centre rear top skirt, so that skirt needs a hole for the tube.
+
+## Wires roughed in, 2027-01-01
+
+In the Thunderbird model under `Wiring (rough-in)`. Only the wires whose ends are fixed are in. Cable sizes are assumptions: 5 mm for motor cables, 2.6 mm for endstop wires. Exact board connectors are not checked. Picture: `design/filament-path/wiring-rough-in.png`.
+
+| Colour | Wires | Route |
+| --- | --- | --- |
+| Blue | A and B motors | Along the top of the rear gantry extrusion, down the Z chain, through the deck, then the rear, right and front ducts to the Leviathan |
+| Yellow | X and Y endstops | Same route, ending in the front duct |
+| Green | Four Z motors | Through the ducts to the front edge of the Leviathan |
+| Black | Z chain, 10 x 10 mm, placeholder | Right of centre, fixed on the rear gantry extrusion at x 50 and low on the frame at x 98 |
+
+- **Chain:** about 548 mm long, 24 mm bend radius at the centreline. It arches up above the gantry: its top is at z 274 with the gantry at Z 350, under the door (z 323.6). The chain and both brackets are placeholders, recommended but not approved by the user.
+- **Chain clearances:** about 7 mm to the toolhead at the back stop and about 5 mm to the A/B belts that cross the back. Tight, so the brackets have to hold the chain straight.
+- **Deck hole:** about 16 mm at x 98, y 210. It isn't cut in the model. Settle it before the deck panel is cut.
+- **Not in yet:** filament tube, toolhead cables, bed, mains and fan wires.
+
+## Filament fitting to buy, 2027-01-01
+
+Recommendation: run one unbroken 4 mm tube through the riser wall and only clamp it there, so there is no joint for filament to catch on. Nothing is bought.
+
+- **Use:** a PC4-M10 push-fit coupler of the pass-through kind, as in this [dry box pass-through](https://www.printables.com/model/80802-dry-box-filament-pass-through). Some have an internal stop, and sellers often don't say. One with a stop can be drilled out to about 4.1 to 4.2 mm. Its temperature rating at the 65 °C chamber is `[UNVERIFIED]`.
+- **Fallback:** a [Tameson 4 mm bulkhead fitting](https://tameson.com/products/f26g7-4mm-push-in-fitting-brass-fkm-bulkhead), brass with FKM seal, rated to 150 °C. It joins two tubes inside instead of passing one through, its bore isn't listed, and the shop sells only to businesses.
+- **Avoid:** push-fit elbows, whose corner is too tight for filament, and the [SMC KQ2E bulkhead](https://my.rs-online.com/web/p/pneumatic-fittings/7714920), which is rated to 60 °C.
+- The 45 mm radius bend at the toolhead is a printed guide, not a bought part.
+
+**Stiffening the bundle:** [danec's Nitehawk umbilical](https://www.printables.com/model/1573432-voron-nitehawk-sb-complete-umbilical-mounting-rout) uses a 2 mm PTFE tube with two 0.51 mm music wires as a spine, and clip-on links instead of zip ties. A good starting point for our clips.
 
 ## Sideways route, 2027-01-01
 
@@ -54,7 +81,7 @@ User's idea: use the open space in the rounded uprights, without changing the co
 | Tightest bend | 44 mm radius | 39 mm radius |
 | Clearance | At least 32 mm above the gantry. Slides along the door near full height and can brush a corner idler, so the riser needs a smooth guard there | 7 mm to the toolhead, 1 mm to the top rear idlers. Slides along the door at the rear |
 
-The two lines stay 55 mm apart. Drawing: `design/filament-path/loops-at-z350.png` (solid is filament, dashed is wires). Shapes in the model: `CHECK filament path, sideways, 80 mm riser`.
+The two lines stay 55 mm apart. Drawing: `design/filament-path/loops-at-z350.png` (solid is filament, dashed is wires). The check shapes were removed from the model on 2027-01-01.
 
 Not covered: friction, the twist in the cable, the real stiffness of the bundle, and loop 2. Before printing the riser, try it with real tube and a wire bundle. Dry PA-CF is brittle: bend the actual filament to a 44 mm radius as a test.
 
@@ -74,7 +101,7 @@ Research only, nothing chosen. Parts looked at are in `reference/mods/umbilical-
 | [z-umbilical_mod](https://github.com/juliusjj25/z-umbilical_mod) | Replaces the Z chain with a second umbilical: gantry box with a sideways gland, and a deck box |
 | [DraftShift CableManagement](https://github.com/DraftShift/CableManagement) | Rear plates for 2 to 6 tools, TPU cable clips (Stage 4) |
 
-**Would a Z chain fit here? First check, straight-line geometry only.** About 93 mm is free between the bed heater and the rear gantry extrusion. With a 28 mm bend radius the chain is about 590 mm long. Its top is at about z 280 with the gantry at Z 350, under the current door (z 323.6), and about 240 mm above the gantry at Z 0. Right of centre it clears the simulated wire loop by about 20 to 29 mm at Z 350. Left of centre it hits it. With the gantry low, the wire loop can touch the tall arch when the toolhead is at the rear right. That needs a proper simulation.
+**Would a Z chain fit here? First check, straight-line geometry only, replaced by the modeled chain in "Wires roughed in" above.** About 93 mm is free between the bed heater and the rear gantry extrusion. With a 28 mm bend radius the chain is about 590 mm long. Its top is at about z 280 with the gantry at Z 350, under the current door (z 323.6), and about 240 mm above the gantry at Z 0. Right of centre it clears the simulated wire loop by about 20 to 29 mm at Z 350. Left of centre it hits it. With the gantry low, the wire loop can touch the tall arch when the toolhead is at the rear right. That needs a proper simulation.
 
 ## Loop 1: toolhead to gantry
 
@@ -102,7 +129,7 @@ Keep the loop clear of the rear Z belts at both ends of travel.
 
 ## Into the electronics bay
 
-The bottom deck has a 12 mm hole at the rear. It's probably too small for two USB cables, 24 V, two motor cables and the endstop wires, especially with connectors fitted. Measure the bundle and its largest connector **before the deck panels are cut**, then enlarge the hole or add a second one. Fit a grommet.
+The bottom deck has a 12 mm hole at the rear. It's probably too small for two USB cables, 24 V, two motor cables and the endstop wires, especially with connectors fitted. Measure the bundle and its largest connector **before the deck panels are cut**, then enlarge the hole or add a second one. Fit a grommet. **Update 2027-01-01:** the toolhead cables now go down the corner extrusion, so this hole only passes the motor and endstop wires: about 16 mm at x 98, y 210.
 
 Keep these wires away from the mains side of the bay, which is on the rear DIN rail.
 
