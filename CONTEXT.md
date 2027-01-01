@@ -16,10 +16,10 @@ Last updated: 2027-01-01 (folders reorganized, docs brought in line; no build pr
 
 ## Start here next session
 
-1. **Top door frame joints.** Replace the 7 screw tabs that stand up from the frame; the user doesn't like them. Claude's suggestion, not approved: overlapping joints screwed from above, so nothing sticks up. The pieces are in `Panels and Door/Top Door` in Thunderbird. Nothing from the top gets exported or printed before this is done.
+1. **Top door: get the user's OK.** The frame joints are redesigned as flush half-laps with sunken screws (2027-01-01, `plan/top-section-plan.md`). Nothing from the top gets exported or printed before the user approves the new top.
 2. **Filament and wire route.** The black riser lifts the top skirts 34 mm and carries the door inside them, hinge tops level with the skirt tops. The filament enters at the exact center of the back and the Beacon wire runs inside the toolhead (modeled 2027-01-01; waiting for the user's OK). The model is parked at Z 350. Next: the filament elbow and cable exit on top of the toolhead, the two Z chain brackets, and a guard at the front right idler. The user will measure the Nitehawk and Beacon cables; Beacon has to be about 3 mm or less: `plan/umbilical-plan.md`.
-3. **Then export the top parts as STEP:** 9 panel flanges, 3 front strips, 8 riser pieces, 7 door frame pieces and 12 top leaf mains, each on its best side. Add them to the checklist, and replace `panels/top-panel.dxf` with the two 474 x 569 mm sheets.
-4. **Then publish a new model release on GitHub.** Not before the joints are redesigned (user, 2027-01-01).
+3. **Then export the top parts as STEP:** 9 panel flanges, 3 front strips, 8 riser pieces, 7 door frame pieces and 12 top leaf mains, each on its best side. Add them to the checklist, and replace `panels/top-panel.dxf` with the two 474 x 569 mm sheets, with 7 notches each.
+4. **Then publish a new model release on GitHub.** The joints it was waiting for are redesigned; ask before publishing.
 
 ## Waiting on the user
 
