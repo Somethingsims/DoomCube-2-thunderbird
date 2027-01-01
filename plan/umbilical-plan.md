@@ -24,7 +24,19 @@ User's idea: the toolhead wires follow the filament tube so they stiffen each ot
 
 Checked on a 5 x 5 grid of toolhead positions with the bundle 30% softer and 40% stiffer. Of about 50 layouts tried with a 60 mm riser and 430 through the back panel under the frame, none passed. That was a limited search, not proof that they can't work.
 
-The gantry to bay run then carries only the A/B motor and endstop wires. The toolhead wires run down the outside of the back to the electronics bay, or inside a rear corner: to decide. Join the tube and wires with clips, not tight zip ties, so the tube can be replaced and isn't squeezed. Drawing: `design/filament-path/bundle-rear-exit.png`.
+The gantry to bay run then carries only the A/B motor and endstop wires. The toolhead wires run down inside a rear corner extrusion to the electronics bay (next section). Join the tube and wires with clips, not tight zip ties, so the tube can be replaced and isn't squeezed. Drawing: `design/filament-path/bundle-rear-exit.png`.
+
+## Toolhead wires down the corner extrusion, 2027-01-01
+
+User's idea: use the open space in the rounded uprights, without changing the corner parts. Measured in the model on the rear right corner; not tried with a real cable.
+
+- The rounded extrusion has two closed hollow chambers along its full 580 mm. Each fits a 12 mm circle. Use one per cable: Nitehawk SB in one, Beacon USB in the other.
+- The corner parts already have an open notch on the inside that reaches both chambers, at the top and the bottom. Through the 5 mm accent plates, a cable up to about 5.5 mm goes straight into a chamber. At 6 to 6.5 mm it has to lean by 1 to 4 mm. At 7 mm or more the lower corner is too tight, so the parts would need a bigger notch.
+- Bare cable only. Plugs don't fit through the notch, so fit one end after threading. LDO says the 6-pin Micro-Fit at the adapter end is easy to crimp again. The Beacon cable needs its USB plug cut and refitted, or its other connector taken off.
+- Cable facts: the Nitehawk cable is rated for a 28 mm bend radius and 105 °C (LDO docs). Its diameter isn't published: measure it. Shops list it at 2 to 2.5 m; the route needs about 2 m. Beacon's cable is listed at 6 ft (1.83 m), which is probably too short.
+- Deburr the cut ends of the extrusion and protect the cable there. No mains wires in these chambers.
+- The bottom deck hole then only has to pass the A/B motor and endstop wires.
+- The filament fitting at z 364 is behind the centre rear top skirt, so that skirt needs a hole for the tube.
 
 ## Sideways route, 2027-01-01
 
