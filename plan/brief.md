@@ -44,5 +44,5 @@ Remaining open items live in `questions.md`.
 | Motion system (Part 2 upgrade) | Same Monolith gantry converted to AWD, 4-motor 48V (Stage 4) |
 | Tool system | Not chosen (Stage 4) |
 | Chamber heater and filter | Probably one unit of our own design. Chamber designed for 65 °C (`reference/documentation/chamber-temperatures.md`) |
-| Top | Hinged top door and leaf skirts on a plain 80 mm riser band, filament in at the center of the back; our own tophat later |
+| Top | Hinged top door level with the leaf skirts, both raised by a black riser; filament in at the center of the back; our own tophat later |
 | Printed parts | Black ABS for the first build; accent colours at the post-test rebuild |

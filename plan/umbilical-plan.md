@@ -16,13 +16,13 @@ User's idea: the toolhead wires follow the filament tube so they stiffen each ot
 | | Bundle |
 | --- | --- |
 | At the toolhead | 45 mm radius elbow, pointing to the right front (45° forward of straight right), tilted up 20° |
-| Other end | Exact center (x 0) of the rear band of the riser, at z 356, tilted up 20° into the printer |
-| Free length | 785 mm |
+| Other end | Exact center (x 0) of the riser's rear wall. A printed guide turns the tube from 25° at the wall to 40°, ending at y 222, z 360 |
+| Free length | 760 mm (745 to 775 also pass) |
 | Stiffness | 4 mm tube, the wires and a 1 mm spring steel wire. Without the spring wire it drops into the print |
-| Tightest bend | 47 mm radius, checked from Z 0 to Z 350 |
+| Tightest bend | About 42 mm radius, checked from Z 0 to Z 350 |
 | Clearance | About 50 mm to the toolhead, at least 39 mm above the gantry, about 78 mm to a stock style Z chain. Slides along the door near full height. Can rub the front right idler around mid height, so that corner needs a smooth guard |
 
-Checked on a 5 x 5 grid of toolhead positions with the bundle 30% softer and 40% stiffer. Of about 50 layouts tried with a 60 mm riser and 430 through the back panel under the frame, none passed. That was a limited search, not proof that they can't work.
+Checked on a 5 x 5 grid of toolhead positions with the bundle 30% softer and 40% stiffer. At 40% softer it sags into the print, so the spring wire matters. Of about 50 layouts tried with a 60 mm riser and 430 through the back panel under the frame, none passed. That was a limited search, not proof that they can't work.
 
 The gantry to bay run then carries only the A/B motor and endstop wires. The toolhead wires run down inside a rear corner extrusion to the electronics bay (next section). Join the tube and wires with clips, not tight zip ties, so the tube can be replaced and isn't squeezed. Drawing: `design/filament-path/bundle-rear-exit.png`.
 
@@ -58,7 +58,7 @@ In the Thunderbird model under `Wiring (rough-in)`. Only the wires whose ends ar
 
 Thunderbird has the gantry at Z 350 (it was at about Z 146), with the whole route drawn for a toolhead in the middle. Pictures: `design/filament-path/gantry-at-z350.png` and `beacon-wire-inside.png`. The shapes don't move with the gantry, so redraw them if it is moved.
 
-- **Orange:** filament tube, from the elbow on the G2E to the fitting at the exact center of the rear band. **Red:** Nitehawk cable (5.5 mm assumed). **Pink:** Beacon cable (3 mm assumed).
+- **Orange:** filament tube, from the elbow on the G2E to the fitting at the exact center of the back. **Red:** Nitehawk cable (5.5 mm assumed). **Pink:** Beacon cable (3 mm assumed).
 - **Beacon wire inside the toolhead** (user: it must not run on the outside). From the connector through the window in the spacer bar, up between the two X carriage halves, across behind the hotend heatsink, up the wire channel in the Printhead rear part and past the Nitehawk board, then out of the top of the G2E cable cover with the Nitehawk cable. It clears every part. Closest: almost touching the front printhead half beside the heatsink, and about 10 mm from the hotend heater block. **3 mm is the limit at the tight spot. Measure the real cable.** Tightest bend about 7 mm radius, fixed. Its plug has to pass, or be fitted afterwards.
 - The cable cover needs an opening at the top for both cables. It belongs to the elbow and strain relief part, which isn't designed yet.
 - At this height the bundle lies against the underside of the door and the right side of the riser. The gantry clears the frame, Z idlers and riser. The motor tops pass about 2 mm under the height of the Z idlers.
