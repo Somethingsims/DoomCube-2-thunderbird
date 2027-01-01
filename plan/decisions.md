@@ -68,3 +68,5 @@
 | 2027-01-01 | **Nitehawk-36 is kept as a spare.** | User. Its uses, on and off a toolhead, are in `reference/components/nitehawk-36-uses.md`; none chosen. | Return it; hold it for a 36 mm tool |
 | 2027-01-01 | **Stage 4 docs don't assume a toolchanger.** They list what any system has to meet. The StealthChanger plan is one reference note, `reference/documentation/stealthchanger-plan.md`. | User. The system has been open since 2026-12-21. | Keep the StealthChanger steps in the stage file |
 | 2027-01-01 | **No new Fusion model release on GitHub until the top door joints are redesigned.** | User. | Publish the current model now |
+| 2027-01-01 | **The chamber is designed for 65 °C.** | User. Covers ABS, ASA, PA-CF, PAHT-CF and smaller PC parts, and is the highest temperature LDO tested the Nitehawk-36 at. Details in `reference/documentation/chamber-temperatures.md`. | 60 °C; 70 °C and up |
+| 2027-01-01 | **Filament and wires leave the toolhead sideways.** | User. The simulation says it needs an 80 mm riser (`plan/umbilical-plan.md`); that height isn't approved yet. | Straight up, which needs far more height |

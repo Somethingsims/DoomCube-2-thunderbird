@@ -7,7 +7,7 @@ Research 2027-01-01, to size the chamber heater and choose the day-to-day materi
 - **60 °C covers almost everything planned:** ABS, ASA, PA-CF, PAHT-CF and smaller PC parts.
 - 70 °C helps with large ABS and PC parts. 80 °C and up is for big unfilled nylon and PC parts, and is beyond what this build can take.
 - PLA, PETG and TPU want a cool chamber: heater off, door or top open.
-- Suggested design target: **60 °C normal, 65 °C maximum** until the limit of the Nitehawk SB is known.
+- **Design temperature: 65 °C** (user, 2027-01-01). 60 °C is enough for most prints. Don't go above 65 °C until the limit of the Nitehawk SB is known.
 
 ## By material
 

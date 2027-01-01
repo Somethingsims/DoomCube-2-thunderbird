@@ -17,14 +17,14 @@ Last updated: 2027-01-01 (folders reorganized, docs brought in line; no build pr
 ## Start here next session
 
 1. **Top door frame joints.** Replace the 7 screw tabs that stand up from the frame; the user doesn't like them. Claude's suggestion, not approved: overlapping joints screwed from above, so nothing sticks up. The pieces are in `Panels and Door/Top Door` in Thunderbird. Nothing from the top gets exported or printed before this is done.
-2. **Umbilical and riser.** With the top door closed the umbilical touches it from about Z 165 when the toolhead is at the back. The plan is probably a riser that lifts the top door, and later a tophat of our own design (user, 2027-01-01). Work out the riser height from the test shapes in the hidden group `CHECK umbilical at Z 350 (delete later)`. See `plan/top-section-plan.md`.
+2. **Umbilical and riser.** With the top door closed the umbilical touches it from about Z 165 when the toolhead is at the back. The plan is probably a riser that lifts the top door, and later a tophat of our own design (user, 2027-01-01). The sideways route is worked out and needs an 80 mm riser (calculated 2027-01-01, not approved or tested): `plan/umbilical-plan.md`, shapes in the group `CHECK filament path, sideways, 80 mm riser`. Next: design the riser, the filament elbow and the gland brackets.
 3. **Then export the top parts as STEP:** 3 front flanges, 9 panel flanges, 9 tray strips, 7 door frame pieces and 12 top leaf mains, each on its best side. Add them to the checklist, and replace `panels/top-panel.dxf` with the two 474 x 574 mm sheets.
 4. **Then publish a new model release on GitHub.** Not before the joints are redesigned (user, 2027-01-01).
 
 ## Waiting on the user
 
 - **Misumi order:** check the access hole positions, faces and size on the four 2020 uprights, and the wrench hole position on the two door uprights, against Misumi's drawings. Part numbers are in `build/frame-spec.md`.
-- **Day-to-day materials:** choose from `reference/documentation/chamber-temperatures.md`. It sets the heater target and the Stage 3 tuning order.
+- **Day-to-day materials:** choose from `reference/documentation/chamber-temperatures.md`. It sets the Stage 3 tuning order.
 - **Skirt screws at the top:** the parts under each screw are about 10 mm thick now. Check the screw length.
 - **Panel order:** back, sides and door are ready to cut; the user confirms the final order. Top, deck and bottom cover are on hold.
 
@@ -33,7 +33,7 @@ Last updated: 2027-01-01 (folders reorganized, docs brought in line; no build pr
 - **Print everything in black ABS,** accents included. Colours come at a rebuild after testing (decisions.md 2026-12-21).
 - **First build is a single toolhead:** Stealthburner, Rapido 2 Plus UHF PT1000, G2E, Beacon, Nitehawk SB, on the Monolith gantry in 2WD with the Carbonara X beam.
 - **AWD on 48 V and a toolchanger are Stage 4.** The changer isn't chosen, so buy nothing for it.
-- **Chamber heater and filter:** probably one unit of our own design (user, 2027-01-01). Power, voltage, position and the over-temperature cutout are open. The Nevermore Micro V6 in the model is a stand-in, and the kit's V5 Duo isn't planned.
+- **Chamber heater and filter:** probably one unit of our own design (user, 2027-01-01). Chamber temperature: 65 °C (user). Power, voltage, position and the over-temperature cutout are open. The Nevermore Micro V6 in the model is a stand-in, and the kit's V5 Duo isn't planned.
 - **Nitehawk-36:** spare. Possible uses are in `reference/components/nitehawk-36-uses.md`.
 
 ## Next on the build

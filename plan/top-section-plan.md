@@ -42,7 +42,7 @@ Printing (suggested, needs a test print). The goal is easy printing, not less pl
 
 The user will probably add a riser that lifts the lid, to give the filament path some room at the top, before moving to a tophat. The tophat will be our own design, worked out from the model.
 
-What the model says about the riser height, not decided:
+**Height: 80 mm, calculated 2027-01-01 for a sideways filament and wire exit** (`plan/umbilical-plan.md`). Not approved by the user yet. Earlier notes on the height:
 
 - With the toolhead at the back at Z 350, a 550 mm umbilical with both glands pointing up stands 57 to 182 mm above z 325, and the door's underside is at z 322. So that loop needs about 60 to 185 mm more height.
 - A sideways exit at the toolhead with a flatter loop should bring that down. Try it before setting the height.
@@ -61,11 +61,11 @@ What the model says about the riser height, not decided:
 | Question | Claude's suggestion |
 | --- | --- |
 | ~~Where does the lid go?~~ | Answered 2026-12-31: recessed in a tray formed by the panel flanges, at the skirt lip |
-| How does the umbilical get past the low lid? | The door now opens, so the cable shouldn't pass through it. Try a sideways exit at the toolhead with a flatter loop first. Then a riser sized for what's left (2027-01-01) |
+| ~~How does the umbilical get past the low lid?~~ | Answered 2027-01-01: sideways exit at the toolhead, plus the riser |
 | ~~Clear or solid lid?~~ | Answered 2026-12-31: two sheets of poly with foam tape between |
 | ~~What holds the door down?~~ | Answered 2026-12-31: hinge at the back, single handle at the front, no magnets |
 | ~~Is there already a tophat, or are we designing one?~~ | Answered 2027-01-01: our own design, after a riser. Its height is set then; the 200 and 250 mm in older notes no longer apply |
-| How tall is the riser? | Set it from the umbilical test shapes, after trying the flatter loop |
+| How tall is the riser? | 80 mm, with both lines leaving the toolhead sideways |
 
 ## Next steps
 
