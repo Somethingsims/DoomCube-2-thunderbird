@@ -27,6 +27,24 @@ The two lines stay 55 mm apart. Drawing: `design/filament-path/loops-at-z350.png
 
 Not covered: friction, the twist in the cable, the real stiffness of the bundle, and loop 2. Before printing the riser, try it with real tube and a wire bundle. Dry PA-CF is brittle: bend the actual filament to a 44 mm radius as a test.
 
+## How others do it, 2027-01-01
+
+Research only, nothing chosen. Parts looked at are in `reference/mods/umbilical-refs/` (local copy, not in git).
+
+**Stock Voron 2.4:** all wires go through drag chains. The toolhead wires run through the X and Y chains to the back of the gantry. There they join the A and B motor wires, and everything goes down one Z chain to the electronics bay (assembly manual p195 to 204). The Z chain arches up above the gantry.
+
+**DoomCube:** its README keeps the stock Z chain for the A/B motors and Y endstop, and offers an umbilical in place of the X and Y chains. The DoomCube mods folder has an upper Z chain anchor with a cable gland and a PTFE pass-through.
+
+| Source | Useful part |
+| --- | --- |
+| [Monolith, OlBamboozler](https://github.com/Monolith3D/Monolith_Gantry/tree/HEAD/UserMods/OlBamboozler) | Z chain box for the rear Monolith extrusion, 31 x 67 x 48 mm, with room for motor connectors, and a lower mount |
+| [DoomCube, crag-h4k](https://github.com/FrankenVoron/DoomCube-2/tree/HEAD/Mods/crag-h4k/z-chain-cable-gland-ptfe-anchor) | Gland, chain and filament tube on one bracket. Made for the stock A drive, so it won't bolt on here |
+| [Galileo 2, hartk](https://github.com/JaredC01/Galileo2/tree/HEAD/user_mods/hartk/G2E_Umbilical) and [JosAr](https://github.com/JaredC01/Galileo2/tree/HEAD/user_mods/JosAr/G2_Umbilical_for_z_chain) | G2 toolhead gland mounts. Both point up |
+| [z-umbilical_mod](https://github.com/juliusjj25/z-umbilical_mod) | Replaces the Z chain with a second umbilical: gantry box with a sideways gland, and a deck box |
+| [DraftShift CableManagement](https://github.com/DraftShift/CableManagement) | Rear plates for 2 to 6 tools, TPU cable clips (Stage 4) |
+
+**Would a Z chain fit here? First check, straight-line geometry only.** About 93 mm is free between the bed heater and the rear gantry extrusion. With a 28 mm bend radius the chain is about 590 mm long. Its top is at about z 280 with the gantry at Z 350, under the current door (z 323.6), and about 240 mm above the gantry at Z 0. Right of centre it clears the simulated wire loop by about 20 to 29 mm at Z 350. Left of centre it hits it. With the gantry low, the wire loop can touch the tall arch when the toolhead is at the rear right. That needs a proper simulation.
+
 ## Loop 1: toolhead to gantry
 
 | Item | Plan |
@@ -45,7 +63,7 @@ Beacon needs its own USB run unless the Nitehawk SB has a port that can carry it
 | --- | --- |
 | Carries | Everything from loop 1, the A and B motor wires, and the X and Y endstop wires |
 | Gantry end | Same rear bracket as loop 1 |
-| Frame end | Fixed bracket on a rear frame extrusion, about halfway up the Z travel, so the loop is shortest |
+| Frame end | Fixed bracket on a rear frame extrusion, about halfway up the Z travel, so the loop is shortest. **Doubtful:** the gantry passes about 4 mm from the back insulation. A stock style Z chain is the alternative (section above) |
 | Along the gantry | Motor and endstop wires follow the rear and side extrusions. The Monolith cable clips (`print/optional-cable-clips`) screw to the milled Z joints |
 | Length | Set by a trial with the gantry at the top and at the bottom |
 
