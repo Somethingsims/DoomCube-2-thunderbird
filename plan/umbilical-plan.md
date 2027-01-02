@@ -54,9 +54,9 @@ In the Thunderbird model under `Wiring (rough-in)`. Only the wires whose ends ar
 - **Deck hole:** about 16 mm at x 98, y 210. It isn't cut in the model. Settle it before the deck panel is cut.
 - **Not in yet:** filament tube, toolhead cables, bed, mains and fan wires.
 
-## Model parked at full height, 2027-01-01
+## Route at full height, 2027-01-01
 
-Thunderbird has the gantry at Z 350 (it was at about Z 146), with the whole route drawn for a toolhead in the middle. Pictures: `design/filament-path/gantry-at-z350.png` and `beacon-wire-inside.png`. The shapes don't move with the gantry, so redraw them if it is moved.
+The gantry was parked at Z 350 to check the route, with the toolhead in the middle. Pictures: `design/filament-path/gantry-at-z350.png` and `beacon-wire-inside.png`. **Since the end of 2027-01-01 it is back at mid height (Z 146),** with the chain, wires and bundle redrawn for that height. The notes below describe Z 350. The shapes don't move with the gantry, so redraw them if it is moved.
 
 - **Orange:** filament tube, from the elbow on the G2E to the fitting at the exact center of the back. **Red:** Nitehawk cable (5.5 mm assumed). **Pink:** Beacon cable (3 mm assumed).
 - **Beacon wire inside the toolhead** (user: it must not run on the outside). From the connector through the window in the spacer bar, up between the two X carriage halves, across behind the hotend heatsink, up the wire channel in the Printhead rear part and past the Nitehawk board, then out of the top of the G2E cable cover with the Nitehawk cable. It clears every part. Closest: almost touching the front printhead half beside the heatsink, and about 10 mm from the hotend heater block. **3 mm is the limit at the tight spot. Measure the real cable.** Tightest bend about 7 mm radius, fixed. Its plug has to pass, or be fitted afterwards.
